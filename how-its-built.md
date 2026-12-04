@@ -6,7 +6,7 @@ title: How it's built
 
 Nashboard is a large app (tens of thousands of lines, more than 40 pages) that was designed and built almost entirely
 in conversation with Claude, Anthropic's AI model. What keeps something that size consistent is not a framework: it is
-a written set of **design models and rules**, a handful of **automatic quality checks** that enforce them, and a
+a written set of **design models and rules**, about fifty **automatic quality checks** that enforce them, and a
 **build and deploy pipeline** that refuses to lose anything. This page explains all three, and then how the work itself
 is organised between a coordinator session and its helper agents.
 
@@ -280,7 +280,7 @@ fixed.
 | **Device** (devicecheck) | Phone and tablet behaviour with real touch events, a slow CPU, rotation, offline and the companion app. | Any touch or layout change |
 | **First screen** (firstscreencheck) | The main card starts on the first screen and no tall card is mostly empty. | After every UI change |
 | **Words** (wordscheck) | Plurals, typos, doubled words and page intros on every page. | After every UI change |
-| **Moving cards** (movecheck) | Every card size can be lifted, dragged and dropped with a 44 px handle. | Any card or layout change |
+| **Moving cards** (movecheck) | Every card size can be lifted, dragged and dropped with a 44 px handle, and moving a card never makes the page jump: other cards stay put while it is lifted, and only the cards between the old and new place move on drop. | Any card or layout change |
 | **Contrast** (contrastcheck) | Text and icons meet WCAG AA contrast in dark and light. | After every UI change |
 | **Touch size** (tapcheck) | Every control has a hit area of at least 44 px (aim 48). | After every UI change |
 | **Page flow** (flowcheck) | Whole-page card flow: no cards touching or closer than the gap, no card alone beside empty columns, one column grid. | After every UI change |
@@ -290,6 +290,13 @@ fixed.
 | **Smooth scrolling** (scrollcheck) | Touch scrolling stays smooth. | After every UI change |
 | **Saves** (savecheck) | Every save waits for its data to load first, never writes empty over data, keeps no person-entered data only in the browser, and versions object data. | Every build |
 | **Load** (loadcheck) | Loads the app without a browser and fails on a load-time crash. | Every build |
+| **Calm pages** (calmcheck) | The Home banner is full width from its first frame, cards appear already placed, and no card moves during a minute of live data updates unless a person did something. | After every UI change |
+| **Phone System page** (sysphonecheck) | The System page on a phone with live updates: no card rebuilt, blanked or moved, taps answer, typing is kept. | After every UI change |
+| **Camera flash** (camflashcheck) | Refreshes camera pictures 30 times and fails if any frame shows a camera tile with no picture. | Any camera change |
+| **Updates** (updatecheck) | A newer version reaches an idle screen by itself, never while someone is typing or touching it. | Every build |
+| **Start-up** (startcheck) | How long a phone takes to read the script and show the first card, cold and warm, on a slowed CPU. | Speed builds |
+| **Medicine** (medcheck) | Adding a medicine, logging a dose or a temperature and the rules all survive a real reload. | Any medicine change |
+| **Dead controls** (deadcheck) | Taps every button and fails any that does nothing. | Every docs-publish build |
 | **Performance** (perfcheck) | Per-page render time, long tasks, memory and page size, plus idle CPU on Home, compared with a saved baseline; fails anything more than 30% worse. | Every fifth deploy |
 
 The checks run page groups in batches so each run finishes quickly (each stops itself after 5 minutes, and a shared queue lets 4 run at once), and phone layouts are checked at both an Android
@@ -297,7 +304,7 @@ and an iPhone size.
 
 ## How the build works
 
-The app is **written as more than 450 numbered pieces** (JavaScript, CSS and a few HTML parts) and **served as one generated page** that runs inside Home Assistant through a small dashboard card. Editing one huge file is error-prone, and impossible for several workers at once, so the source is split: head, styles, body, then the script by feature, then the closing part. A build script joins them in file-name order, checks that the joined script parses, and writes the page. Nobody edits the generated page by hand.
+The app is **written as about 500 numbered pieces** (JavaScript, CSS and a few HTML parts) and **served as one small generated page and one script** that run inside Home Assistant through a small dashboard card. Editing one huge file is error-prone, and impossible for several workers at once, so the source is split: head, styles, body, then the script by feature, then the closing part. A build script joins them in file-name order, checks that the joined script parses, and writes the page and its script (the script's file name carries a code made from its contents, so a screen never runs an old cached copy). Nobody edits the generated page by hand.
 
 <div class="hb" role="img" aria-label="Diagram: numbered source pieces are joined by a build script, checked, backed up, deployed to Home Assistant, and the backlog and wishlist are published with list guards">
 <div class="hb-row">

@@ -14,11 +14,11 @@ way otherwise: cards appear by themselves when something needs you (rain coming,
 and leave when it no longer does. Every card also has a permanent home on the page it belongs to.
 
 **What do I need to run it?**
-A working Home Assistant and an admin sign-in. Nashboard is two files inside Home Assistant; it has no server, add-on
+A working Home Assistant and an admin sign-in. Nashboard is three files inside Home Assistant; it has no server, add-on
 or account of its own. See [Set it up](setup.md).
 
 **Can I download it now?**
-Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.36<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
+Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.40<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
 
 **Does it cost anything?**
 There is no charge and no subscription. If it is useful to you, you can
@@ -33,6 +33,9 @@ reads or changes your real house. A DEMO strip shows on every page. An admin can
 **Where is my data kept?**
 In Home Assistant's own storage: per person for your own choices, shared for household things such as lists and
 schedules. It is part of Home Assistant backups. The System page lists every saved setting with Undo.
+
+**Why does it not ask "Are you sure?" before deleting?**
+Because every delete can be taken back. Since 1.39 a delete happens at once and a toast offers **Undo**, which puts the item back exactly as it was. That is quicker than a confirm box and safer, since a confirm box is easy to tap through.
 
 **If I delete something on one screen, can it come back from another?**
 No. A delete is remembered, so it stays deleted on every screen, even one that was offline and later saves an older copy of the list. Undo brings the item back everywhere. Nashboard keeps the memory of a deletion for 90 days and then forgets it quietly, so it never grows without end. This covers shared lists such as shopping, packages and autoship.
@@ -61,8 +64,8 @@ The cast button shows a Display view made for across the room: bigger type, no b
 can have its own setup. A display can also be a picture frame when the room is empty.
 
 **Can I make everything bigger or smaller?**
-Interface scale (Settings → This screen → Look and size) re-packs cards, columns and text to the size you choose, per device. It is
-not a browser zoom, so nothing is cut off.
+Interface scale (Settings → This screen → Look and size) shrinks or grows everything on the page (cards, text, icons and buttons) to the size you choose, per device, and the cards re-pack:
+smaller means more cards fit side by side. The top bar, menus and sheets keep their size, and nothing is cut off.
 
 ## Cards
 
@@ -110,7 +113,7 @@ No. Without one, summaries are simple rule-based sentences and the AI-only cards
 ## Updates and trouble
 
 **How do updates arrive?**
-Replace the two files and every open screen reloads itself within a few minutes. Saved data is never reset.
+Replace the three app files and every open screen reloads itself within a few minutes. Saved data is never reset.
 
 **Something looks stale.**
 Tap Refresh in the top bar (a long press reloads the app). A failed or empty load never replaces what is already on

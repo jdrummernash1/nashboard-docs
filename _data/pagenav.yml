@@ -6,6 +6,7 @@
 - {group: "Use it", url: "/home.html", title: "Home page"}
 - {group: "Use it", url: "/pages.html", title: "All pages"}
 - {group: "Use it", url: "/features.html", title: "Every feature"}
+- {group: "Use it", url: "/recipe-to-list.html", title: "From recipe to shopping list"}
 - {group: "Use it", url: "/themes.html", title: "Themes"}
 - {group: "Use it", url: "/release-1.0.html", title: "Nashboard 1.0"}
 - {group: "Use it", url: "/faq.html", title: "FAQ"}

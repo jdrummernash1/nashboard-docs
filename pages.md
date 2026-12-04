@@ -52,7 +52,7 @@ left- or right-handed phones).
   page's Hidden cards section.
 - **Remove from this page and Add a card here** are also in the card ⋯ menu. Remove only hides the card on that page: nothing saved in it is touched, and it comes back from the toast's Undo or from **Cards on this page** (opened by Add a card here, with an On this page tab and an Add a card tab). **Hide just for me** hides a card only for you; Remove from this page applies to everyone at home. Add a card here shows a card from another page (for example Medicine & fever on Kids) with the same live data and buttons. Nothing can be removed from Settings, so you can always get back. Settings → Household has the same screen as **Cards on each page**.
 - **Move and How this works** are in the same menu. While Move mode is on, a **Cancel move** button sits beside Done so you can leave without changing the order. Move drags a card to a new spot (the order is shared by every
-  screen), and How this works opens a short plain explanation of the card.
+  screen), and How this works opens a short plain explanation of the card. **Moving never makes the page jump (1.38):** lifting a card leaves every other card where it is, an accent bar shows where it will land, and on drop only the cards between the old and the new place slide over.
 - **Tap a card's top bar** to collapse or expand it. Buttons and links in the header still work as normal. What you
   collapse is remembered for you (it follows your sign-in to every screen); other people keep their own view. A
   collapsed card shows a **one-line summary** in its header, and cards stay locked in their columns when one collapses or expands (no jumping).
@@ -76,7 +76,7 @@ left- or right-handed phones).
 
 ## More on every page
 
-- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.36<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
+- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.40<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
 - **Phone and tablet page bar:** the bottom bar fits as many page buttons as the width allows and slides sideways through every page, Frequent pages first, then the groups in menu order as tinted segments (no heading words), with **More** always pinned at the end. Buttons are at least 48 px.
 - **Card text fills the card:** card titles (and marked main values) grow in a few steps, up to one and a half times, to use the room the card already has. No card gets taller, and sizes stay close from card to card.
 - **Home Assistant toolbar hidden:** inside the Home Assistant app the dashboard fills the whole screen, with Home Assistant's own title bar hidden. Tap or click five times quickly anywhere to show it for a minute (a short note confirms), and five more to hide it again. Other Home Assistant dashboards keep their toolbar.
@@ -88,6 +88,7 @@ left- or right-handed phones).
 - **Card change notices:** off unless you turn them on in Settings. When on, an **urgent** card (a leak, someone at the door, time to leave) that appears or clears on its own puts a large notice on **wall screens and TVs**, readable from across the room. Phones, tablets and computers stay quiet unless you switch on "On this screen too" on that device. Changes you cause yourself and the first load stay silent, a burst of changes becomes one notice, it closes by itself, and quiet hours swap it for a small message.
 - **Demo mode:** open the dashboard address with `?demo=1` and it runs on the same made-up sample house the screenshots use (the demo is generated from that sample house when the app is built, so new sample data reaches it by itself): no sign-in, read-only, nothing real is read or written, and a DEMO strip shows on every page. Tapping something that would save explains why it is off; nothing pops up by itself.
 - **Undo button:** next to Refresh in the top bar, a 48 px button that takes back the last layout change you made on this screen: a card hidden by swiping, a card turned off, a card made narrower or wider, a card moved or the order reset, a card folded, or Done on a Right now row. Each tap undoes one more, newest first (up to 20), through the same save the change used, and a small toast says what was undone. A change only goes back on the page where you made it, so someone else's edits on another page are never touched. With nothing to undo the button stays in place, dimmed. The list starts empty again when the page is reloaded.
+- **Undo on deletes, no confirm boxes (1.39):** deleting something you entered (about 15 kinds of things across the app) happens at once and shows a toast with **Undo**, instead of asking "Are you sure?" first. Undo puts it back exactly as it was. A list that has reached its size limit says so and refuses the new item, rather than quietly dropping the oldest one.
 - **Refresh button:** a chip in the top bar, on every screen. A tap re-fetches the current page's data and redraws the page, unless you are typing in a text box (your text is never thrown away). A long press, or a tap while a new version is waiting, does a full safe reload, which also waits while you are typing, have unsaved text or have a sheet open. A short spin shows while it works, and a failed or empty load keeps the data already on screen.
 - **At a glance summaries:** Weather, Commute, Packages, Family Board, Pantry & Fridge and Security each show one optional sentence in an **At a glance** card beside their Right now card. It is built the same way as Home's Today at a glance: a local model first, a cloud model only after "Allow cloud AI" has been switched on there, otherwise a plain sentence made from the page's own facts. Each page refreshes its sentence at most every 15 minutes (a failed try waits 10), and the text is shared by every screen. The **Page summaries** card on the System page turns all six off and stops the AI calls.
   **AI decides here:** it chooses what each sentence says. Without an AI, a plain sentence built from the page's own facts is used.
@@ -184,9 +185,9 @@ On a laundry or utility room page, a **Laundry** card follows any appliance on a
 
 ![Cameras page](images/cameras.jpg)
 
-A camera wall like a security console: layouts (auto, 1, 2×2, 3×3, 4×4, 1+5, 1+7), grouping, ordering, hiding,
+A camera wall like a security console: layouts (auto, 1, 2×2, 3×3, 4×4, 1+5, 1+7, and Column: every camera stacked in one column for tall portrait screens), grouping, ordering, hiding,
 labels, snapshot refresh rate or live video. Tap a camera for a large live view. Snapshots are fetched with the
-dashboard's own sign-in, never stale camera links.
+dashboard's own sign-in, never stale camera links. **Camera views never flash (1.38):** a new frame replaces the old one only once it is fully ready, so a picture never blinks to black or empty between frames, and the full window fills its cells.
 
 - **Camera alerts:** the one place for everything your cameras can tell you, below the camera wall. At the top, one row per kind shows how each is doing: people and cars seen, AI picture checks, video states such as a door open or closed, the mail truck, the frost and feeding checks, and camera models. Tap a row or a chip to see only that kind. The settings for each kind are in the card's menu: which cameras watch for what, quiet hours and which phones are told. On Home, recent detections make a single line, such as "Person at the back door, 2 min ago", even when there were several; other pages show only the results. Phone alerts start once the camera alerts automation is set up in Home Assistant. When a phone alert went out in the last hour, the card also shows a **Last phone alert** line.
 
@@ -273,8 +274,8 @@ you open it and every minute while it's open.
 
 ![Now Playing page](images/music.jpg)
 
-What every speaker is playing, with artwork, play/pause, seek, volume and per-speaker faders inside speaker groups.
-Browse and search Music Assistant to start something new.
+What every player is playing, with artwork, play/pause, seek, volume and per-speaker faders inside speaker groups.
+Browse and search Music Assistant to start something new. **All media (1.39):** the page covers every media player, not only speakers: TVs, streaming boxes and cast devices get a tab too, with their artwork or a TV or pause icon when there is none, and on a phone a **Playing** bar shows what is on.
 
 ### Now Playing: YouTube playlists and launch buttons
 
@@ -331,7 +332,8 @@ The family recipe book from Mealie: search, photos, ingredients scaled to servin
 the week's meal plan. **Cook mode** shows one step at a time with the amounts inline ("whisk the **2 cups** flour") and a
 row of that step's ingredients with a little picture for each; long steps shrink to fit the screen. Sending a recipe to
 the shopping list first asks **"Use what's in the pantry?"** and leaves the ticked items off the list. **Dinner tonight**
-(Right now and Home) says when to start cooking.
+(Right now and Home) says when to start cooking. The whole path, start to finish, is written up in
+[From recipe to shopping list](recipe-to-list.md).
 
 **Repeat dinner, with a swap:** *Suggested by Claude.* on Thursdays, if the same dinner is planned three or more times across the last two weeks and the coming week, a card offers two other recipes, picked by how many of their ingredients the Pantry already has. **Use this** plans it (and removes the repeat when Mealie access is saved, otherwise it says to remove it in Mealie) and **Keep it** hides the card for that repeat. **No AI here:** plain rules.
 
@@ -673,7 +675,7 @@ See [Settings](settings.md#design-studio-backlog-and-ideas).
 - **Internet provider**: a connectivity sensor (modem or router, ping or uptime) and optional speed-test sensors (download, upload, ping). If the connection is down for 2 minutes, Home and this page show an outage card with a link to the provider's outage page, which you type in the card's settings. It works from Home Assistant entities, since most providers have no public status feed.
 - **NAS** (Synology DSM): volume space and status (with an explanation when it needs attention), each drive's
   health and temperature, CPU, memory, temperature, traffic, update and security status.
-- **Home Assistant**: CPU, memory, disk and uptime.
+- **Home Assistant**: a small link to the System page, where the host card (CPU, memory, disk, uptime) lives.
 - **Devices on the network**: everything connected to the router, busiest first, with Wi-Fi band, signal strength
   (weak signals in red) and live traffic.
 - **New on Wi-Fi**: Known dismisses it; **Unknown** logs it to a shared **Follow up later** list here (Done clears it).

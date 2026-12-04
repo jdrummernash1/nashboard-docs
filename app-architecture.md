@@ -8,7 +8,7 @@ Describes the finished shape of the dashboard and its surroundings.
 
 ## 1. Overview
 
-An HTML5 dashboard ("Nashboard") written as about 460 source pieces and generated into one page, served by Home Assistant (HA) running on a small computer at home (a Raspberry Pi 5 is enough). Home Assistant talks to devices and services, the dashboard presents everything, phones and cars reach it through the HA companion apps, and an optional AI PC helps build it.
+An HTML5 dashboard ("Nashboard") written as about 500 source pieces and generated into one page, served by Home Assistant (HA) running on a small computer at home (a Raspberry Pi 5 is enough). Home Assistant talks to devices and services, the dashboard presents everything, phones and cars reach it through the HA companion apps, and an optional AI PC helps build it.
 
 <img src="images/diagrams/app-architecture-overview.svg" alt="Diagram of the overall shape: devices and services feed Home Assistant on a Raspberry Pi 5, the dashboard serves browsers and companion apps, and an AI PC deploys over the LAN" style="max-width:100%;height:auto">
 
@@ -22,7 +22,7 @@ flowchart LR
   Cloud[Weather, flights, calendar, news] --> HA
   subgraph Pi[Raspberry Pi 5 - Home Assistant]
     HA[HA core + YAML + automations]
-    Dash[www/dashboard.html (generated)<br/>+ dash-embed.js]
+    Dash[www/dashboard.html + dashboard.code.js (generated)<br/>+ dash-embed.js]
     Store[(frontend system/user data)]
   end
   HA <--> Dash
@@ -38,8 +38,8 @@ flowchart LR
 
 ## 2. Source and build
 
-- The source lives in `src/dashboard/` as about 460 numbered pieces (about 400 JavaScript, about 60 CSS and a few HTML), joined in file-name order: head, styles (base, layout, cards, per-page), body, then script by feature (start, pages, home, masonry packing, one piece per page such as weather, map, rooms, finance, pets), then the newest feature pieces, a closing piece and the tail. The count grows with the app and is shown on the About page.
-- `tools/build-dashboard.js` joins them into one generated page, `ha/www/dashboard.html`, and refuses to write it if the joined script does not parse (this catches two pieces declaring the same name). The built file is never edited by hand; `--check` proves pieces and output match. Build-time stats (lines of code, piece count) are stamped into the page.
+- The source lives in `src/dashboard/` as about 500 numbered pieces (about 430 JavaScript, about 65 CSS and a few HTML), joined in file-name order: head, styles (base, layout, cards, per-page), body, then script by feature (start, pages, home, masonry packing, one piece per page such as weather, map, rooms, finance, pets), then the newest feature pieces, a closing piece and the tail. The count grows with the app and is shown on the About page.
+- `tools/build-dashboard.js` joins them into a small generated page, `ha/www/dashboard.html`, and one script, `dashboard.<code>.js`, whose name carries a code made from its contents, so a new version is never served from an old cached copy (packed `.gz` and `.br` copies are written beside both). It refuses to write it if the joined script does not parse (this catches two pieces declaring the same name). The built file is never edited by hand; `--check` proves pieces and output match. Build-time stats (lines of code, piece count) are stamped into the page.
 - `tools/deploy-dashboard.ps1` builds first, so what is copied to Home Assistant always matches the pieces.
 - Household values (teams, trips, rooms) are kept out of the code. They are entered in the app and saved in Home Assistant; a household's starting values can be loaded once from a private file that is never served from the open web folder.
 - Feature pieces register buttons with `Object.assign(ACT, {...})` and keep their own name prefix; `tools/namecheck.js` fails any clash.
@@ -87,6 +87,8 @@ Every card has a permanent home on the page it relates to (rain coming on Weathe
 - Hand-written `configuration.yaml`, automations and scripts, validated by `yamlcheck` before copying.
 - After copying, a reload trigger (a request sensor plus an automation) makes HA reload all YAML in under a minute with no restart. Only new integrations need a restart.
 - Integrations feed the pages: UPnP/SNMP network data, router device tracking, cameras with a self-heal automation, Waze, Music Assistant, Mealie, calendar, news, flights, space, fuel prices, package tracking, sports, finance from a published sheet, pet devices.
+- Live data: since 1.39 the page asks Home Assistant for compact live changes (`subscribe_entities`, about 85% smaller than full state messages) and falls back to full state updates if that does not answer within 10 seconds. One bad update or a failed load never stops later updates. Updates are applied in short slices so taps and scrolling stay smooth, and timers skip their ticks while a finger is scrolling.
+- Long lists (the Activity timeline, the change log, long Backlog sections) draw only the rows near the screen; the rest keep their height, so a card never changes size and Find in page and Print still see every row.
 - Third-party components come through HACS and are reinstallable.
 - Notifications are sent from HA automations to every phone's `notify.mobile_app_*` service, with Android settings (channel, importance, `car_ui`) and iPhone settings (sound, interruption level).
 - Published helper files (`www/nashboard_*.json`) carry backlog, usage, work status and the like; they hold no personal data.

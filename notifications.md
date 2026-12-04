@@ -8,7 +8,7 @@ title: Notifications
 
 Every notification Nashboard can send, in plain words. **Phone** means a push notification from Home Assistant to the phones that have the Home Assistant app; **Screen** means a pop-up, banner or chime on a Nashboard screen. Most can be switched off in **Settings → Alerts**, and the ones that go to phones only go to people who are set up to get them.
 
-This list is generated from the real automations and the Alerts sheet, and a check fails the build when a new notification is not described here, so it stays complete. Currently **44** notifications.
+This list is generated from the real automations and the Alerts sheet, and a check fails the build when a new notification is not described here, so it stays complete. Currently **45** notifications.
 
 ## Doors, cameras and packages
 
@@ -89,6 +89,7 @@ This list is generated from the real automations and the Alerts sheet, and a che
 | 7700 emergencies | Screen | A Home card when an aircraft squawks an emergency within 200 nautical miles. |
 | Connection lost | Screen | A banner and tone when the screen loses its connection to Home Assistant. |
 | New build sound | Screen | A short soft chime the first time a screen loads a new version (not overnight). |
+| AI assistant light sound | Screen | An optional soft sound when the title-bar AI light changes state. Off until a person turns it on; quiet at night. |
 | AI assistant started work | Screen | A note when the AI assistant starts a backlog item, plus a Home card while work is under way. |
 
 ## About the app itself

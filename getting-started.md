@@ -6,7 +6,7 @@ title: Getting started
 
 # Getting started
 
-Your first hour with Nashboard, in the order that works. Installing the two files is on [Set it up](setup.md); this
+Your first hour with Nashboard, in the order that works. Installing the three app files is on [Set it up](setup.md); this
 page starts once the dashboard opens.
 
 <div class="nb-chips"><span class="nb-chip">For the person setting it up</span><span class="nb-chip">Family members can skip to step 6</span></div>
@@ -45,8 +45,10 @@ go on their own. What you can do:
 - **Hide a card** from its ⋯ menu: for today, for good (just for you), or, as an admin, for everyone.
 - **Move a card** with Move in the same menu.
 - **Collapse a card** by tapping its top bar. Your choice is remembered on every screen you sign in to.
-- **Draw your house**: the **Your house** card (Settings → Household) sets the roof, walls, door, windows and trees of
-  the banner house, plus the mailbox, driveway, fence, shutters, garage door, lights and holiday decorations, and can suggest them from a photo. Other options: lawn tone, front walk, flower beds, hedge, trees (type and side), chimney, solar panels on the roof and a house number plaque.
+- **Import a photo of your house**: in the **Your house** card (Settings → Household), tap **Import / change house** and
+  take a photo of the front of your house. The banner house is drawn from it automatically (roof, colours, windows,
+  garage, mailbox, driveway and fence) for you to check, then you link the windows and porch light to your rooms and lights.
+  See [Start with a photo of your own house](home.md#start-with-a-photo-of-your-own-house).
 
 Every card also lives on at least one page of its own (Rain coming on Weather, Trash night on the Family Board), so hiding a Home copy
 never loses anything.

@@ -15,6 +15,27 @@ Home is the page most screens sit on. It has a banner at the top and a grid of c
 
 ## The banner
 
+### Start with a photo of your own house
+
+The banner house is meant to be **your** house, and the quickest way there is a picture. In **Settings → Household →
+Your house**, tap **Import / change house** and take or pick a photo of the front of your house. The look is made for
+you: the roof, wall colours, windows, garage, mailbox, driveway and fence are read from the photo and drawn in the
+banner's own style. One short review step (mailbox first) lets you correct anything it got wrong, and nothing is saved
+until you press Save.
+
+- **With an AI that can read photos** set up in Home Assistant, it reads the photo and says "Suggested from your photo".
+- **Without one,** the photo is read on the screen itself (it never leaves the device): colours, roof shape, how many
+  windows and whether there is a garage. Anything it is not sure about is said out loud and left for you.
+- **Then make it live.** After the import, link each window, the porch light and the lamp post to the room or light
+  it stands for (**Banner windows** on the System page, with Highlight to see which is which), and choose the extras:
+  solar panels that shimmer while producing, a garage door that shows open, a mailbox that glows while mail waits, and
+  holiday decorations. Each effect only appears when Home Assistant has what it needs.
+- **Change it any time:** import a new photo after a repaint or a new roof; your window links and extras stay.
+
+Drawing the house by hand is still possible in the same card, but a photo is the place to start.
+
+### What the banner shows
+
 - **House illustration** drawn in the browser, with day and night skies, stars and the moon. Windows light up
   when that room's lights are on; the porch light and lamp post follow the front-yard lights.
 - **Driveway and mailbox**: the mailbox stands on the outside edge of the driveway by default (you can move it, restyle it or recolour it in Your house) and swings its door open with envelopes when mail is

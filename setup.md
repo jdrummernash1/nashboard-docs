@@ -18,8 +18,8 @@ project. If you only want to look around first, see [Try the demo](#try-the-demo
 | Need | Why |
 |---|---|
 | **Home Assistant**, any install type, reachable from your screens | Nashboard is a page that runs inside it. It has no server of its own. |
-| **An admin sign-in** | To add the two files and the dashboard. Family members do not need to be admins. |
-| **The two app files**: `dashboard.html` and `dash-embed.js` | These two files are the whole app: the code is written as more than 450 source pieces but ships as these two. Optional extras (shared pictures, one-time starting values) are separate data files and never needed to run. They will come with a Nashboard release once downloads open (not yet). |
+| **An admin sign-in** | To add the app files and the dashboard. Family members do not need to be admins. |
+| **The three app files**: `dashboard.html`, its script `dashboard.<code>.js` and `dash-embed.js` | These three files are the whole app: the code is written as about 500 source pieces but ships as these three. The script's name carries a short code that changes with every version, so a screen never runs an old copy; `dashboard.html` names the script it needs. Packed `.gz` and `.br` copies of the page and script may sit beside them; they only make loading faster and are never needed. Optional extras (shared pictures, one-time starting values) are separate data files and never needed to run. They will come with a Nashboard release once downloads open (not yet). |
 | **A way to put files in Home Assistant's `config/www` folder** | The File editor, Studio Code Server or Samba add-on all work. |
 
 Nothing else is required. Every page beyond Home, Rooms and Weather appears once Home Assistant has what it needs
@@ -33,9 +33,9 @@ shows on every page.
 
 ## Install, step by step
 
-1. **Copy the two files** into `config/www/` in Home Assistant (create the `www` folder if it is not there, then
+1. **Copy the three files** into `config/www/` in Home Assistant (create the `www` folder if it is not there, then
    restart Home Assistant once so it starts serving the folder). They are now served at `/local/dashboard.html` and
-   `/local/dash-embed.js`.
+   `/local/dash-embed.js`; the page loads its script by itself.
 2. **Add the card as a resource.** Settings → Dashboards → the ⋮ menu → Resources → Add resource. URL
    `/local/dash-embed.js?v=1`, type **JavaScript module**. (Bump the `?v=` number whenever you replace the file.)
 3. **Make a dashboard for it.** Settings → Dashboards → Add dashboard → New dashboard from scratch. Give it a name and
@@ -116,7 +116,7 @@ card shows every saved setting with Undo, and a dated copy is kept every night.
 
 ## Updating
 
-Replace the two files in `config/www/` with the new ones and bump the resource's `?v=` number. Every open screen checks
+Replace the three app files in `config/www/` with the new ones and bump the resource's `?v=` number. Every open screen checks
 its own version every few minutes and reloads itself, so the whole house updates without anyone touching it. Saved
 data is never reset by an update.
 

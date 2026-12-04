@@ -4,7 +4,7 @@ title: Nashboard
 
 
 <div class="nb-hero">
-<div class="nb-kick">Nashboard 1.36 · for Home Assistant</div>
+<div class="nb-kick">Nashboard 1.40 · for Home Assistant</div>
 <h1>The screen shows <em>what matters right now</em>, and gets out of the way otherwise.</h1>
 <p class="nb-lead">A dashboard for wall tablets, phones and TVs. Cards appear on their own when something needs attention (a plane overhead, the garage left open, rain coming, trash night) and leave on their own when it no longer does.</p>
 <div class="nb-chips"><span class="nb-chip acc">More than 40 pages</span><span class="nb-chip">Runs inside Home Assistant</span><span class="nb-chip">Your data stays at home</span><span class="nb-chip">Local AI only, unless you allow more</span><span class="nb-chip">Phones, tablets, TVs</span></div>
@@ -19,14 +19,85 @@ title: Nashboard
 
 <!-- stats:start -->
 <style>.nbs{position:relative;border-radius:18px;overflow:hidden;margin:1.2rem 0 1.6rem;background:#0b0e14;box-shadow:0 10px 30px rgba(0,0,0,.25)}.nbs-v{display:block;width:100%;height:auto;aspect-ratio:1600/241;object-fit:cover;object-position:50% 0}.nbs-h{position:relative;padding:16px 18px 0;color:#fff}.nbs-h b{display:block;font-size:1.6rem;line-height:1.15;font-weight:700;color:#fff!important}.nbs-h span{display:block;margin-top:2px;font-size:.95rem;color:rgba(255,255,255,.85)}.nbs-g{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:14px 18px 0}.nbs-t{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#fff}.nbs-t b{display:block;font-size:1.5rem;line-height:1.2;font-weight:700;color:#fff}.nbs-t span{font-size:.82rem;color:rgba(255,255,255,.85)}@media (max-width:640px){.nbs-v{aspect-ratio:auto;height:120px;object-position:50% 0}.nbs-h{padding:12px 12px 0}.nbs-h b{font-size:1.3rem}.nbs-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 12px 0}.nbs-t{padding:10px 12px}.nbs-t b{font-size:1.2rem}}.nbs-u{position:relative;margin:12px 18px 0;padding-bottom:16px;font-size:.82rem;color:rgba(255,255,255,.9)}.nbs-u a{color:#ffd28a}</style>
-<div class="nbs"><img class="nbs-v" src="images/hero-live.jpg" alt="The Nashboard Home banner: the illustrated house with falling leaves and a scrolling strip of what needs attention"><div class="nbs-h"><b>Nashboard</b><span>The screen shows what matters right now, and gets out of the way otherwise.</span></div><div class="nbs-g"><div class="nbs-t"><b>60,629</b><span>Lines of custom code</span></div><div class="nbs-t"><b>$379k–$758k</b><span>Market value · about 5,052 developer hours</span></div><div class="nbs-t"><b>45</b><span>Pages</span></div><div class="nbs-t"><b>1.36</b><span>Version</span></div><div class="nbs-t"><b>81</b><span>Open backlog items</span></div><div class="nbs-t"><b>29</b><span>Open bugs</span></div><div class="nbs-t"><b>405</b><span>Changes shipped, last 7 days</span></div><div class="nbs-t"><b>439 · 236 · 89</b><span>Design ideas: Human · Claude · other projects</span></div><div class="nbs-t"><b>44</b><span>Most tasks running at once · record, Nov 26</span></div></div><p class="nbs-u">Updated Nov 26 2026 · <a href="changelog.html">Change log</a></p></div>
+<div class="nbs"><img class="nbs-v" src="images/hero-live.jpg" alt="The Nashboard Home banner: the illustrated house with falling leaves and a scrolling strip of what needs attention"><div class="nbs-h"><b>Nashboard</b><span>The screen shows what matters right now, and gets out of the way otherwise.</span></div><div class="nbs-g"><div class="nbs-t"><b>61,738</b><span>Lines of custom code</span></div><div class="nbs-t"><b>$386k–$772k</b><span>Market value · about 5,145 developer hours</span></div><div class="nbs-t"><b>45</b><span>Pages</span></div><div class="nbs-t"><b>1.40</b><span>Version</span></div><div class="nbs-t"><b>67</b><span>Open backlog items</span></div><div class="nbs-t"><b>9</b><span>Open bugs</span></div><div class="nbs-t"><b>4</b><span>Changes shipped, last 7 days</span></div><div class="nbs-t"><b>472 · 281 · 89</b><span>Design ideas: Human · Claude · other projects</span></div><div class="nbs-t"><b>44</b><span>Most tasks running at once · record, Nov 26</span></div></div><p class="nbs-u">Updated Dec 4 2026 · <a href="changelog.html">Change log</a></p></div>
 <!-- stats:end -->
 
 <!-- whatsnew:start -->
 <style>.wn{border:1px solid rgba(255,181,71,.45);background:rgba(255,181,71,.08);border-radius:16px;padding:14px 18px;margin:0 0 1.4rem}.wn h2{margin:0 0 .3rem;font-size:1.15rem;border:0}.wn p{margin:.2rem 0 .5rem;opacity:.85}.wn ul{margin:.3rem 0 0;padding-left:1.1rem}.wn li{margin:.18rem 0}.wn-b{display:inline-block;min-width:2.6em;font-weight:700;color:#d98a00}.wt{width:100%;border-collapse:collapse;font-size:.92rem}.wt th{text-align:left;font-weight:600;opacity:.75;padding:5px 6px;border-bottom:1px solid rgba(127,127,127,.35)}.wt td{padding:6px;border-bottom:1px solid rgba(127,127,127,.25);vertical-align:top}.wt .wm{text-align:center;width:64px}.wt th:nth-child(2),.wt th:nth-child(3){text-align:center}.wt .wg a{overflow-wrap:anywhere}@media(max-width:600px){.wt thead{display:none}.wt,.wt tbody,.wt tr{display:block}.wt tr{padding:7px 0;border-bottom:1px solid rgba(127,127,127,.25)}.wt td{display:inline-block;border:0;padding:2px 0}.wt td.wc{display:block;padding-bottom:5px}.wt td.wm:not(.on){display:none}.wt td.wm.on{width:auto;margin-right:6px;padding:2px 8px;border-radius:10px;background:rgba(127,127,127,.18)}.wt td.wm.on::before{content:attr(data-l) " "}.wt td.wg:not(:empty)::before{content:"GitHub: "}}</style>
-<div class="wn"><h2>What's new · Nashboard 1.36</h2>
-<p>Everything since Nashboard 1.0 came out · updated Nov 26 2026 · <a href="changelog.html">full change log</a></p>
+<div class="wn"><h2>What's new · Nashboard 1.40</h2>
+<p>Everything since Nashboard 1.0 came out · updated Dec 4 2026 · <a href="changelog.html">full change log</a></p>
 <table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
+<tr><td><span class="wn-b">1.40</span> Testing release. 1.39 phone checks and the full deadcheck done</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Home scroll stall fixed (cards no longer swap places or re-sort on live updates)</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Camera Full window fills the screen + Column layout</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Start-up never stuck (stale-page check, time limits, still-loading line)</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Arriving home lights picked in the app</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Toolbox add flows separated</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Top bar status line wraps</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> Up next title</td><td></td></tr>
+<tr><td><span class="wn-b">1.40</span> 12 docs pictures retaken (Human + Claude). Known: phone scroll check flaky (one 54-70 ms task, filed for 1.41)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.40</span> Top bar redesign follows as 1.40a</td><td></td></tr>
+<tr><td><span class="wn-b">1.39</span> Big clean-out</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Medicine card shows new medicines and doses at once (also 1.38a)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Now playing covers all media (artwork or TV/pause icon on every player tab, 'players' wording, Playing on the phone bar)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Undo on every delete (about 15 kinds, no more confirm boxes)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Emailed packages retry a failed save</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Size caps refuse with a message instead of dropping the oldest (bedtime books, bookshelf, picture frame, hobby spend)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Quiet hours save retries and says so</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Workouts and energy bills keep the big-shrink guard</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Private-data move no longer stalls for a second person</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Surprise shares match by person</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Bills due early next month show at month end</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Camera 24-hour line keyboard pick</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Repeat dinner retry and calm empty line</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Dishwasher Cancel, kid schedule on wall screens and other review follow-ups</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Car-art SVG filter tightened (security slice)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Lighter live data (subscribe_entities, about 85% smaller changes, falls back after 10 s; one bad update or failed load no longer stalls updates)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Brotli copies of the page files</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> ColMap cache, pgxEnsure escape, masonView guard</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Three scripts no longer run during phone swipes</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Empty Jot add hint. Checks: static + desktop sweeps passed in full</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.39</span> Phone sweep passed gap + tap on all pages and five more checks on 28 pages</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Moving a card never makes the page jump (lifting re-packs nothing; drop target shown as an accent bar; only cards between old and new place slide on drop; new rule + movecheck enforces it, 4,293 -> 0 px at 412)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Camera views never flash (frames swap in only after decode)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Self-update no longer reloads screens over its own pattern text (Family cards invisible fixed)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> System cards show in about 1 s at 412 (was 2.2-2.7 s)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Long lists draw only what is on screen (Activity 7,400 -> 1,600 nodes, changelog card 3,400 -> 280, Backlog 12,000 -> 7,500)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> State updates run in 12 ms slices</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Timers skip ticks while a finger scrolls</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Quiet hours row shows again (start-up throw fixed)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Empty Jot Add hints instead of doing nothing</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Calendar past-day text easier to read</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.38</span> Checks: rightnowcheck/slidercheck/deadcheck run in parts, camflashcheck and startcheck added, movecheck/devicecheck/gesturecheck fixed. Open: phone scrolling at live size, start-up chunk split held back (no gain)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Full merge of every open branch (merge-137; thermo-136 held back)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Camera full window fills its cells again</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Glass theme reaches the bottom</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> TV page has no What's new and an 8 px safe margin</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Art slides fall back to 843 px</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Packages shows "Status as of" and red Not recent (delivered never stale)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Print shopping list works in the HA frame</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Medicine to-dos link per child (whole-word names)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Lite mode keeps pets</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Tapping a Home card title opens its page</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Use stats survive builds (nashboard_card_use v2 with migration)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Home default order (weather, live game, next events)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Interface scale zooms the whole page</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Hardware details on desktop</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Weather is a standard card</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> AI session light on the title bar (optional sound)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Phone indicators on the name line</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Duplicate Family agenda and Network host panel become links</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Touch sliders 102 of 102</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Everyone-left notification once per departure (Free AI draft + Claude fix)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Battery: nothing draws while hidden, 134 screen-only timers paused, idle phones update every 2 s</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Card fold repacks one card</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Settings page 2,699 -> 1,638 nodes</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> One live-size test mode</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Pantry layout 3.8 s -> 0.1 s</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Off-screen cards skip rendering</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Scroll holds updates while a finger moves</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> 8 Fable review fixes</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td><span class="wn-b">1.37</span> Sweep fixes (contrast, tap sizes, weather outlines). Open, carried to 1.38: phone scrolling at live size, calmcheck Family after Home, cardfoldcheck Family, devicecheck (machine was at 97% CPU), rightnowcheck incomplete, 16 checks not run (see)</td><td><span class="src src-c">Claude</span></td></tr>
 <tr><td><span class="wn-b">1.36</span> Jot it down fast at live size (newest 20 with Show all, Undo on remove; fold and unfold about 30 ms)</td><td><span class="src src-h">Human</span></td></tr>
 <tr><td><span class="wn-b">1.36</span> Calendar redesign (Agenda view on phones, one compact toolbar, readable month and week, weather off the date, no jump)</td><td><span class="src src-h">Human</span><a class="src src-g" href="https://github.com/FamousWolf/week-planner-card" title="FamousWolf/week-planner-card on GitHub">GitHub · week-planner-card</a></td></tr>
 <tr><td><span class="wn-b">1.36</span> Compact All lights slider with a % label</td><td><span class="src src-h">Human</span></td></tr>
@@ -238,6 +309,7 @@ with local AI only unless you allow more.
 - [Home page](home.md): the banner, every Home card, and how the order is decided
 - [All pages](pages.md): every page, with a screenshot of each
 - [Every feature](features.md): the complete list, including every automatic Home card
+- [From recipe to shopping list](recipe-to-list.md): one feature start to finish: import a recipe, shop for only what is missing, cook it step by step
 - [Themes](themes.md): every look, light and dark, and the accent colours
 - [Nashboard 1.0](release-1.0.md): what is in the first release
 - [FAQ](faq.md): the questions people ask first

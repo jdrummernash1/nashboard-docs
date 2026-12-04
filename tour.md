@@ -100,7 +100,7 @@ A step-by-step look at every page of Nashboard, in the order you would meet them
 <div class="tour-count">Step 5 of 41</div>
 <h2>Cameras</h2>
 <img src="images/tour/tour-cameras.jpg" alt="The Cameras page with demo data" loading="lazy">
-<p>Live camera views in one place, with the same cameras available as a quick tile group on Home.</p>
+<p>Live camera views in one place, with the same cameras available as a quick tile group on Home. Pictures swap in only when the next frame is ready, so a view never flashes.</p>
 <div class="tour-nav"><a href="#s-rooms">&larr; Rooms</a><a class="nx" href="#s-moresetup">More to set up &rarr;</a></div>
 </section>
 
@@ -252,7 +252,7 @@ A step-by-step look at every page of Nashboard, in the order you would meet them
 <div class="tour-count">Step 24 of 41</div>
 <h2>Now Playing</h2>
 <img src="images/tour/tour-music.jpg" alt="The Now Playing page: a TV playing a nature documentary, with playback buttons and a volume slider" loading="lazy">
-<p>What is playing in each room, with browse and play controls.</p>
+<p>What every player in the house is playing (speakers, TVs and cast devices), with artwork, browse and play controls.</p>
 <div class="tour-nav"><a href="#s-recipes">&larr; Recipes</a><a class="nx" href="#s-finance">Finance &rarr;</a></div>
 </section>
 

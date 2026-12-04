@@ -6,71 +6,11 @@ title: Change log
 
 Everything shipped, newest first. Each build is a small batch of improvements. See [Every feature](features.md) for the full list.
 
-Updated Nov 26 2026.
+Updated Dec 4 2026.
 
 <p class="src-key"><b>Where each change came from</b>, in the Source column: <span class="src src-h">Human</span> asked for by the family · <span class="src src-c">Claude</span> suggested by Claude, or a fix Claude found in its own checks and reviews · <span class="src src-f">Free AI</span> found by a free AI helper · <span class="src src-g">GitHub</span> an open source project that inspired it (linked). Early builds with no record of who asked show no badge.</p>
 
-## Versions 1.34 to 1.36 · Nov 26 2026
-
-<table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
-<tr><td>Jot it down fast at live size (newest 20 with Show all, Undo on remove; fold and unfold about 30 ms)</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Calendar redesign (Agenda view on phones, one compact toolbar, readable month and week, weather off the date, no jump)</td><td><span class="src src-h">Human</span><a class="src src-g" href="https://github.com/FamousWolf/week-planner-card" title="FamousWolf/week-planner-card on GitHub">GitHub · week-planner-card</a></td></tr>
-<tr><td>Compact All lights slider with a % label</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Sliders work by touch on the floor bar, room cards and room pages</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Changelog shown as a table with Human, Claude and Other GitHub columns</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Home Assistant updates are cheap (page updates at most every 0.6 s, entity index rebuilt only when entities change, cached scans: Home 9.7 to 4.3 s, Rooms 8.2 to 3.6 s, System 6.4 to 1.2 s of CPU per 10 s at live size)</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Cards update in place instead of being rebuilt</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/bigskysoftware/idiomorph" title="bigskysoftware/idiomorph on GitHub">GitHub · idiomorph</a><a class="src src-g" href="https://github.com/patrick-steele-idem/morphdom" title="patrick-steele-idem/morphdom on GitHub">GitHub · morphdom</a></td></tr>
-<tr><td>Home entity updates in place, Right now, Family and Kids redraw less often</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>System Right now no longer rebuilt every pack, Batteries shows the lowest 30</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Packages refreshes batched and cards appear already placed</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Planes map error fixed and page headers measured correctly</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Faster text fitting</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Calmer animations</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Lazy images and load yielding</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Heavy parsing in a worker</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Google sync for chores, wall quick add, email filing and document import</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Undo on 14 more deletes, Family load guard, toggles stay flipped, sitter cards, family inbox and TV mail-truck picture kept off wall screens, contrast fixes. New checks: live-size test data, page speed limits, jotperfcheck, slidercheck, synccheck, rules audit, stuck watchdog, binding CPU governor</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Inline Web Worker (062-worker.js) for backlog text derive, quote parse and Bitcoin fit, main-thread fallback, equality test</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Animations: pause while scrolling, transform/opacity-only loops (rain, snow, shimmer, equaliser, pulses, glow), calm set on phones</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Deep polish release. Full 4-part code review of every dashboard piece (Claude in four chats, free helpers pre-reviewing 8 files): about 50 fixes, including garage add forms that never worked, family inbox emails lost when filing failed, the Mail today card on wall screens, Undo on 5 deletes, wall-screen camera privacy, speaker timers, double announcements, wall note length, litter trend, repeat dinner, dishwasher and finance parsing, retry loops, and contrast fixes. Pets page first placement is always final. Bigger findings filed under Bugs. Docs read-through (Fable): 12 pages updated for 1.34, stale facts fixed, intros, no personal hardware details. Full deadcheck: no dead controls found</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Sticky note button back at the top right of the Home banner</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>All lights bar (all on, all off, brightness, Undo) on every floor and room</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Compact Medicine card and a dose-log-only doctor export</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>About page opens with Nashboard OS then the credits roll, idea counts Human vs Claude vs other projects on About and the docs banner, moonshot line</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Planes services card can no longer grow over Right now</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Pets page no longer flickers or jumps (cards swapped in place, page shown once ready), camera alerts card shows the last phone alert</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Wellbeing sharing asks before showing on wall screens</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Google sync write path with a waiting queue, retries, Undo and a Settings block (Tasks card first)</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Jump-bar groups can be folded (saved per person)</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Deadcheck tests in chunks (Home 95 and Rooms 77 controls, none dead)</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>ESP32-C6 nursery bedtime and salt sensor configs drafted</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Portable design guides and an always-on Try the demo button on the docs</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>13 new ideas for 1.36 posted to Suggested by Claude</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>About 25 fixes (lost regex backslashes in NAS alerts, recipe times and cook timers; Wi-Fi icons all showing off; a carry-out list that could be saved over after a failed load; a room-preset save before load; two retry loops)</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Portable design models drafted (HA dashboard and generic GUI design guides,)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
-<tr><td>Try the demo button on the docs home (opens the demo instructions until a public demo address is set)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
-<tr><td>Top bar Undo button now the same size as the other buttons</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Typing in Jot it down never raises a &quot;would remove entries&quot; warning, with a savecheck guard</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Plant care limits and problem badges on Hobbies</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/Olen/homeassistant-plant" title="Olen/homeassistant-plant on GitHub">GitHub · homeassistant-plant</a><a class="src src-g" href="https://github.com/Olen/lovelace-flower-card" title="Olen/lovelace-flower-card on GitHub">GitHub · lovelace-flower-card</a></td></tr>
-<tr><td>Meals today card with missed-meal line on Pets</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/jjjonesjr33/petlibro" title="jjjonesjr33/petlibro on GitHub">GitHub · petlibro</a><a class="src src-g" href="https://github.com/RobertD502/home-assistant-petkit" title="RobertD502/home-assistant-petkit on GitHub">GitHub · home-assistant-petkit</a></td></tr>
-<tr><td>Parcel app sensors as a Packages source</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/jmdevita/parcel-ha" title="jmdevita/parcel-ha on GitHub">GitHub · parcel-ha</a><a class="src src-g" href="https://github.com/ha-parcel-integrations/ha-parcel-aggregator" title="ha-parcel-integrations/ha-parcel-aggregator on GitHub">GitHub · ha-parcel-aggregator</a></td></tr>
-<tr><td>Automation ideas card on System</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/ITSpecialist111/ai_automation_suggester" title="ITSpecialist111/ai_automation_suggester on GitHub">GitHub · ai_automation_suggester</a></td></tr>
-<tr><td>ISS accuracy label and where-to-look chart, plane watch list (wildcards, quiet hours, snooze, photo), weather now marker and legend, indoor comfort and mould-risk score on Air</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Everyone-home privacy, generic hardware PC match, spoken alerts save-on-change, to-do list load failure line with retry, family inbox grown-ups only, idempotent to-do dose, chore credit from the tick, one garage warning at the chosen time, reward approve needs a grown-up, weekend plan privacy</td><td></td></tr>
-<tr><td>PTZ joystick with tap-to-aim in the camera live view</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/deekay2153/ultimate-hikvision-nvr-card" title="deekay2153/ultimate-hikvision-nvr-card on GitHub">GitHub · ultimate-hikvision-nvr-card</a></td></tr>
-<tr><td>Vacuum map with live position, tap-a-room cleaning and your own floor image</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/gdelagardelle/t90-map-card" title="gdelagardelle/t90-map-card on GitHub">GitHub · t90-map-card</a></td></tr>
-<tr><td>Finance gets three private cards: Left before next paycheck, Budgets and Debt payoff</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/moeckjeremy/ledger-home-finance" title="moeckjeremy/ledger-home-finance on GitHub">GitHub · ledger-home-finance</a></td></tr>
-<tr><td>Lite mode for old tablets, phones and Kindles (Settings &gt; This screen), with a one-time suggestion on slow screens</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Credit myB0B/HA-SlimDash</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/myB0B/HA-SlimDash" title="myB0B/HA-SlimDash on GitHub">GitHub · HA-SlimDash</a></td></tr>
-<tr><td>Page swipe spot avoids card 3-dot hit areas</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Card swipe steps use the first visible card and clean up synced state. Check-only, no app change</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Swipe a Home card left to turn it off for good (right still hides for today), both with Undo</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Gesturecheck step 4b</td><td><span class="src src-h">Human</span></td></tr>
-<tr><td>Backlog de-duplicated and shipped 1.23-1.26 items ticked and moved to Done</td><td><span class="src src-c">Claude</span></td></tr>
-<tr><td>Merge driver so release merges keep ticks and never duplicate lines</td><td><span class="src src-c">Claude</span></td></tr>
-</tbody></table>
-
-## Versions 1.23 to 1.33
+## Versions 1.23 to 1.40 · Nov 19 2026
 
 <table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
 <tr><td>Home &quot;Overhead&quot; card: photo shows only once loaded (falls back to Planespotters if the first photo fails), header padding fixed, distance no longer cut off, model not repeated</td><td><span class="src src-h">Human</span></td></tr>
@@ -163,6 +103,124 @@ Updated Nov 26 2026.
 <tr><td>Hardware cards compact under the new rule</td><td><span class="src src-h">Human</span></td></tr>
 <tr><td>The Jot it down list clears filed ideas by itself, only from an admin screen, never deleting</td><td><span class="src src-h">Human</span></td></tr>
 <tr><td>Medicine logs kept 14 days</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 4 2026: Hotfix (no build change). Phones stuck on &quot;Loading your home&quot;: a cached dashboard page named a script that a deploy had deleted. Retired scripts are now replaced by a small reload stand-in instead of deleted</td><td></td></tr>
+<tr><td>Stand-ins written on the Pi for all 43 past script names</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 4 2026: Version 1.40 (BUILD .305), testing release. 1.39 phone checks and the full deadcheck done</td><td></td></tr>
+<tr><td>Home scroll stall fixed (cards no longer swap places or re-sort on live updates)</td><td></td></tr>
+<tr><td>Camera Full window fills the screen + Column layout</td><td></td></tr>
+<tr><td>Start-up never stuck (stale-page check, time limits, still-loading line)</td><td></td></tr>
+<tr><td>Arriving home lights picked in the app</td><td></td></tr>
+<tr><td>Toolbox add flows separated</td><td></td></tr>
+<tr><td>Top bar status line wraps</td><td></td></tr>
+<tr><td>Up next title</td><td></td></tr>
+<tr><td>12 docs pictures retaken (Human + Claude). Known: phone scroll check flaky (one 54-70 ms task, filed for 1.41)</td><td></td></tr>
+<tr><td>Top bar redesign follows as 1.40a</td><td></td></tr>
+<tr><td>Dec 4 2026: Hotfix 1.40a. Lines of code in the top bar, About page and Market value tidbit showed ~4k instead of ~61.7k: an old runtime count of the page only landed after the build-time count and overwrote it</td><td><span class="src src-h">Human</span></td></tr>
+</tbody></table>
+
+## Versions 1.37 to 1.39
+
+<table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
+<tr><td>Moving a card never makes the page jump (lifting re-packs nothing; drop target shown as an accent bar; only cards between old and new place slide on drop; new rule + movecheck enforces it, 4,293 -&gt; 0 px at 412)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Camera views never flash (frames swap in only after decode)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Self-update no longer reloads screens over its own pattern text (Family cards invisible fixed)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>System cards show in about 1 s at 412 (was 2.2-2.7 s)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Long lists draw only what is on screen (Activity 7,400 -&gt; 1,600 nodes, changelog card 3,400 -&gt; 280, Backlog 12,000 -&gt; 7,500)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>State updates run in 12 ms slices</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Timers skip ticks while a finger scrolls</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Quiet hours row shows again (start-up throw fixed)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Empty Jot Add hints instead of doing nothing</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Calendar past-day text easier to read</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Checks: rightnowcheck/slidercheck/deadcheck run in parts, camflashcheck and startcheck added, movecheck/devicecheck/gesturecheck fixed. Open: phone scrolling at live size, start-up chunk split held back (no gain)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Full merge of every open branch (merge-137; thermo-136 held back)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Camera full window fills its cells again</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Glass theme reaches the bottom</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>TV page has no What's new and an 8 px safe margin</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Art slides fall back to 843 px</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Packages shows &quot;Status as of&quot; and red Not recent (delivered never stale)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Print shopping list works in the HA frame</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Medicine to-dos link per child (whole-word names)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Lite mode keeps pets</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Tapping a Home card title opens its page</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Use stats survive builds (nashboard_card_use v2 with migration)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Home default order (weather, live game, next events)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Interface scale zooms the whole page</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Hardware details on desktop</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Weather is a standard card</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>AI session light on the title bar (optional sound)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Phone indicators on the name line</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Duplicate Family agenda and Network host panel become links</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Touch sliders 102 of 102</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Everyone-left notification once per departure (Free AI draft + Claude fix)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Battery: nothing draws while hidden, 134 screen-only timers paused, idle phones update every 2 s</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Card fold repacks one card</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Settings page 2,699 -&gt; 1,638 nodes</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>One live-size test mode</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Pantry layout 3.8 s -&gt; 0.1 s</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Off-screen cards skip rendering</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Scroll holds updates while a finger moves</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>8 Fable review fixes</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Sweep fixes (contrast, tap sizes, weather outlines). Open, carried to 1.38: phone scrolling at live size, calmcheck Family after Home, cardfoldcheck Family, devicecheck (machine was at 97% CPU), rightnowcheck incomplete, 16 checks not run (see)</td><td><span class="src src-c">Claude</span></td></tr>
+</tbody></table>
+
+## Versions 1.34 to 1.36
+
+<table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
+<tr><td>Jot it down fast at live size (newest 20 with Show all, Undo on remove; fold and unfold about 30 ms)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Calendar redesign (Agenda view on phones, one compact toolbar, readable month and week, weather off the date, no jump)</td><td><span class="src src-h">Human</span><a class="src src-g" href="https://github.com/FamousWolf/week-planner-card" title="FamousWolf/week-planner-card on GitHub">GitHub · week-planner-card</a></td></tr>
+<tr><td>Compact All lights slider with a % label</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Sliders work by touch on the floor bar, room cards and room pages</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Changelog shown as a table with Human, Claude and Other GitHub columns</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Home Assistant updates are cheap (page updates at most every 0.6 s, entity index rebuilt only when entities change, cached scans: Home 9.7 to 4.3 s, Rooms 8.2 to 3.6 s, System 6.4 to 1.2 s of CPU per 10 s at live size)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Cards update in place instead of being rebuilt</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/bigskysoftware/idiomorph" title="bigskysoftware/idiomorph on GitHub">GitHub · idiomorph</a><a class="src src-g" href="https://github.com/patrick-steele-idem/morphdom" title="patrick-steele-idem/morphdom on GitHub">GitHub · morphdom</a></td></tr>
+<tr><td>Home entity updates in place, Right now, Family and Kids redraw less often</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>System Right now no longer rebuilt every pack, Batteries shows the lowest 30</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Packages refreshes batched and cards appear already placed</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Planes map error fixed and page headers measured correctly</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Faster text fitting</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Calmer animations</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Lazy images and load yielding</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Heavy parsing in a worker</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Google sync for chores, wall quick add, email filing and document import</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Undo on 14 more deletes, Family load guard, toggles stay flipped, sitter cards, family inbox and TV mail-truck picture kept off wall screens, contrast fixes. New checks: live-size test data, page speed limits, jotperfcheck, slidercheck, synccheck, rules audit, stuck watchdog, binding CPU governor</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Inline Web Worker (062-worker.js) for backlog text derive, quote parse and Bitcoin fit, main-thread fallback, equality test</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Animations: pause while scrolling, transform/opacity-only loops (rain, snow, shimmer, equaliser, pulses, glow), calm set on phones</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Deep polish release. Full 4-part code review of every dashboard piece (Claude in four chats, free helpers pre-reviewing 8 files): about 50 fixes, including garage add forms that never worked, family inbox emails lost when filing failed, the Mail today card on wall screens, Undo on 5 deletes, wall-screen camera privacy, speaker timers, double announcements, wall note length, litter trend, repeat dinner, dishwasher and finance parsing, retry loops, and contrast fixes. Pets page first placement is always final. Bigger findings filed under Bugs. Docs read-through (Fable): 12 pages updated for 1.34, stale facts fixed, intros, no personal hardware details. Full deadcheck: no dead controls found</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Sticky note button back at the top right of the Home banner</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>All lights bar (all on, all off, brightness, Undo) on every floor and room</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Compact Medicine card and a dose-log-only doctor export</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>About page opens with Nashboard OS then the credits roll, idea counts Human vs Claude vs other projects on About and the docs banner, moonshot line</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Planes services card can no longer grow over Right now</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Pets page no longer flickers or jumps (cards swapped in place, page shown once ready), camera alerts card shows the last phone alert</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Wellbeing sharing asks before showing on wall screens</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Google sync write path with a waiting queue, retries, Undo and a Settings block (Tasks card first)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Jump-bar groups can be folded (saved per person)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Deadcheck tests in chunks (Home 95 and Rooms 77 controls, none dead)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>ESP32-C6 nursery bedtime and salt sensor configs drafted</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Portable design guides and an always-on Try the demo button on the docs</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>13 new ideas for 1.36 posted to Suggested by Claude</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>About 25 fixes (lost regex backslashes in NAS alerts, recipe times and cook timers; Wi-Fi icons all showing off; a carry-out list that could be saved over after a failed load; a room-preset save before load; two retry loops)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Portable design models drafted (HA dashboard and generic GUI design guides,)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Try the demo button on the docs home (opens the demo instructions until a public demo address is set)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Top bar Undo button now the same size as the other buttons</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Typing in Jot it down never raises a &quot;would remove entries&quot; warning, with a savecheck guard</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Plant care limits and problem badges on Hobbies</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/Olen/homeassistant-plant" title="Olen/homeassistant-plant on GitHub">GitHub · homeassistant-plant</a><a class="src src-g" href="https://github.com/Olen/lovelace-flower-card" title="Olen/lovelace-flower-card on GitHub">GitHub · lovelace-flower-card</a></td></tr>
+<tr><td>Meals today card with missed-meal line on Pets</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/jjjonesjr33/petlibro" title="jjjonesjr33/petlibro on GitHub">GitHub · petlibro</a><a class="src src-g" href="https://github.com/RobertD502/home-assistant-petkit" title="RobertD502/home-assistant-petkit on GitHub">GitHub · home-assistant-petkit</a></td></tr>
+<tr><td>Parcel app sensors as a Packages source</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/jmdevita/parcel-ha" title="jmdevita/parcel-ha on GitHub">GitHub · parcel-ha</a><a class="src src-g" href="https://github.com/ha-parcel-integrations/ha-parcel-aggregator" title="ha-parcel-integrations/ha-parcel-aggregator on GitHub">GitHub · ha-parcel-aggregator</a></td></tr>
+<tr><td>Automation ideas card on System</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/ITSpecialist111/ai_automation_suggester" title="ITSpecialist111/ai_automation_suggester on GitHub">GitHub · ai_automation_suggester</a></td></tr>
+<tr><td>ISS accuracy label and where-to-look chart, plane watch list (wildcards, quiet hours, snooze, photo), weather now marker and legend, indoor comfort and mould-risk score on Air</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Everyone-home privacy, generic hardware PC match, spoken alerts save-on-change, to-do list load failure line with retry, family inbox grown-ups only, idempotent to-do dose, chore credit from the tick, one garage warning at the chosen time, reward approve needs a grown-up, weekend plan privacy</td><td></td></tr>
+<tr><td>PTZ joystick with tap-to-aim in the camera live view</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/deekay2153/ultimate-hikvision-nvr-card" title="deekay2153/ultimate-hikvision-nvr-card on GitHub">GitHub · ultimate-hikvision-nvr-card</a></td></tr>
+<tr><td>Vacuum map with live position, tap-a-room cleaning and your own floor image</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/gdelagardelle/t90-map-card" title="gdelagardelle/t90-map-card on GitHub">GitHub · t90-map-card</a></td></tr>
+<tr><td>Finance gets three private cards: Left before next paycheck, Budgets and Debt payoff</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/moeckjeremy/ledger-home-finance" title="moeckjeremy/ledger-home-finance on GitHub">GitHub · ledger-home-finance</a></td></tr>
+<tr><td>Lite mode for old tablets, phones and Kindles (Settings &gt; This screen), with a one-time suggestion on slow screens</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Credit myB0B/HA-SlimDash</td><td><span class="src src-c">Claude</span><a class="src src-g" href="https://github.com/myB0B/HA-SlimDash" title="myB0B/HA-SlimDash on GitHub">GitHub · HA-SlimDash</a></td></tr>
+<tr><td>Page swipe spot avoids card 3-dot hit areas</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Card swipe steps use the first visible card and clean up synced state. Check-only, no app change</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Swipe a Home card left to turn it off for good (right still hides for today), both with Undo</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Gesturecheck step 4b</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Backlog de-duplicated and shipped 1.23-1.26 items ticked and moved to Done</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Merge driver so release merges keep ticks and never duplicate lines</td><td><span class="src src-c">Claude</span></td></tr>
 </tbody></table>
 
 ## Versions 1.15 to 1.26

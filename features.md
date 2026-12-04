@@ -71,6 +71,51 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Demo and speed (1.11, 1.12):** the demo house is generated from the screenshot sample house, the Home page uses far less CPU when idle, and background work waits until you stop scrolling. |  |  |  |
 | **First-screen check:** a quality check fails any page whose main card starts too far down or leaves the first screen mostly empty. | ✓ | ✓ |  |
 
+## New in 1.35 to <!-- ver -->1.40<!-- /ver -->
+
+Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
+
+**1.39**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Now playing covers all media (1.39):** every media player gets a tab on Now playing, with its artwork or a TV or pause icon, and phones show a Playing bar ([Now Playing](pages.md#now-playing)). | ✓ |  |  |
+| **Medicine card shows changes at once (1.39):** a new medicine or a logged dose appears right away, even with Edit open ([Medicine & fever](#medicine--fever)). | ✓ |  |  |
+| **Undo on every delete (1.39):** about 15 kinds of deletes happen at once with an Undo toast instead of a confirm box; full lists refuse new items with a message instead of dropping the oldest ([Whole app](pages.md#home)). |  | ✓ |  |
+| **Lighter live data (1.39):** the page asks Home Assistant for compact live changes, about 85% smaller, and one bad update or failed load never stops later ones ([App architecture](app-architecture.md)). |  | ✓ |  |
+
+**1.38**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Moving a card never makes the page jump (1.38):** lifting a card leaves the others in place, an accent bar marks where it will land, and only the cards in between slide on drop ([Home](pages.md#home)). | ✓ |  |  |
+| **Camera views never flash (1.38):** a new frame swaps in only once it is ready, so a picture never blinks ([Cameras](pages.md#cameras)). | ✓ |  |  |
+| **Long lists draw only what is on screen (1.38):** the Activity timeline, the change log card and long Backlog sections keep their full height but draw only the rows near the screen, so they open and scroll much faster; Find in page and Print still see every row. |  | ✓ | inokawa/virtua, tbranyen/hyperlist (ideas) |
+| **Faster System page on phones (1.38):** its cards show in about a second on a phone. |  | ✓ |  |
+
+**1.37**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Tap a Home card's title to open its page (1.37).** | ✓ |  |  |
+| **Interface scale zooms the whole page (1.37)** and Home starts in a sensible default order: weather, a live game, then the next events. | ✓ |  |  |
+| **Packages say how fresh they are (1.37):** "Status as of" on every package and a red Not recent when tracking has gone quiet; delivered packages never go stale ([Packages](pages.md#packages)). | ✓ |  |  |
+| **AI session light (1.37):** an optional light on the title bar, with an optional sound, while an AI helper is working on the dashboard. | ✓ |  |  |
+| **Battery friendly (1.37):** nothing draws while a screen is hidden, screen-only timers pause, and idle phones update every 2 seconds. | ✓ | ✓ |  |
+| **Card usage survives new versions (1.37):** the counts Smart layout uses are kept through every build ([Smart layout](pages.md#home-smart-layout)). | ✓ |  |  |
+
+**1.35 and 1.36**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Calendar redesign (1.36):** Agenda view on phones, one compact toolbar, readable month and week ([Calendar](pages.md#calendar)). | ✓ |  | FamousWolf/week-planner-card |
+| **Jot it down is fast with many ideas (1.36):** newest 20 with Show all, and Undo on remove. | ✓ |  |  |
+| **Sliders work by touch (1.36)** on the floor bar, room cards and room pages, with a compact All lights slider and a % label ([Rooms](pages.md#rooms-all-lights-bar)). | ✓ |  |  |
+| **Cards update in place (1.36):** live changes update a card's contents instead of rebuilding it, so nothing flickers. |  | ✓ | bigskysoftware/idiomorph, patrick-steele-idem/morphdom (ideas) |
+| **Deep polish (1.35):** a full review of every piece of the app, about 50 fixes. |  | ✓ |  |
+
+---
+
 ## New in 1.27 to 1.34
 
 Newest first. Same columns as the [change log](changelog.md): the **Human** column (✓) = asked for by the family; the **Claude** column (✓) = suggested by Claude, from its own suggestion review. Each is described on its page, and ideas taken from other open-source projects are listed in the [credits](credits.md).
@@ -808,7 +853,7 @@ Made as a **trailing record of what was given**, with quick buttons.
   and sliders keep their own gestures. Switch in Alerts & notifications.
 - **Legends everywhere**: any card, map or chart whose colours, line styles or symbols carry meaning has a legend for
   every one of them (the Space sky dial, the Planes map, the Map path, the Bitcoin chart; the radar has its colour bar).
-- **Self-updating**: every screen reloads itself when a new version is deployed, but waits while someone is typing.
+- **Self-updating**: every screen reloads itself when a new version is deployed, but only once it is idle: never while someone is typing or touching it.
   The first time a screen loads a new build it plays a short, soft **chime** with the "updated" message (once per build
   per screen, never in quiet hours or on Calm/Off, with a switch in Settings), so you hear that the wall screens updated.
 - **One safe data store**: every saved setting goes through one layer that reads the latest copy and merges it, so two
