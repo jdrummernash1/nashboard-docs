@@ -253,7 +253,7 @@ html body .main-content a.nb-pn-p:hover,html body .main-content a.nb-pn-n:hover{
 @media (max-width:760px){.nb-listen{right:8px;left:8px;width:auto;bottom:calc(70px + env(safe-area-inset-bottom));max-height:70vh}.nb-listenbtn span{display:none}}
 @media (prefers-reduced-motion:reduce){.nb-listen,.nb-listenbtn{transition:none;animation:none}}
 
-/* Where each change came from (Jarrett, Nov 26: "easy to identify the source of the change"): one Source column of labelled, colour-coded
+/* Where each change came from (owner request, Nov 26): one Source column of labelled, colour-coded
    badges instead of three narrow check-mark columns whose headers wrapped one letter per line on phones. Used by the Change log and What's new. */
 :root{--src-h-tx:#a9cdff;--src-h-bg:rgba(90,155,255,.17);--src-c-tx:#ffc06a;--src-c-bg:rgba(255,181,71,.16);--src-g-tx:#86dca0;--src-g-bg:rgba(70,190,110,.16);--src-f-tx:#d2b6ff;--src-f-bg:rgba(170,120,255,.17)}
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){--src-h-tx:#1b4f9c;--src-h-bg:rgba(40,110,220,.11);--src-c-tx:#8a4600;--src-c-bg:rgba(230,140,20,.14);--src-g-tx:#1a6a33;--src-g-bg:rgba(40,150,80,.12);--src-f-tx:#5a2ba0;--src-f-bg:rgba(120,70,220,.11)}}

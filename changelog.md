@@ -6,11 +6,11 @@ title: Change log
 
 Everything shipped, newest first. Each build is a small batch of improvements. See [Every feature](features.md) for the full list.
 
-Updated Dec 4 2026.
+Updated Dec 7 2026.
 
 <p class="src-key"><b>Where each change came from</b>, in the Source column: <span class="src src-h">Human</span> asked for by the family · <span class="src src-c">Claude</span> suggested by Claude, or a fix Claude found in its own checks and reviews · <span class="src src-f">Free AI</span> found by a free AI helper · <span class="src src-g">GitHub</span> an open source project that inspired it (linked). Early builds with no record of who asked show no badge.</p>
 
-## Versions 1.23 to 1.40 · Nov 19 2026
+## Versions 1.23 to 1.45 · Nov 19 2026
 
 <table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
 <tr><td>Home &quot;Overhead&quot; card: photo shows only once loaded (falls back to Planespotters if the first photo fails), header padding fixed, distance no longer cut off, model not repeated</td><td><span class="src src-h">Human</span></td></tr>
@@ -116,6 +116,20 @@ Updated Dec 4 2026.
 <tr><td>12 docs pictures retaken (Human + Claude). Known: phone scroll check flaky (one 54-70 ms task, filed for 1.41)</td><td></td></tr>
 <tr><td>Top bar redesign follows as 1.40a</td><td></td></tr>
 <tr><td>Dec 4 2026: Hotfix 1.40a. Lines of code in the top bar, About page and Market value tidbit showed ~4k instead of ~61.7k: an old runtime count of the page only landed after the build-time count and overwrote it</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 6 2026: Version 1.41 (BUILD .306), bug fixes everywhere + clean TV cast screen. TV cast: smooth radar (still frames, no reloads), redraw only on change, fixed chips/edges/pet/caption. Bug sweeps on every page (planes map crash, banner marquee crash, sticky notes form, Ask AI picker, Workout blank at bedtime, fever Done on the wall screen, hardware maker twice, calendar today contrast, Colour -&gt; Color). Tap targets 44 px+ on every page at 412 and 1640. Lighter live updates (25-40% less work), text fit in one pass, whole-page redraws never blank a page (Home included), short Right now cards no longer stretched, top bar no longer grows after load. Phone Home scroll now passes on a quiet PC</td><td></td></tr>
+<tr><td>Desktop Home and tablet Family scroll left for 1.42</td><td></td></tr>
+<tr><td>Dec 6 2026: Hotfix 1.41a: every map shows real detail. TV radar now NOAA radar over a detailed map with town, road and water names (same smooth animation)</td><td></td></tr>
+<tr><td>TV Planes map sharp at 1080p and 4K with names</td><td></td></tr>
+<tr><td>Map page, Planes page and the weather radar card sharp on high-resolution screens with names</td><td></td></tr>
+<tr><td>New mapdetailcheck. Also in this build: ten scroll slow spots cut (tablet Family worst pause 983 to under 150 ms) and NB_CLOCK for checks</td><td></td></tr>
+<tr><td>Dec 6 2026: Version 1.42 (BUILD .307): Send to Home. Every card menu (except on Home) has Send to Home: a live copy on Home, saved per person, follows Home swipes (right = hide for today, saved with the person; left = off for good). Also: checks can fake the time of day (NB_CLOCK)</td><td></td></tr>
+<tr><td>Docs version marker fixed</td><td></td></tr>
+<tr><td>Dec 6 2026: Version 1.43 (BUILD .308): smoother Home and Backlog scrolling. Right now cards that appear or go away are patched in place (Home froze about 700 ms, now 20-55 ms)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>The card packer reads sizes before it writes and runs in slices</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>A work-status refresh no longer redraws the whole Backlog between two swipes (116 ms stutter)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 6 2026: Version 1.44 (BUILD .309): TV idle display and recipe amounts. Cast → Setup for one TV → Show when the TV is idle: Home Assistant casts the TV dashboard when that TV's screensaver starts or it sits idle (never wakes an off TV). Recipe steps now show amounts for short ingredient names (&quot;add the 2 tablespoons oil&quot;)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.45 (BUILD .310): Markets futures and a security fix. The Home Markets card shows S&amp;P, Dow and Nasdaq futures when the market is closed</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Embedded Home Assistant cards and the Commute settings use the person's real admin flag (security review slice 2) . Docs published (every 5 versions)</td><td><span class="src src-h">Human</span></td></tr>
 </tbody></table>
 
 ## Versions 1.37 to 1.39

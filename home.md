@@ -81,6 +81,12 @@ connection status. Its buttons sit tight, and text that does not fit scrolls ins
 
 Commute trips live on the Commute page; Home shows Leave soon and On the way home only when they matter. Every card has a ⋯ menu in its header (Full window, Move, Collapse, Hide for today, Hide just for me, How it works), and tapping a card's top bar collapses or expands it.
 
+**Cards you sent to Home (1.42).** Any card on another page can be sent here from its ⋯ menu (**Send to Home**). Home then
+shows a live copy of it, placed with the other Home cards; its ⋯ menu has **Remove from Home** and **Open page**. The list is
+saved with your sign-in, so each person has their own. A sent card hides like every Home card: swipe right for today (on all
+your screens), swipe left to turn it off for good (Customize menu → Hidden cards brings it back), each with Undo. See
+[Things every page has](pages.md#things-every-page-has).
+
 - **Collapsed cards show a one-line summary** in the header (weather, air, UV, commute, cameras, calendar, packages, trash night, the Litter-Robot and more).
 - **Cards stay locked in place**: collapsing or expanding one never makes the others jump columns.
 - **Move** in the card menu lets you drag a card to a new spot. The order is shared, so every screen shows the same layout.
@@ -263,6 +269,8 @@ The app has 141 automatic Home cards. This table is written from the app's own l
 | My bills due | From 5 days past the due day to 3 days before it, until you tick it paid. | Tap Paid to tick it for this month; the Finance page shows the whole checklist. |
 
 <!-- homecards:end -->
+
+The **Markets** card adds a compact futures row while the stock market is closed: S&P 500, Dow and Nasdaq index futures (shown as S&P fut, Dow fut and Nasdaq fut) with their change and percent, from the same free Yahoo Finance quotes as the index cards. A failed refresh keeps the last good numbers, and once they are more than 20 minutes old the row says "as of" with the time.
 
 Every one of these also lives on its own page's **Right now** card (see [Every feature](features.md#home-automatic-cards) for which page owns which). Add `?popdemo=1` to the dashboard address to preview every pop-up card with sample text.
 

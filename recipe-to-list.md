@@ -7,7 +7,7 @@ title: From recipe to shopping list
 # From recipe to shopping list
 
 One feature, start to finish: a recipe goes in, the shopping list comes out without the things you already have, and
-the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.40<!-- /ver -->. The pictures use the
+the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.45<!-- /ver -->. The pictures use the
 made-up demo house.
 
 ![Recipes page](images/recipes.jpg)
@@ -22,7 +22,8 @@ the shopping list for you, and neither one knows that you bought eggs on Tuesday
 Nashboard fixes the three gaps:
 
 1. **Every step carries its own amounts.** Cook mode puts the quantity right into the step ("whisk in the **2 cups**
-   flour"), so you never look back at the ingredient list.
+   flour"), so you never look back at the ingredient list. Short ingredient names get their amount too (1.44): "add the
+   oil" becomes "add the **2 tablespoons** oil".
 2. **The shopping list subtracts the pantry.** Only what you are missing goes on the list.
 3. **It is one place.** The recipe, the meal plan, the pantry and the list are the same app on every screen, so the
    phone in the shop shows what the kitchen tablet just added.

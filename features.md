@@ -71,9 +71,20 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Demo and speed (1.11, 1.12):** the demo house is generated from the screenshot sample house, the Home page uses far less CPU when idle, and background work waits until you stop scrolling. |  |  |  |
 | **First-screen check:** a quality check fails any page whose main card starts too far down or leaves the first screen mostly empty. | ✓ | ✓ |  |
 
-## New in 1.35 to <!-- ver -->1.40<!-- /ver -->
+## New in 1.35 to <!-- ver -->1.45<!-- /ver -->
 
 Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
+
+**1.41 to 1.45**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Markets futures (1.45):** while the stock market is closed, the Home Markets card adds S&P 500, Dow and Nasdaq futures with their change ([Home](home.md)). | ✓ |  |  |
+| **Show when the TV is idle (1.44):** a switch under Cast → Setup for one TV makes Home Assistant show the TV dashboard whenever that TV goes idle or its screensaver starts; a TV that is off is never woken ([Display](pages.md#display)). | ✓ |  |  |
+| **Recipe step amounts (1.44):** Cook mode writes the amount into steps that name an ingredient briefly, such as "add the 2 tablespoons oil" ([From recipe to shopping list](recipe-to-list.md)). | ✓ |  |  |
+| **Smoother scrolling (1.43):** Right now cards that appear or go away are patched in place instead of redrawing Home, the card packer works in small slices, and the Backlog no longer redraws between swipes. |  | ✓ |  |
+| **Send to Home (1.42):** every card menu outside Home has Send to Home, which puts a live copy of the card on your own Home; it hides with the usual Home swipes ([Things every page has](pages.md#things-every-page-has)). | ✓ |  |  |
+| **Every map shows real detail (1.41a):** TV radar and TV Planes map, the Map page, the Planes page and the radar card all show a detailed base map with names, sharp on high-resolution screens and TVs ([Map](pages.md#map)). | ✓ | ✓ |  |
 
 **1.39**
 
