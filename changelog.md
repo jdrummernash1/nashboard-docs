@@ -10,7 +10,7 @@ Updated Dec 7 2026.
 
 <p class="src-key"><b>Where each change came from</b>, in the Source column: <span class="src src-h">Human</span> asked for by the family · <span class="src src-c">Claude</span> suggested by Claude, or a fix Claude found in its own checks and reviews · <span class="src src-f">Free AI</span> found by a free AI helper · <span class="src src-g">GitHub</span> an open source project that inspired it (linked). Early builds with no record of who asked show no badge.</p>
 
-## Versions 1.23 to 1.45 · Nov 19 2026
+## Versions 1.23 to 1.50 · Nov 19 2026
 
 <table class="srct"><thead><tr><th>Change</th><th>Source</th></tr></thead><tbody>
 <tr><td>Home &quot;Overhead&quot; card: photo shows only once loaded (falls back to Planespotters if the first photo fails), header padding fixed, distance no longer cut off, model not repeated</td><td><span class="src src-h">Human</span></td></tr>
@@ -130,6 +130,20 @@ Updated Dec 7 2026.
 <tr><td>Dec 6 2026: Version 1.44 (BUILD .309): TV idle display and recipe amounts. Cast → Setup for one TV → Show when the TV is idle: Home Assistant casts the TV dashboard when that TV's screensaver starts or it sits idle (never wakes an off TV). Recipe steps now show amounts for short ingredient names (&quot;add the 2 tablespoons oil&quot;)</td><td><span class="src src-h">Human</span></td></tr>
 <tr><td>Dec 7 2026: Version 1.45 (BUILD .310): Markets futures and a security fix. The Home Markets card shows S&amp;P, Dow and Nasdaq futures when the market is closed</td><td><span class="src src-h">Human</span></td></tr>
 <tr><td>Embedded Home Assistant cards and the Commute settings use the person's real admin flag (security review slice 2) . Docs published (every 5 versions)</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.46 (BUILD .311): smoother swipes, private data on shared screens, faster start. A swipe start no longer counts as a tap and redraws wait until swiping stops</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Private Right now rows and the Family AI summary are hidden on wall, TV, kiosk and guest screens</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Phone start-up does about 20% fewer layout passes (sticky-notes double pack, Weather check out of the first draw, page fade-in)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.47 (BUILD .312): Labs tidy, Right now remove, faster first pack. Labs &quot;coming soon&quot; pages are hidden until built</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Right now has &quot;Remove from this page&quot; (comes back from Hidden cards or Cards on this page)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>The Pantry filter that did nothing is gone</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Home's first card pack is about 15% faster on phones</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.48 (BUILD .313): smooth Home scrolling and what the app sends out. Catch-up work waits until a swipe series ends, the radar stops measuring while scrolling (scrollcheck 412 passes most runs)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Security review slice 4: the page fetcher only fetches public addresses, and locations sent to outside services are rounded</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.49 (BUILD .314): a smoother start. Home places cards further down the page from heights remembered on the last visit, and the banner mailbox and holiday decorations draw after the Home cards show (first screen of cards 1482 -&gt; 1184 ms)</td><td><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.49a (BUILD .314): TV radar is radar only, and Open buttons in sheets work. The Display radar no longer shows the NWS alert layer, whose &quot;area shapes did not load&quot; box covered the map</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>The Cast sheet's &quot;Options for this screen&quot; Open and the chime sheet's notifications link open their page again. Also carries the 1.50 review fixes so far (radar time limits, private Send to Home cards off shared screens, two-TV idle toggles, 15 s limit on outside requests)</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.49b (BUILD .314): the &quot;Show when the TV is idle&quot; switch saves. It never reached Home Assistant before (wrong order of settings in its save), so no TV was ever on the idle list. castcheck now tests it</td><td><span class="src src-h">Human</span></td></tr>
+<tr><td>Dec 7 2026: Version 1.50 (BUILD .315): deep polish release, and the nearest plane on the TV. The TV plane map shows a photo card of the nearest plane within 3 nm . Deep polish: a code review of every piece in four parts (TV radar gives up on stalled frames, the radar waits for a location, cards sent to Home from private pages stay off shared screens, two TVs keep their own idle switch, 39 outside requests now stop after 15 s), a full dead-control sweep of 38 pages at desktop and phone width (0 dead; the sitter medicine Edit redraws at once), a new link check, and an Opus read-through of every docs page</td><td><span class="src src-h">Human</span><span class="src src-c">Claude</span></td></tr>
 </tbody></table>
 
 ## Versions 1.37 to 1.39

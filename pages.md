@@ -14,7 +14,7 @@ title: All pages
 - **Family:** [Kids](#kids) · [Pets](#pets) · [Guest](#guest) · [Sitter monitor](#sitter-monitor) · [Wellbeing](#wellbeing) · [Workout](#workout) · [Hobbies](#hobbies)
 - **Out & about:** [Commute](#commute) · [Map](#map) · [Air & Allergy](#air--allergy) · [Planes](#planes) · [Space](#space)
 - **Fun & info:** [Now Playing](#now-playing) · [Sports](#sports) · [Finance](#finance) · [Multi-view](#multi-view)
-- **Labs:** [Browser](#labs) · [3D Printer](#labs) · [Energy](#labs-energy-and-bills)
+- **Labs:** [Browser](#labs) · [Energy](#labs-energy-and-bills)
 - **System:** [Network](#network--storage) · [Settings](#settings) · [Hardware](#hardware) · [About](#about)
 
 <!-- pagemap:end -->
@@ -45,7 +45,7 @@ left- or right-handed phones).
   dog timer on Pets, Leave soon on Commute). Everything quiet folds into one line, **All quiet · 8 things watched** (or
   **and 6 quiet** under the live rows); tap it to see the whole list; whether that fold is open is remembered for you on every device. A row for something the house does not have (no
   UPS, no pool reading, no car that charges) is left out, and a quiet row says the real state ("Garage door: Closed")
-  or what it watches for. Home only shows copies while they matter. When a page has two or more Right now cards they sit together in one softly highlighted container labelled Right now; a single card stays plain.
+  or what it watches for. Private rows (and the Family AI summary) are left out on shared screens: the TV, wall and kiosk screens, and screens in guest mode. Home only shows copies while they matter. **Remove from this page** in the Right now card's ⋯ menu takes Right now off that page just for you (saved with your account, so it follows you to every screen); it comes back from the toast's Undo, Customize menu → Hidden cards, System → Hidden cards, or the Right now switch at the top of **Cards on this page**, on phones and computers alike. When a page has two or more Right now cards they sit together in one softly highlighted container labelled Right now; a single card stays plain.
 - **Set-up and settings cards come after the page's own cards**, never above them, so a page opens on its content. Cards that are still waiting to be set up fold into one **More to set up · N** card at the very end of the page; tap it to show them.
 - **The card ⋯ menu** on every card's header opens right under its own button, on every screen: Full window, Collapse, Hide for today and Hide just for me (with a confirm;
   admins can also turn a card off for everyone). It also lists the card's **related settings** above How this works (a Settings entry that runs the card's own set-up button, the exact settings of cards that have them such as Bedtime settings or the trash and recycling schedule, and "Shows on the ... page" for a Home card that belongs to another page). New cards get these entries automatically. Hidden cards come back from Customize menu → Hidden cards or the System
@@ -58,7 +58,8 @@ left- or right-handed phones).
   is placed like any other Home card (your Move choices and order by use still apply, and nothing jumps while Home is open).
   It hides exactly like other Home cards: **swipe right** (or Hide for today) hides it until tomorrow, on every screen you
   sign in to; **swipe left** turns it off for good just for you, and Customize menu → Hidden cards brings it back. Both show
-  an Undo. Private and grown-ups cards never show on a wall screen's Home.
+  an Undo. Private and grown-ups cards never show on a wall screen's Home, and a card sent from a private page or card
+  stays off every shared screen (the TV, wall and kiosk screens, and screens in guest mode).
 - **Move and How this works** are in the same menu. While Move mode is on, a **Cancel move** button sits beside Done so you can leave without changing the order. Move drags a card to a new spot (the order is shared by every
   screen), and How this works opens a short plain explanation of the card. **Moving never makes the page jump (1.38):** lifting a card leaves every other card where it is, an accent bar shows where it will land, and on drop only the cards between the old and the new place slide over.
 - **Tap a card's top bar** to collapse or expand it. Buttons and links in the header still work as normal. What you
@@ -84,7 +85,7 @@ left- or right-handed phones).
 
 ## More on every page
 
-- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.45<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
+- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.50<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
 - **Phone and tablet page bar:** the bottom bar fits as many page buttons as the width allows and slides sideways through every page, Frequent pages first, then the groups in menu order as tinted segments (no heading words), with **More** always pinned at the end. Buttons are at least 48 px.
 - **Card text fills the card:** card titles (and marked main values) grow in a few steps, up to one and a half times, to use the room the card already has. No card gets taller, and sizes stay close from card to card.
 - **Home Assistant toolbar hidden:** inside the Home Assistant app the dashboard fills the whole screen, with Home Assistant's own title bar hidden. Tap or click five times quickly anywhere to show it for a minute (a short note confirms), and five more to hide it again. Other Home Assistant dashboards keep their toolbar.
@@ -566,8 +567,9 @@ per screen, which screens, night dimming). Casting creates or refreshes a view f
 dashboard, so the TV still knows which one it is after a reload. Home's cards show as a strip on the radar and camera screens; a pet peeks in
 from a corner now and then.
 
-- **TV maps with detail (1.41a):** the TV radar is live radar over a detailed base map with town, road and water names (same smooth animation), and the TV Planes map is sharp at 1080p and 4K with names.
-- **Plane map beside the radar:** the TV view shows the live plane map next to the weather radar, each fitted to its half (stacked in tall rectangles on tall screens).
+- **TV maps with detail (1.41a):** the TV radar is live radar over a detailed base map with town, road and water names (same smooth animation), and the TV Planes map is sharp at 1080p and 4K with names. If the radar service stops answering, the TV keeps the last good
+  frames and tries again later instead of freezing (1.50).
+- **Plane map beside the radar:** the TV view shows the live plane map next to the weather radar, each fitted to its half (stacked in tall rectangles on tall screens). When a plane is within 3 nautical miles, a small photo card of the nearest one sits in the top-left corner of the plane map; the radar beside it shows radar only, with no alert shapes over the map.
 - **Live games window:** while games are live, tapping the games card opens a large window with team stats for every live game, up to four side by side (score, period and clock, records, ranking, win chance, timeouts and shots where the sports sensors report them). It shows only while games are live and saves nothing.
 - **Casting to a bedroom TV is more forgiving:** any cast screen that is not a speaker shows in the Cast list, a sleeping TV is woken first (through its remote entity if it has one, otherwise the cast device itself) and given up to 25 seconds, the cast retries once, and a TV that stays offline gets a plain message instead of a silent failure.
 - **Cast strip:** the strip along the bottom of the cast screen uses the same scrolling chips and info as the Home banner.
@@ -581,7 +583,8 @@ A display can be a **picture frame**: when nobody is in the room it shows a full
 
 - **Wake on approach:** per screen, in Settings under This screen, pick presence, motion or camera person sensors. When one sees someone, the screen wakes: the page undims, and the screen is switched on and brightened through the Fully Kiosk integration in Home Assistant, or woken with the companion app's screen-on command. After the room has been empty and untouched for a while it dims again; an optional setting limits this to night. A fully dark screen can only be woken from Home Assistant itself, so the same idea is also provided as an automation sketch. Settings are saved in Home Assistant under a random screen label, not a name.
 - **Nest Hub kitchen view:** a cast target can show a compact kitchen screen instead of the rotation: clock, timers, the out-the-door list, dishwasher, leftovers and today's events. Choose it in the Cast sheet under Setup for one TV.
-- **Show when the TV is idle:** under Setup for one TV, a switch makes that TV show the TV dashboard by itself whenever it goes idle or its screensaver starts, like an ambient display. Home Assistant does the casting, so no screen has to be open. A TV that is switched off is never woken, and anything playing is left alone.
+- **Show when the TV is idle:** under Setup for one TV, a switch makes that TV show the TV dashboard by itself whenever it goes idle or its screensaver starts, like an ambient display. Home Assistant does the casting, so no screen has to be open. A TV that is switched off is never woken, and anything playing is left alone. Each TV keeps its own switch, even when two
+  are changed quickly one after the other (1.50).
 - **Wall display setup checklist:** a card on the Kitchen room page with live checks, and a Wall display group in Device setup.
 - **TV big-type cards:** on the Display view, chosen Home and Right now cards (Today at a glance, reading tonight, gaming and achievements, laundry, leak, UPS and printer alerts, bills due, the mail truck, the doorbell and person at the door) use a large-type look readable from across the room. Buttons and links are dropped because nothing can be tapped on a TV, long text is trimmed, and only the first few rows show (two for the doorbell and person at the door).
 
@@ -976,11 +979,11 @@ phone scroll with a soft fade.
 
 ## Labs
 
-![3D printer (Labs)](images/printer.jpg)
-
 Experiments: a **Browser** for quick look-ups (just the bar: back and reload, a bookmarks dropdown and the address with
-voice; tools behind a ⋯ menu; reopens your last page on each device; in Full window it works like a real browser) and a
-3D printer monitor.
+voice; tools behind a ⋯ menu; reopens your last page on each device; in Full window it works like a real browser).
+
+Pages and features that are not built yet are not shown at all (no "coming soon" pages or notes): the planned 3D printer
+page stays hidden until it works, and an old link to it opens Home. A connected 3D printer already shows on the Hardware page.
 
 ### Labs: Energy and bills
 

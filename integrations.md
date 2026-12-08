@@ -14,6 +14,9 @@ each one powers, how to set it up, and its limits.
 **Pages and cards hide themselves when their source isn't there.** If you don't have a camera, there's no Cameras page;
 if Google Tasks isn't set up, the Tasks card shows a short setup note to admins only. Nothing breaks.
 
+**What goes out.** A location sent to a public service is rounded first, and a request that gets no answer within 15
+seconds is dropped (the last good value stays on screen). Web pages read through Home Assistant must be public addresses.
+
 Quick map:
 
 | Page or card | Home Assistant integrations | Free public services |

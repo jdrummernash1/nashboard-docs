@@ -7,7 +7,7 @@ title: Every feature
 # Every feature
 
 The complete list of what Nashboard does, written the way each piece was asked for: what it should feel like to use,
-not just what it is. Everything here is built and running unless it is marked **(planned)**. Screenshots elsewhere in
+not just what it is. Everything here is built and running; ideas not built yet are listed only under [Planned](#planned-from-the-backlog). Screenshots elsewhere in
 these docs use a made-up demo house.
 
 **The big idea:** the screen shows what matters right now and gets out of the way otherwise. Cards appear by
@@ -71,9 +71,23 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Demo and speed (1.11, 1.12):** the demo house is generated from the screenshot sample house, the Home page uses far less CPU when idle, and background work waits until you stop scrolling. |  |  |  |
 | **First-screen check:** a quality check fails any page whose main card starts too far down or leaves the first screen mostly empty. | ✓ | ✓ |  |
 
-## New in 1.35 to <!-- ver -->1.45<!-- /ver -->
+## New in 1.35 to <!-- ver -->1.50<!-- /ver -->
 
 Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
+
+**1.46 to 1.50**
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Nearest plane on the TV (1.50):** the TV plane map shows a small photo card of the closest plane within 3 nautical miles, with its flight, distance, height and speed; nothing shows when none is that close ([Pages](pages.md)). | ✓ |  |  |
+| **TV radar is radar only (1.49a):** the radar on the TV screen shows no weather-alert shapes or status boxes over the map; the Weather page radar keeps its alert layer. | ✓ |  |  |
+| **Sheet buttons and the idle switch fixed (1.49a, 1.49b):** Open under Options for this screen, the doorbell chime notifications link and Show when the TV is idle work again. | ✓ |  |  |
+| **Outside requests never hang (1.50):** weather, map, music and other calls to outside services give up after 15 seconds, the TV radar gives up on a stalled frame, and the radar waits for a location before it looks up the nearest station; the last good picture or value stays on screen. |  | ✓ |  |
+| **Private cards stay private (1.46, 1.50):** private Right now rows, the Family AI summary and cards sent to Home from a private page are left out on the TV, wall, kiosk and guest screens ([Things every page has](pages.md#things-every-page-has)). | ✓ | ✓ |  |
+| **Remove Right now from a page (1.47):** the Right now card's ⋯ menu has Remove from this page, just for you; it comes back from Undo, Hidden cards or Cards on this page ([Things every page has](pages.md#things-every-page-has)). | ✓ |  |  |
+| **Nothing "coming soon" (1.47):** Labs pages that are not built yet stay out of the menu until they work ([Labs](pages.md#labs)). | ✓ |  |  |
+| **What the app sends out (1.48):** the page fetcher only reads public web addresses, and a location sent to an outside service is rounded first. | ✓ |  |  |
+| **Smoother phones (1.46 to 1.49):** a swipe start no longer counts as a tap, catch-up work waits until a swipe ends, and Home places its cards sooner from the heights it remembers (first screen of cards about 20% faster). |  | ✓ |  |
 
 **1.41 to 1.45**
 
@@ -685,7 +699,8 @@ opened it gets an **UPDATED** dot.
   top-bar buttons don't fit on a phone, they scroll with a soft fade at the end.
 - **Design Studio**: see [below](#design-studio).
 - **Labs**: a **Browser** (just the bar: back and reload, bookmarks, address with voice; tools behind a ⋯ menu; reopens
-  your last page on each device; in Full window it works like a real browser) and a 3D printer page.
+  your last page on each device; in Full window it works like a real browser). Labs pages that are not built yet stay
+  hidden until they work.
 
 ### Kitchen tablet
 
@@ -739,7 +754,6 @@ Made as a **trailing record of what was given**, with quick buttons.
   active ingredient, on the card and when logging a dose.
 - **Phone notification** the minute an every-few-hours medicine is OK to give again.
 - Shows on the Family Board, the Nursery room and Home (Medicine and Fever cards).
-- Planned: dose by weight and a "sick day" Home card.
 
 ---
 
@@ -761,7 +775,6 @@ Made as a **trailing record of what was given**, with quick buttons.
 - **Litter box** status, drawer and litter level, faults and history.
 - **Pet notes** from the Guest page show (and edit) here.
 - **Pet characters from a photo**: a photo suggests the coat colour and pattern, with a before and after drawing; the photo stays on the device.
-- More pet reactions **(planned)**.
 
 ---
 
@@ -928,5 +941,5 @@ Not built yet:
 - Package tracking through the postal service's own developer feed.
 - Medicine dose by weight and a "sick day" Home card.
 - More pet reactions.
-- A 3D printer page (the Labs page is a placeholder).
+- A 3D printer page in Labs (hidden until it works; a connected 3D printer already shows on the Hardware page).
 - A database add-on behind the saved-data layer.

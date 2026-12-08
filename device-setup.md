@@ -17,6 +17,8 @@ What each kind of device needs for Nashboard to work fully. The same checklist i
 - Keep the screen awake: turn off the display's screen timeout or screensaver, and keep the casting device powered.
 - Check auto refresh: the data should update on its own. After a dashboard update, reload the display once.
 - Set night dimming in Cast settings.
+- Optional: **Show when the TV is idle** (Cast → Setup for one TV) has Home Assistant show the TV view whenever that TV
+  goes idle or its screensaver starts; a TV that is off is never woken. Each TV keeps its own switch.
 - Tap the screen once after it loads. Some TVs block chimes and the intercom until the first touch or button press.
 
 ## Kitchen tablet (wall display)

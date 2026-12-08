@@ -7,7 +7,7 @@ title: From recipe to shopping list
 # From recipe to shopping list
 
 One feature, start to finish: a recipe goes in, the shopping list comes out without the things you already have, and
-the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.45<!-- /ver -->. The pictures use the
+the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.50<!-- /ver -->. The pictures use the
 made-up demo house.
 
 ![Recipes page](images/recipes.jpg)

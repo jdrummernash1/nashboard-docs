@@ -84,7 +84,8 @@ Commute trips live on the Commute page; Home shows Leave soon and On the way hom
 **Cards you sent to Home (1.42).** Any card on another page can be sent here from its ⋯ menu (**Send to Home**). Home then
 shows a live copy of it, placed with the other Home cards; its ⋯ menu has **Remove from Home** and **Open page**. The list is
 saved with your sign-in, so each person has their own. A sent card hides like every Home card: swipe right for today (on all
-your screens), swipe left to turn it off for good (Customize menu → Hidden cards brings it back), each with Undo. See
+your screens), swipe left to turn it off for good (Customize menu → Hidden cards brings it back), each with Undo. A card sent
+from a private page stays off shared screens (TV, wall, kiosk and guest mode). See
 [Things every page has](pages.md#things-every-page-has).
 
 - **Collapsed cards show a one-line summary** in the header (weather, air, UV, commute, cameras, calendar, packages, trash night, the Litter-Robot and more).

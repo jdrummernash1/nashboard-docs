@@ -90,7 +90,15 @@ fetched from the browser directly. They use one small command. Add it, then rest
 ```yaml
 rest_command:
   fetch_page:
-    url: "{{ url }}"
+    # Only public web addresses: IP addresses and local names (your router, add-ons) are refused.
+    url: >-
+      {%- set u = url | string | trim -%}
+      {%- set m = u | regex_findall('^[Hh][Tt][Tt][Pp][Ss]?://([^/:?#@ ]+)(?::[0-9]{1,5})?(?:[/?#]|$)') -%}
+      {%- set h = (m | first | lower) if m else '' -%}
+      {%- set ok = h and '.' in h and ('%c' | format(92)) not in u
+           and h is not match('^((0x[0-9a-f]*|[0-9]+)([.]|$))+$')
+           and h is not search('(^|[.])(localhost|local|lan|internal|intranet|home|corp|arpa|localdomain|nip[.]io|sslip[.]io|localtest[.]me)[.]?$') -%}
+      {%- if ok -%}{{ u }}{%- else -%}https://blocked.invalid/{%- endif -%}
     method: get
     timeout: 20
     headers:

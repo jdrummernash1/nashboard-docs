@@ -56,7 +56,7 @@ Home Assistant and from what you enter.
 
 - A car app for Android Auto and CarPlay is a design prototype only. Today the car uses the Home Assistant app's own
   favourites.
-- The 3D printer page in Labs is a placeholder.
+- The 3D printer page in Labs was a placeholder (since 1.47 it stays hidden until it is built).
 
 ## Can I install it?
 

@@ -18,7 +18,7 @@ A working Home Assistant and an admin sign-in. Nashboard is three files inside H
 or account of its own. See [Set it up](setup.md).
 
 **Can I download it now?**
-Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.45<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
+Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.50<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
 
 **Does it cost anything?**
 There is no charge and no subscription. If it is useful to you, you can
@@ -76,7 +76,7 @@ minutes so the screen does not flicker, and says when the situation clears. The 
 
 **Can I hide a card?**
 Yes, from its ⋯ menu: for today, for good (just for you), or, as an admin, for everyone. Hidden cards come back from
-Menu pages → Hidden cards or the System page.
+Customize menu → Hidden cards or the System page.
 
 **What decides the order on Home?**
 Priority. Urgent cards (a leak, a power cut, someone at the door) come first, then what needs doing today, then the
@@ -85,7 +85,8 @@ banner.
 
 **What is "Right now" on each page?**
 The live cards that belong to that page. Everything quiet folds into one line ("All quiet · 8 things watched") that
-you can open. Rows for things your house does not have are not shown.
+you can open. Rows for things your house does not have are not shown. If you do not want it on a page, **Remove from
+this page** in its ⋯ menu takes it off just for you; Undo, Customize menu → Hidden cards or Cards on this page bring it back.
 
 **Will a big notice take over my screen?**
 Not unless you ask for it. Card change notices are off by default. When switched on they are only for urgent cards,

@@ -81,7 +81,8 @@ Other settings that live elsewhere:
   (screen off too) about low planes overhead, a Space Station pass 10 minutes before, and 7700 emergencies within 200 nm.
 - **Menu order**: My order, or Most used (visit counts follow you; Home and the tab bar stay put).
 - **Quiet rows fold**: whether a page's "All quiet" fold is open or shut is remembered for you.
-- **Hidden cards**: cards you hid with the ⋯ menu's Hide just for me (bring them back from Customize menu → Hidden cards).
+- **Hidden cards**: cards you hid with the ⋯ menu's Hide just for me, and Right now cards you took off a page with Remove
+  from this page (bring them back from Customize menu → Hidden cards).
 - **Theme colour**: one of seven accents (Interface scale).
 - **Hand**: left- or right-handed phone layout (Interface scale → Hand).
 - **User manual link**: kept for every user, remembered on each screen.
