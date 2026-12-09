@@ -1,0 +1,5 @@
+Fonts used by the Almanac look of the dashboard (self-hosted copies, latin subset, from Google Fonts):
+- Libre Franklin (nashboard_font_franklin.woff2), Copyright 2015 The Libre Franklin Project Authors
+- Source Serif 4 (nashboard_font_serif.woff2), Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+- Manufacturing Consent (nashboard_font_consent.woff2), Copyright 2023 The Manufacturing Consent Project Authors
+All three are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org/open-font-license-official-text/

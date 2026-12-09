@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0d0f13">
+  <meta name="theme-color" content="#14120f">
   <title>{% if page.title and page.url != '/' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
   <meta name="description" content="{{ site.description }}">
@@ -48,6 +48,7 @@
     <nav class="nb-nav" aria-label="Main">{{ navlinks }}</nav>
     <a class="nb-coffee" href="https://buymeacoffee.com/jdrummernash1" target="_blank" rel="noopener"><svg class="nb-ic" aria-hidden="true"><use href="#i-coffee"/></svg><span>Buy me a coffee</span></a>
     <button class="nb-listenbtn" type="button" aria-expanded="false" aria-controls="nb-listen" title="Listen to the docs"><svg class="nb-ic" aria-hidden="true"><use href="#i-listen"/></svg><span>Listen</span></button>
+    <label class="nb-look" title="Show the screenshots in another look"><span>Look</span><select aria-label="Screenshots in this look"><option value="almanac">Almanac</option><option value="classic">Classic</option><option value="paper">Paper</option><option value="glass">Glass</option><option value="bold">Bold</option></select></label>
     <button class="nb-theme" type="button" aria-label="Switch between dark and light theme" title="Dark / light"><svg class="nb-ic"><use href="#i-theme"/></svg></button>
   </header>
   <main id="content" class="main-content{% if u == '/' or u == '/index.html' %} nb-home{% endif %}">
@@ -118,6 +119,24 @@
       <nav class="nl-list" aria-label="Chapters"></nav>
     </div>
   </section>
+  <script>
+  /* Look switch (Dec 8 2026, 1.55): every look a person can pick in the app has its own screenshots. Almanac (the default look) lives in
+     images/, the others in images/looks/<look>/ with the same names; a picture a look does not have yet stays the Almanac one. */
+  (function(){
+    var K='nb-look', sel=document.querySelector('.nb-look select'); if(!sel) return;
+    var look='almanac'; try{ look=localStorage.getItem(K)||'almanac'; }catch(e){}
+    function apply(l){
+      document.querySelectorAll('main img').forEach(function(im){
+        var o=im.getAttribute('data-src0'); if(!o){ o=im.getAttribute('src')||''; if(!/(^|\/)images\//.test(o)||/\/(diagrams|holidays|car|tour)\//.test(o)) return; im.setAttribute('data-src0',o); }
+        var n=l==='almanac'?o:o.replace(/(^|\/)images\//,'$1images/looks/'+l+'/');
+        if(im.getAttribute('src')===n) return;
+        im.onerror=function(){ im.onerror=null; im.src=o; }; im.src=n;
+      });
+    }
+    sel.value=look; if(look!=='almanac') apply(look);
+    sel.addEventListener('change',function(){ try{ localStorage.setItem(K,sel.value); }catch(e){} apply(sel.value); });
+  })();
+  </script>
   <script src="{{ '/assets/listen.js' | relative_url }}"></script>
   {% if site.goatcounter_code and site.goatcounter_code != '' %}<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 </body>

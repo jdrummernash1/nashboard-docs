@@ -71,7 +71,16 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Demo and speed (1.11, 1.12):** the demo house is generated from the screenshot sample house, the Home page uses far less CPU when idle, and background work waits until you stop scrolling. |  |  |  |
 | **First-screen check:** a quality check fails any page whose main card starts too far down or leaves the first screen mostly empty. | ✓ | ✓ |  |
 
-## New in 1.35 to <!-- ver -->1.50<!-- /ver -->
+## New in 1.56: family and audio
+
+| Feature | Human | Claude | Other GitHub |
+| --- | :---: | :---: | --- |
+| **Trip mode (1.56):** enter the trip dates once; Home shows a Trip banner with a suggested thermostat setback, lights that copy past evenings and household mode Away, each applied only with a tap, and a welcome-back row to put the heat back ([Family](pages.md#family-trip-mode)). |  | ✓ | ideas from moerk-o/WhenHub, Mohlsson/ReplayLightsHistory, olzeug/ha-vacation-mode |
+| **Bedtime sounds (1.56):** rain, fan or music on a chosen speaker for 15, 30 or 60 minutes, fading out at the end ([Family](pages.md#family-bedtime-sounds)). |  | ✓ | idea from fmtr/amniotic |
+| **Announce by room or recording (1.56):** pick whole rooms, record a short message instead of typing, and Stop after sending ([Family](pages.md#family-announce)). |  | ✓ | idea from fabioscarparo/ha-nnounce |
+| **Morning briefing aloud (1.56):** the Today at a glance sentence read once on a chosen speaker when the first person is up or at a set time, on chosen weekdays; off until turned on ([Family](pages.md#family-morning-briefing-aloud)). |  | ✓ | idea from paretoimproved/daily-briefing |
+
+## New in 1.35 to <!-- ver -->1.56<!-- /ver -->
 
 Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
 
@@ -394,7 +403,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 
 | Feature | Human | Claude | Other GitHub |
 | --- | :---: | :---: | --- |
-| **Looks:** Classic, Paper, Glass and Bold designs; Auto follows the season and the theme button says what Auto follows. |  |  |  |
+| **Looks:** Almanac (the default since Dec 2026: a newspaper-style interface with a masthead, section bar, a front page written from your home, a newspaper page top with a headline from live data on every page, and its own layouts for Rooms, Weather, Calendar and Packages), with Classic, Paper, Glass and Bold still selectable. |  |  |  |
 | **Storage NFC tags:** stick a tag on a storage box or garage drawer to open it. A tag link ending in add opens the box with Add item ready. Shared storage places, and Pantry & Fridge has its own fridge icon. |  |  |  |
 | **Packages from email:** once a mailbox is connected, a shipping email from a carrier or shop adds the package, moves it along (shipped, out for delivery, delivered) and clears it a day after delivery. Gifts stay hidden so surprises stay secret. A package that is out for delivery or due today also shows as an automatic **Arriving today** card on Home, and a phone alert goes out only for that moment. Until email is connected, Packages shows one calm line explaining how to turn it on; packages already added are never touched. |  |  |  |
 | **Pantry:** sell-by and use-by dates, and missing ingredients for dinner. |  |  |  |

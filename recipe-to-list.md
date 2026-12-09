@@ -7,7 +7,7 @@ title: From recipe to shopping list
 # From recipe to shopping list
 
 One feature, start to finish: a recipe goes in, the shopping list comes out without the things you already have, and
-the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.50<!-- /ver -->. The pictures use the
+the cooking itself is one clear step at a time. Updated for version <!-- ver -->1.56<!-- /ver -->. The pictures use the
 made-up demo house.
 
 ![Recipes page](images/recipes.jpg)
@@ -35,6 +35,24 @@ paste a link to any recipe page: the recipe is imported with its photo, ingredie
 ads. Search, photos and scaling to the number of servings work on every recipe, and **Dinner tonight** (on Right now and
 Home) says when to start cooking a recipe on the meal plan.
 
+**From your phone** (Recipes, under the link box, **From your phone**):
+
+- **Share button.** On the phone, open the recipe in any browser or app, tap **Share** and pick **Home Assistant**. The
+  recipe is imported, the phone gets a notice, every open screen shows a short message and the kitchen tablet opens the
+  recipe. It needs the recipe inbox helper (`input_text.nashboard_recipe_inbox`) and the automation
+  `nashboard_recipe_share` in Home Assistant, which listens for the Home Assistant app's `mobile_app.share` event.
+  Why the Home Assistant app and not "Nashboard" in the share list: a web page can only join the phone's share list as an
+  installed web app with its own share settings (a Web Share Target). Nashboard runs inside Home Assistant, whose app is the
+  installed one, and iPhones don't offer Web Share Targets at all. The Home Assistant app is already in the share list on
+  Android and iPhone, so it carries the link.
+- **NFC tag.** Copy the recipe link, then tap the phone on a tag by the kitchen screen. The tag opens the importer, and
+  **Paste and import** reads the copied link (the browser asks once for the clipboard; once allowed, it imports straight
+  away). Write the tag from the same sheet on Android in Chrome (**Write NFC tag**), with any NFC writer app (the link is
+  shown), or in the Home Assistant app (Settings, Tags, Add tag, a name with the word "recipe", Write tag): scanning that
+  one sends the phone a notice that opens the importer (automation `nashboard_recipe_tag`; needs the dashboard address
+  helper set). A tag can't see what is open on the phone, so the link has to be copied first.
+- A link to the dashboard with `?recipe=<recipe link>` opens Recipes with the link filled in, ready for **Import**.
+
 ## 2. Send it to the shopping list
 
 Tap **Add to shopping list** on the recipe. Before anything is added, Nashboard checks the **Pantry & Fridge** page and
@@ -56,6 +74,11 @@ walking order (produce first, frozen near the end), and ticking an item shows on
 - A row under the step with just that step's ingredients, each with a small picture.
 - Swipe or tap to move between steps; a long step shrinks to fit so nothing is cut off.
 - The screen stays awake while you cook.
+- **Hands free** (button at the top of cook mode): bigger type and buttons, each step read aloud, and a timer offered when
+  a step names a time. Where the browser understands speech (Chrome, Edge, Safari), say **"next"**, **"back"**,
+  **"repeat"**, **"start timer"**, **"ingredients"**, **"done"** or **"stop listening"**. Other browsers keep the big
+  buttons, swipes and reading aloud. Without Home Assistant kitchen timers, a step timer runs on the screen itself and
+  beeps when done.
 
 An example step from a made-up white sauce recipe (an illustration of the layout):
 

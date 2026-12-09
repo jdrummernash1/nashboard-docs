@@ -37,6 +37,11 @@ Menu → **Automations** (subtitle: "What the house does on its own").
 - **Tap a row** to read its description (the plain-English note saved with the automation). Phone-alert automations that
   have a matching switch in the dashboard say so ("Plane and space alerts switch is on, also in Alerts & notifications").
 - **Admins** get an on/off switch on each row and a **Run now** button (tap twice, so it can't happen by accident).
+- **Why didn't that run?** (admins): a row whose last run had a problem, or that has not run for a week, gets this
+  button when opened. It reads the automation's last run record in Home Assistant and says in plain words what stopped it:
+  a check that said no (which device, what it was and what it needed to be), already running, an error and at which step,
+  or that its trigger has not fired. A local AI, when one is set up, may reword the sentence. It only explains; nothing is
+  changed. A link opens the run in Home Assistant.
 - A **search box** at the top finds any automation by name.
 - Nobody edits automation code here; anything fancier than the templates below is made in Home Assistant itself (there's
   an "Open Home Assistant automations" button).

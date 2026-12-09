@@ -276,3 +276,67 @@ html body .srct .wn-b{display:inline-block;min-width:2.6em;font-weight:700}
   html body .main-content table.srct tr:nth-child(even){background:var(--card)}
   html body .main-content table.srct tr:nth-child(even) td{background:transparent}
 }
+
+/* ===== Dec 8 2026 (1.55): the docs site in the Almanac look, like the app's default look =====
+   Jarrett: "Can you restyle the whole docs site to almanac?" Same paper and ink colours as the app's Almanac look (478-dsn-looks2-almanac.js),
+   the same three self-hosted fonts (assets/fonts, SIL Open Font License, see nashboard_fonts_OFL.txt), a blackletter nameplate, square
+   corners, ruled lines instead of shadows and glass. Contrast: ink on paper 15:1, muted 7:1, accent text 6:1 (light); dark mirrors it. */
+@font-face{font-family:"Libre Franklin";src:url("fonts/nashboard_font_franklin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("fonts/nashboard_font_serif.woff2") format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Manufacturing Consent";src:url("fonts/nashboard_font_consent.woff2") format("woff2");font-display:swap}
+:root{--alm-black:"Manufacturing Consent","Old English Text MT",serif;--alm-sans:"Libre Franklin","Franklin Gothic Medium","Franklin Gothic",Arial,sans-serif;--alm-serif:"Source Serif 4","Source Serif Pro",Georgia,"Times New Roman",serif;
+  --bg:#14120f;--bg2:#1f1c17;--card:rgba(236,228,212,.045);--card2:rgba(236,228,212,.085);--line:rgba(236,228,212,.24);--tx:#ece4d4;--mut:#b3a996;--acc:#e89b72;--acc-tx:#eaa27c;--lk:#eaa27c;--ok:#8fcab0;--navbg:#14120f;--glass:transparent;--shadow:none;--r:0;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f5f0e6;--bg2:#fbf8f1;--card:rgba(30,26,21,.035);--card2:rgba(30,26,21,.07);--line:rgba(30,26,21,.24);--tx:#1e1a15;--mut:#575046;--acc:#a2471f;--acc-tx:#9a431d;--lk:#9a431d;--ok:#2a6b4f;--navbg:#f5f0e6;color-scheme:light}}
+:root[data-theme=light]{--bg:#f5f0e6;--bg2:#fbf8f1;--card:rgba(30,26,21,.035);--card2:rgba(30,26,21,.07);--line:rgba(30,26,21,.24);--tx:#1e1a15;--mut:#575046;--acc:#a2471f;--acc-tx:#9a431d;--lk:#9a431d;--ok:#2a6b4f;--navbg:#f5f0e6;color-scheme:light}
+html body{background:var(--bg);font-family:var(--alm-serif);font-size:18px;line-height:1.6}
+html body *,html body *::before,html body *::after{border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:none!important}
+html body .main-content img{border-radius:2px!important;outline:1px solid var(--line);outline-offset:-1px}
+/* the masthead: blackletter nameplate over a double rule; section links in small Franklin capitals */
+.nb-bar{background:var(--navbg);border-bottom:3px double var(--tx)}
+.nb-logo{display:none!important}
+html body .nb-brand .nb-name{display:inline!important;font-family:var(--alm-black);font-weight:400;font-size:2rem;line-height:1;letter-spacing:0;color:var(--tx)}
+.nb-tag{font-family:var(--alm-sans)}
+html body .nb-nav a{font-family:var(--alm-sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);background:none!important}
+html body .nb-nav a:hover{color:var(--tx);text-decoration:underline;text-underline-offset:6px}
+html body .nb-nav a.on{color:var(--tx);box-shadow:inset 0 -3px 0 var(--acc)!important}
+html body .nb-nav a.on .nb-ic{color:var(--acc-tx)}
+.nb-theme,.nb-listenbtn,.nb-coffee{border:1px solid var(--line)!important;background:transparent!important;color:var(--tx)!important;font-family:var(--alm-sans)}
+/* the page: one newspaper column on paper, no card */
+html body .main-content,html body .main-content.nb-cards{background:none;border:0;max-width:1000px}
+html body .main-content h1,html body .main-content h2,html body .main-content h3,html body .main-content h4,html body .main-content h5,html body .main-content h6{font-family:var(--alm-sans);color:var(--tx);letter-spacing:-.02em}
+html body .main-content h1{font-weight:800;font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.04;letter-spacing:-.03em;color:var(--tx);text-wrap:balance;padding-bottom:.4rem;border-bottom:1px solid var(--tx)}
+html body .main-content h2{font-weight:800;font-size:1.5rem;border-bottom:0;border-top:2px solid var(--tx);padding-top:.5rem}
+html body .main-content .nb-card h2{border-top:0;padding-top:0}
+html body .main-content .nb-card h2::before{display:none}
+html body .main-content h3{font-weight:700;font-size:1.15rem}
+html body .main-content a{color:var(--lk);text-decoration:underline;text-decoration-thickness:1px}
+html body .main-content strong,html body .main-content b{color:var(--tx)}
+.nb-card{background:transparent;border:0;border-top:1px solid var(--line);padding:18px 0}
+html body .main-content.nb-cards{gap:6px}
+html body .main-content blockquote{background:transparent;border-left:3px solid var(--tx);color:var(--mut);font-style:italic}
+html body .main-content table{border:0;border-top:2px solid var(--tx);border-bottom:1px solid var(--tx)}
+html body .main-content table th{background:transparent;font-family:var(--alm-sans);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--tx)}
+html body .main-content table tr:nth-child(even) td{background:transparent}
+html body .main-content table td{font-size:.95em}
+html body .main-content code{font-size:.85em;background:var(--card2);border:0}
+html body .main-content pre,html body .highlight{background:var(--bg2)!important;border:1px solid var(--line)}
+/* chips and buttons: Franklin capitals in a ruled box; the main button is solid ink */
+.nb-chip{background:transparent;border:1px solid var(--line);font-family:var(--alm-sans);font-size:.78rem;letter-spacing:.04em}
+.nb-chip.acc{border-color:var(--acc);color:var(--acc-tx);background:transparent}
+html body .main-content a.nb-btn{font-family:var(--alm-sans);text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;text-decoration:none;background:transparent;border:1px solid var(--tx);color:var(--tx)}
+html body .main-content a.nb-btn.pri,html body .main-content a.nb-btn.pri:hover{background:var(--tx);border-color:var(--tx);color:var(--bg)}
+html body .main-content a.nb-btn:hover{filter:none;background:var(--card2)}
+html body .tour-strip a,html body .tour-nav a,html body .tour-nav a.nx{background:transparent;border:1px solid var(--tx);color:var(--tx);font-family:var(--alm-sans)}
+html body .tour-strip a:hover,html body .tour-nav a:hover{background:var(--tx);color:var(--bg)}
+html body .site-footer{border-top:3px double var(--tx);padding-top:14px;font-family:var(--alm-sans)}
+.nb-tabs,.nb-sheet-in{background:var(--navbg)!important;border-top:2px solid var(--tx);font-family:var(--alm-sans)}
+.nb-hero{background:transparent!important;border:0;border-bottom:1px solid var(--tx);padding:clamp(14px,3vw,28px) 0}
+.nb-hero .nb-kick{font-family:var(--alm-sans);color:var(--acc-tx)}
+html body .main-content .nb-hero h1{border-bottom:0;font-size:clamp(2.2rem,6vw,4rem)}
+.nb-hero p.nb-lead{font-family:var(--alm-serif);font-size:clamp(1.05rem,2.2vw,1.3rem)}
+/* the Look switch in the top bar */
+.nb-look{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 8px;border:1px solid var(--line);font-family:var(--alm-sans);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.nb-look select{min-height:40px;border:0;background:transparent;color:var(--tx);font:inherit;letter-spacing:.04em;cursor:pointer}
+.nb-look select option{background:var(--bg);color:var(--tx)}
+html body .nb-brand .nb-name{font-size:1.75rem}
+@media (max-width:720px){.nb-look>span{display:none}.nb-look{padding:0 2px}}

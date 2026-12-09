@@ -10,12 +10,12 @@ title: All pages
 
 - **Main tabs** (bottom bar on phones): [Home](#home) · [Rooms](#rooms) · [Cameras](#cameras) · [Calendar](#calendar)
 - **Everyday:** [Family Board](#family-board) · [Shopping](#shopping) · [Packages](#packages) · [Weather](#weather) · [Activity](#activity)
-- **House:** [Pantry & Fridge](#pantry--fridge) · [Recipes](#recipes) · [Maintenance](#maintenance) · [Storage](#storage) · [Garage](#garage) · [Automations](#automations) · [Utilities](#utilities) · [Pool](#pool)
+- **House:** [Pantry & Fridge](#pantry--fridge) · [Recipes](#recipes) · [Maintenance](#maintenance) · [Storage](#storage) · [Garage](#garage) · [Automations](#automations) · [Utilities](#utilities) · [Pool](#pool) · [Floor plan scan](#floor-plan-scan)
 - **Family:** [Kids](#kids) · [Pets](#pets) · [Guest](#guest) · [Sitter monitor](#sitter-monitor) · [Wellbeing](#wellbeing) · [Workout](#workout) · [Hobbies](#hobbies)
 - **Out & about:** [Commute](#commute) · [Map](#map) · [Air & Allergy](#air--allergy) · [Planes](#planes) · [Space](#space)
 - **Fun & info:** [Now Playing](#now-playing) · [Sports](#sports) · [Finance](#finance) · [Multi-view](#multi-view)
 - **Labs:** [Browser](#labs) · [Energy](#labs-energy-and-bills)
-- **System:** [Network](#network--storage) · [Settings](#settings) · [Hardware](#hardware) · [About](#about)
+- **System:** [Network](#network--storage) · [Settings](#settings) · [House settings](#house-settings) · [Hardware](#hardware) · [About](#about)
 
 <!-- pagemap:end -->
 
@@ -36,6 +36,8 @@ Also: [Things every page has](#things-every-page-has) (the card ⋯ menu, tap-to
 left- or right-handed phones).
 
 *Screenshots use a made-up demo house; no real data.*
+
+**Two looks.** Almanac is the default look: each page opens with a newspaper top (a headline written from live data, then a short ruled ledger) and the page's own cards and controls sit right below it. Classic is the card look. Each page below has an **Almanac and Classic** note that says what its top shows and what differs. The **Look** switch at the top of these docs swaps the pictures.
 
 ## Things every page has
 
@@ -85,7 +87,7 @@ left- or right-handed phones).
 
 ## More on every page
 
-- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.50<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
+- **Top bar:** buttons sit tight together; the button strip takes at most half the bar and scrolls past that, and top-bar text first tightens its spacing, and every piece of top-bar and banner text then scrolls on its own when it still does not fit, instead of being cut off or overlapping. The version line shows the time, the version and, for admins who maintain the app, the number of open backlog items (for example "10:14 AM · v<!-- ver -->1.56<!-- /ver --> · 11 open"); tap the count to open the Design Studio. A failed load keeps the number already shown.
 - **Phone and tablet page bar:** the bottom bar fits as many page buttons as the width allows and slides sideways through every page, Frequent pages first, then the groups in menu order as tinted segments (no heading words), with **More** always pinned at the end. Buttons are at least 48 px.
 - **Card text fills the card:** card titles (and marked main values) grow in a few steps, up to one and a half times, to use the room the card already has. No card gets taller, and sizes stay close from card to card.
 - **Home Assistant toolbar hidden:** inside the Home Assistant app the dashboard fills the whole screen, with Home Assistant's own title bar hidden. Tap or click five times quickly anywhere to show it for a minute (a short note confirms), and five more to hide it again. Other Home Assistant dashboards keep their toolbar.
@@ -114,6 +116,10 @@ The page most screens sit on: an illustrated house banner with live status (the 
 (a plane overhead, rain coming, a game on, a package arriving) and leave when they don't. Every card and pop-up is
 described on the [Home page](home.md) guide and in the [Every feature](features.md#home-automatic-cards) table.
 
+### Home: Almanac and Classic
+
+In Almanac, Home is a front page. A kicker (This morning, This afternoon, This evening or Tonight) sits over a big headline written from the house, such as how many lights are on, what needs you, or the weather. A short deck under it says who is out, what is next and which parcels are due. **Right now** follows as a numbered list with the same rows and buttons as Classic. Then three columns: **Weather**, **The house, now** (a plan drawn from your rooms, with lit rooms shaded and a light switch for each room) and **Up next** from the calendar. On a phone it is one column in the same order. In Classic, Home opens with the illustrated house banner and its chips, then the Right now card and the cards that come and go.
+
 ### Home: Sticky notes
 
 A small **Sticky notes** button with a count sits at the top right of the Home banner, under the info chip, and opens the notes. It moves beside the clock or the chip only when that spot is taken. Anyone in the household can post a **note**, a **reminder** (date optional) or a **countdown** (date required); each shows who posted it and the days left or overdue. Mark a reminder **Done** or remove any note (Undo is offered). While one or two notes are open they also show as small yellow **paper** notes pinned to the banner; tap one to open the notes. The paper follows the page's Look: lined cream paper in **Paper**, frosted translucent yellow in **Glass** and strong yellow with a thick edge in **Bold**, with the same size and dark, readable text in every Look so nothing moves when the Look changes. The banner never stretches tall: if its picture or notes would push it past its normal height, it repairs itself back to size. Notes are saved for the whole household in Home Assistant and never replaced by an empty list. A reminder that is due or a countdown in its last day also appears as a Right now card on Home. Tap a note to edit its text or date in place (Undo is offered). Dated reminders that are not done can also reach phones at 8 AM on the due day once the matching Home Assistant automation is switched on. The trash-cans reminder's **Done** button now shows **Done by** and a first name until the pickup passes.
@@ -128,7 +134,7 @@ A **wall screen user** is a Home Assistant login that an administrator marks for
 
 On a marked login the screen hides what is personal or for grown-ups: cards for valuables, the security log, camera pictures, car value, invites and the saved-data list, and each person's own data (Finance, workout history, My gift ideas, the package email setup). Their pages, Right now rows and sheets are hidden too. Only a short list of shared things can still be changed from the wall: medicine doses, sticky notes, kids stars, the family board, the dishwasher, laundry, leftovers, the intercom, a shopping run and Right now Done. Everything else is read only there, and a refused change says so calmly and never changes saved data. Saving from a wall login uses an optional wall save helper in Home Assistant; without it those changes are refused with a short note.
 
-This is a privacy convenience, not a lock: grown-up household data is still stored where any Home Assistant login could read it, so it is hidden on the wall rather than made secret. Each person's own data is kept in their own Home Assistant account and is returned only to them.
+This is a privacy convenience, not a lock: grown-up household data is still stored where any Home Assistant login could read it, so it is hidden on the wall rather than made secret. Each person's own data is kept in their own Home Assistant account and is returned only to them. Older copies of a person's workout log, health setup and document-import history that sat in the household backups (the saved-data history, the removed-items list and the copies kept before the move) are moved into that person's own account from their own screen, 14 days after their data moved, and only after the moved copy has been read back; entries they remove later go there too. They can put any of them back from **Settings, You, My backups**.
 
 **Calm self-check on wall screens:** on a wall screen (a screen set to the Wall role, a wall screen user login, a kiosk browser, or Wall display on), each page counts the cards that start on the first screen while they are still being placed out of sight. Past the calm limit (more than four Right now cards, or more than two cards per column, at least six) the extras are folded to their title bars before anything shows, and a one-line note says how many, with **Show all**. Folding is for that visit only and never changes anyone's saved collapse settings; tapping a folded card opens it. **Wall user calm page (1.25):** a signed-in wall screen user gets a stricter limit, one Right now card and three cards above the fold; other wall screens keep the normal limit. Done on a Right now row still hides it on every screen.
 
@@ -172,6 +178,20 @@ a button for it. **Right now** shows low batteries (with each device's room), li
 house** check: when everyone has left (for 45 minutes after), a card lists lights left on, unlocked locks, an open
 garage and open doors or windows, with **All off** (locks and the garage take two taps).
 
+### Rooms: Almanac and Classic
+
+In Almanac, the top says how many lights are on, in how many rooms, and the average temperature inside. Beside the plan of the house, **At a glance** lists the warmest and coolest room, open doors and windows, and what is playing. Every room then reads as a short story in newspaper columns: its name, a status line, an **All lights** switch and one line per device. Tap a line to switch it; hold it for details. In Classic, each room is a card of device tiles, with the All lights bar at the top.
+
+### Rooms: thermostat holds
+
+Open a thermostat (tap it, or press and hold) to set its target. Under the target, **Hold** keeps it for a while and then
+goes back to the schedule by itself: **Hold for 2 h**, **Until tomorrow morning** (7 AM) or **Until I'm back** (when you
+next get home; with no account linked to a person, when anyone gets home). While a hold runs, the controls show the
+held target and a countdown, and **Back to the schedule now** ends it. Holds are saved for everyone in Home Assistant, so
+any screen shows and can cancel one, and whichever screen is open at the end time does the return. An ecobee resumes its
+own program; any other thermostat gets back the target it had before the change. Changing the target with − and + while
+a hold runs changes the held target; if the thermostat's own schedule moves it, the hold puts it back.
+
 ### Rooms: All lights bar
 
 An **All lights** bar sits at the top of each floor and each room on the Rooms page, and at the top of a room's own page. It says how many lights are on and has **All on**, **All off** and, when any of those lights can dim, a brightness slider. Every use offers **Undo**, which puts each light back as it was (on or off, and its brightness). Lights that are unavailable are skipped, and nothing is saved.
@@ -186,6 +206,16 @@ An **All lights** bar sits at the top of each floor and each room on the Rooms p
   draw on it and a moving dot for the vacuum. Tap one or more rooms and **Clean** to send them (by the vacuum's segment
   number, or by a script of your own), plus Start, Pause and Dock. The picture and rooms are saved for everyone at home.
 
+### Floor plan scan
+
+*Asked for by a person.* Its own page in the House group. Record a slow walk-through
+video on the phone (or pick one): the browser reads small pictures from it (the video is not uploaded or kept), splits the
+walk into rooms where the picture changes, and draws a first rough plan with one box per room, sized by how long you stayed
+in it. Drag a box to move it, drag its corner dot to resize, tap it to rename it or match it to a Home Assistant area, and
+remove or add rooms. Everything works without AI; with a local vision AI Task set up, an admin can let the home AI suggest
+room names. **Add to my floor plan** puts the rooms on the Rooms page floor plan as a new floor (existing floors are kept).
+Sizes are rough: a plain video has no depth, so the plan is a starting point to fix by hand.
+
 ### Rooms: Laundry
 
 On a laundry or utility room page, a **Laundry** card follows any appliance on a power-monitoring plug: power above a threshold means running, low power for a few minutes means done. A Home card appears when a load finishes and goes away when the door opens (optional door sensor) or someone taps Done; a washer left finished for a while gets a "wet clothes forgotten" reminder. Appliances are picked in the card. The dishwasher keeps its own card.
@@ -199,6 +229,10 @@ labels, snapshot refresh rate or live video. Tap a camera for a large live view.
 dashboard's own sign-in, never stale camera links. **Camera views never flash (1.38):** a new frame replaces the old one only once it is fully ready, so a picture never blinks to black or empty between frames, and the full window fills its cells.
 
 - **Camera alerts:** the one place for everything your cameras can tell you, below the camera wall. At the top, one row per kind shows how each is doing: people and cars seen, AI picture checks, video states such as a door open or closed, the mail truck, the frost and feeding checks, and camera models. Tap a row or a chip to see only that kind. The settings for each kind are in the card's menu: which cameras watch for what, quiet hours and which phones are told. On Home, recent detections make a single line, such as "Person at the back door, 2 min ago", even when there were several; other pages show only the results. Phone alerts start once the camera alerts automation is set up in Home Assistant. When a phone alert went out in the last hour, the card also shows a **Last phone alert** line.
+
+### Cameras: Almanac and Classic
+
+In Almanac, the headline says how many cameras are watching and which are offline. The deck says how many are recording. **The cameras** lists each one, latest change first. The camera wall stays right below. In Classic, the page opens straight with the camera wall.
 
 ### Cameras: pan, tilt and zoom
 
@@ -223,6 +257,7 @@ One control bar sits in the page-arrows pill (or the toolbar in Auto layout), so
 - **Frigate at the door:** a Talk button and Open camera link on the Doorbell card; a "Person at the door" card for 2 minutes after a Frigate person sensor fires; a "The camera sees a package outside" card on Packages and Home.
 - **Video states:** pick any sensor that reports a state seen on video (for example a Frigate state classification such as door open or closed). Each shows its value, how long it has been so, and a snapshot, with an optional "alert when it is this for N minutes" Home card.
 - **Mail truck:** vehicle sensors and a front camera; each detection asks "Was that the mail truck?". Once enough answers are logged, a Home card says when the truck is usually due.
+- **Today in three lines:** under the Camera events timeline, one line each for people, deliveries and cars, and animals, counted from today's Frigate events. Tap a line for its latest clip. When an AI in your home is available it words the lines more plainly from the counts (never a cloud AI, no pictures sent); otherwise the counted lines stay. Hidden on wall screens.
 
 ### Cameras: vision alarms
 
@@ -266,7 +301,12 @@ microphone. Zoom to fit sizes rows correctly in Full window and keeps your scrol
 - **Month view on Up next (1.29):** *Suggested by Claude.* the Up next calendar card has a **List | Month** switch. Month shows a grid with a dot for each calendar on every busy day; tap a day to see its events below. Arrows move between months and **Today** jumps back. It works on a phone.
 - **Tasks** card for Google Tasks: every list with due dates, overdue items in the warning colour, tick to complete and
   an add box per list. Tasks due today also show in Home's Up next card; overdue ones get a Home card.
+- **Changes that never get lost (1.56, Human):** New event, Edit and Delete on this page are saved at once and, when Google or Home Assistant cannot be reached, wait and are sent by themselves later, with **Undo**. An edit adds the new version first and removes the old one only after that; while it waits, the old one is hidden so you never see two. If the same thing was changed in Google meanwhile, both versions are kept and you are told. A repeating event from Google offers **Open in Google Calendar** instead of Edit, so its series and guests stay intact. The New event form starts at the calendar you used last (on any device), lists only calendars you may add to on that screen, and says where the event goes and who sees it. **Recent changes** in the **⋯** menu lists what was added, edited or removed, with Undo.
 - **Gift deadlines (private):** *Suggested by Claude.* a gift you plan in My gift ideas with a date, and each Start shopping reminder, appears as a private marker on your own Calendar view only, never on a shared or wall screen.
+
+### Calendar: Almanac and Classic
+
+In Almanac, a one-line headline says how many things are on this week and what is next. The month view sits right under it and gets most of the room; Today and Coming up are a narrow column beside it. In Classic, the page head and the calendar card share the page the usual way, with the same adding and editing.
 
 ### Calendar: Day badges and saved views
 
@@ -304,6 +344,10 @@ The Home Assistant shopping list (and Mealie's, if connected). Only shopping lis
 pantry and ideas stay on their own pages. Add several items at once (or say them), tick items into the cart, clear the
 cart, and "Buy again" from recent items. Changes show on every screen instantly. **Start shopping** regroups the to-buy items by store section in a walking order (Produce, Bakery, Meat and fish, Dairy and eggs, Frozen, Drinks, Household, Pantry, Other) and offers to add tonight's missing dinner ingredients, asking first. Only the view changes; the list itself is untouched, and the switch is remembered per person.
 
+### Shopping: Almanac and Classic
+
+In Almanac, the headline says how many things are on the list, and the deck how many are already in the basket. The list itself, with typing, the mic and list switching, is right below. In Classic, the page starts straight with the list card.
+
 ### Shopping: Kroger-family store
 
 A store card for any Kroger-family banner, picked in the card (the choice is saved for everyone). **Open store** opens the store's site; **Copy list + open store** copies the open items on the current shopping list and opens the store; **Send to the store's to-do list** appears only when Home Assistant has a to-do list named after the banner or Kroger; and a short row of store-search links covers the first open items. Any Home Assistant entity named after the banner or Kroger is listed. This is link-out only (no store account or sync). With no store picked, the card shows what to set up.
@@ -325,6 +369,10 @@ mailbox sensor or a mail-truck sensor, a card shows today's mail pictures and wh
 stays "not collected" until someone taps **I got it** or the mailbox opens after the mail came. With none of those
 sources the card stays hidden. Ideas from Mail and Packages and the Mailbox Card ([credits](credits.md)).
 
+### Packages: Almanac and Classic
+
+In Almanac, the headline says how many parcels are on the way and how many arrive today. **The deliveries** follows as a ruled ledger, nearest first: when, what, carrier and status. Adding a tracking number, email scanning and delivered history stay below. In Classic, the page starts with its own cards and the parcel list.
+
 ### Packages: Frigate
 
 A package left outside is shown with a live snapshot and an Open camera button when Frigate package sensors see one, and a calm note appears when a delivery was logged outside but Frigate no longer sees it. See Cameras for the rest of the Frigate cards.
@@ -345,6 +393,10 @@ the shopping list first asks **"Use what's in the pantry?"** and leaves the tick
 [From recipe to shopping list](recipe-to-list.md).
 
 **Repeat dinner, with a swap:** *Suggested by Claude.* on Thursdays, if the same dinner is planned three or more times across the last two weeks and the coming week, a card offers two other recipes, picked by how many of their ingredients the Pantry already has. **Use this** plans it (and removes the repeat when Mealie access is saved, otherwise it says to remove it in Mealie) and **Keep it** hides the card for that repeat. **No AI here:** plain rules.
+
+### Recipes: Almanac and Classic
+
+In Almanac, the headline names the meal planned for today, or how many recipes are in the book. The deck counts meals planned this week, and **This week** lists them from the meal plan. Search, plan and cook stay below. Without a recipe book connected, the top says so calmly. In Classic, the page starts with the search and recipe cards.
 
 ## Pantry & Fridge
 
@@ -458,6 +510,10 @@ the phone is. The **What to watch** card (Right now) always shows severe weather
 
 **Storm prep list:** *Suggested by Claude.* while a National Weather Service warning for wind, thunderstorm, tornado, hurricane, hail, blizzard or ice is active at your location, a Right now card (on Weather and Home) lists up to six short tasks: close any open window, door or garage, bring in or tie down outdoor items, charge phones, and for wind or power-cut warnings find flashlights and fill water jugs. A task that is fixed goes away by itself and the whole card ends with the warning. **No AI here:** the tasks are plain rules and nothing is sent anywhere.
 
+### Weather: Almanac and Classic
+
+In Almanac, the headline says the sky and temperature now and whether rain is likely in the next twelve hours. The deck gives tomorrow. Then come **Today in numbers** (feels like, humidity, wind, UV, sunrise and sunset), **Hour by hour** and **The week ahead** as ruled tables. The radar and other weather cards stay below. In Classic, the page opens with the colourful weather hero card instead of the newspaper top.
+
 ## Air & Allergy
 
 ![Air & Allergy page](images/air.jpg)
@@ -468,6 +524,10 @@ the phone is. The **What to watch** card (Right now) always shows severe weather
 - **UV index**: now, today's peak and the hours sun protection is needed.
 - **Pollen**: from Home Assistant's IQVIA integration (Pollen.com), when set up.
 - **Inside vs outside**: temperature, humidity and wind side by side.
+
+### Air: Almanac and Classic
+
+In Almanac, the headline gives the air quality and its index number. The deck says whether to open the windows. **The readings** always has four rows: air, UV, pollen and the indoor room that needs it most. A calm line stands in for any reading that is not set up. In Classic, the same facts are spread over the page's cards.
 
 ## Sports
 
@@ -485,6 +545,10 @@ links and recaps.
 - **Teams**: pick a league, then the team; remove any team, or hide one just for you (also on Home). Minor-league
   baseball comes from MLB's own stats feed.
 
+### Sports: Almanac and Classic
+
+In Almanac, the headline gives a live score, the next game today, or says there are no games. **The games** lists live games first, then the next ones, then finals. In Classic, each team has its own card.
+
 ## Commute
 
 ![Commute page](images/commute.jpg)
@@ -498,6 +562,10 @@ settings, which create the Waze routes in Home Assistant automatically. Each tri
 with tap-to-call and Copy the order), **Gas price drop**, **Car due soon** and **New car recall**. Cars added by VIN
 (details and recalls from NHTSA, plate, insurance, tire size, registration, inspection and oil change dates) show here
 and on the Garage room.
+
+### Commute: Almanac and Classic
+
+In Almanac, the headline says when to leave for the trip that matters now, or whether traffic is normal on every route. **The trips** lists each trip with its drive time now. Trips, routes and the map stay below. In Classic, the page starts with the trip cards.
 
 ## Planes
 
@@ -515,6 +583,10 @@ military aircraft ringed, and emergencies (squawk 7700) highlighted worldwide.
 - Satellite map, full window or full screen, the phone **compass** (the map turns as you turn), map buttons that
   scroll when they don't fit, and an **INFO** button that hides or shows the legend and info cards.
 - Optional phone alerts when a plane passes overhead (one per pass).
+
+### Planes: Almanac and Classic
+
+In Almanac, the headline says how many planes are within your range, or that the sky is clear. The deck names the nearest flight, its route and height. **Overhead** lists up to six planes, nearest first. The radar map, range and alerts stay below. In Classic, the page opens with the radar map and the plane cards.
 
 ### Planes: air traffic tiles
 
@@ -536,6 +608,10 @@ People and tracked devices on a map with their recent path for the day, commute 
 - **Markers never hide each other:** when two markers would land on the same spot, they are nudged apart so each one can still be tapped, and they settle back as you zoom in.
 - **Garage pill:** if the garage camera's model has not been trained yet, the pill says **Camera model not trained yet** in a neutral colour (not a green Unavailable) and opens Cameras so you can train it.
 
+### Map: Almanac and Classic
+
+In Almanac, the headline says whether everyone is home or how many people are out. **Everyone** lists each person, out first and nearest first, with distance and when they were last seen. The map itself stays below. In Classic, the page opens with the map.
+
 ## Space
 
 ![Space page](images/space.jpg)
@@ -546,11 +622,19 @@ compass.
 
 Space keeps working when a source is slow: the Station's orbit and the rocket launch list each have a backup source, the last good data stays on screen if a refresh fails (with a calm note saying how old it is), and a failed or old load retries by itself at most every 5 minutes.
 
+### Space: Almanac and Classic
+
+In Almanac, the headline says when the Space Station can next be seen, or that it is overhead now. The deck says where to look and names the next launch. Two ledgers follow: **Station sightings** and **Launches**. In Classic, the page opens with the sky dial and the space cards.
+
 ## Multi-view
 
 ![Multi-view page](images/multi.jpg)
 
 Show up to four pages at once on a large screen, each in its own tile.
+
+### Multi-view: Almanac and Classic
+
+In Almanac, the headline says how many pages are side by side. **On the tiles** gives one live line from each tile's own page top. On a phone the tiles come first. The Customize button stays as a slim bar. In Classic, the tiles start under the page head.
 
 ## Display
 
@@ -575,6 +659,10 @@ from a corner now and then.
 - **Cast strip:** the strip along the bottom of the cast screen uses the same scrolling chips and info as the Home banner.
 - **Fits any screen:** the full-screen What's new and the big TV-mode change log scale to fit the screen, and the TV view at phone width wraps titles at word breaks and keeps the corner pet clear of the chips.
 
+### Display: Almanac and Classic
+
+In Almanac, the TV screen keeps its full-screen layout. A headline from the house (open doors, the next event, parcels or lights on) takes the place of the big date, with the edition and date above it. The cards get the Almanac paint. In Classic, the big date and clock lead the screen.
+
 ### Display: picture frame
 
 A display can be a **picture frame**: when nobody is in the room it shows a full-screen slideshow, and when someone is there it shows the normal Display screens. Another Display screen can add the slideshow to its rotation. Sources are public-domain art (Art Institute of Chicago open data, by theme or search, with favourites), any Home Assistant image entity, or photo albums from the media library (including Google Photos once that integration is added). Someone is in the room while a chosen presence sensor is on, or the screen was touched recently; with no sensor it works from touch alone. Whether a screen is a picture frame is per device.
@@ -583,6 +671,7 @@ A display can be a **picture frame**: when nobody is in the room it shows a full
 
 - **Wake on approach:** per screen, in Settings under This screen, pick presence, motion or camera person sensors. When one sees someone, the screen wakes: the page undims, and the screen is switched on and brightened through the Fully Kiosk integration in Home Assistant, or woken with the companion app's screen-on command. After the room has been empty and untouched for a while it dims again; an optional setting limits this to night. A fully dark screen can only be woken from Home Assistant itself, so the same idea is also provided as an automation sketch. Settings are saved in Home Assistant under a random screen label, not a name.
 - **Nest Hub kitchen view:** a cast target can show a compact kitchen screen instead of the rotation: clock, timers, the out-the-door list, dishwasher, leftovers and today's events. Choose it in the Cast sheet under Setup for one TV.
+- **Smart displays (1.56, Human):** a Nest Hub or another Google cast display is found by its name or by the model Home Assistant knows for it, and gets its own row in the Cast sheet: pick **Kitchen view** or **TV dashboard**, tap **Cast**, and switch on **Keep it showing** so Home Assistant casts it again whenever the display goes back to its own clock or photos (anything playing on it is left alone). Nest displays open Home Assistant only over a secure (https) address; admins see a short note when Home Assistant has none.
 - **Show when the TV is idle:** under Setup for one TV, a switch makes that TV show the TV dashboard by itself whenever it goes idle or its screensaver starts, like an ambient display. Home Assistant does the casting, so no screen has to be open. A TV that is switched off is never woken, and anything playing is left alone. Each TV keeps its own switch, even when two
   are changed quickly one after the other (1.50).
 - **Wall display setup checklist:** a card on the Kitchen room page with live checks, and a Wall display group in Device setup.
@@ -618,6 +707,10 @@ and what is left of the money you chose to count. **Budgets** are a set amount o
 spent this month. **Debt payoff** shows the month you would be debt free and the interest at the minimums or with an extra
 amount. It is arithmetic on numbers you type, not advice; until you add a paycheck each card shows one calm line.
 Inspired by ledger-home-finance ([credits](credits.md)).
+
+### Finance: Almanac and Classic
+
+In Almanac, the headline says how the S&P 500 is doing today, or the futures when markets are closed. The deck counts your symbols up and down. Two ledgers follow: **The indexes** (or **Futures**) and **Biggest moves** from your watchlist. The Refresh and Sheet buttons stay as a slim bar. In Classic, the indexes and the watchlist are cards under the page head.
 
 ### Finance: Bills checklist
 
@@ -697,6 +790,10 @@ See [Settings](settings.md#design-studio-backlog-and-ideas).
 - **Slow internet, explained:** *Suggested by Claude.* after three speed tests in a row well below the usual speed for that time of day, a card names the busiest devices on the router right now and gives one fix (pause the device using most of the connection, move a camera to the guest band, or restart the router and modem). It hides itself after a good test. Grown-ups only.
   **AI decides here:** an AI at home, never a cloud AI, may reword the line; without one the plain rule line is shown as it is.
 
+### Network: Almanac and Classic
+
+In Almanac, the headline says whether the internet is up and every device is reporting. The deck gives the last speed test. **The network** lists the internet, NAS storage and any integration with devices not answering. In Classic, the status strip at the top shows the same at a glance.
+
 ## Hardware
 
 ![The Hardware page: computers, printer ink, router and NAS cards](images/hardware.jpg)
@@ -712,6 +809,9 @@ The machines behind the house in one place, in the System group. Every card here
 - **Connected, but no sensors yet**: a PC that HASS.Agent has registered but that sends nothing shows a **No sensors** card with the steps to finish (open Configuration, then Sensors, add the sensors above, choose Store and Activate).
 - **Printers**: toner, ink, drum and page levels for every printer you added on Utilities, the same card and the same Add a printer sheet.
 - **3D printer**: state, percent done, time left, layer, nozzle and bed temperature, only when a 3D printer is found.
+- **Steam Deck and other LNXlink computers**: any computer that reports through LNXlink (MQTT) gets a card, found by
+  itself: online or asleep, battery and charging, storage and SD card, the game running now, CPU, GPU and temperature.
+  The status says Check when the battery is low and not charging or storage is 95% full. No card when there is none.
 - **Router** and **NAS** (Synology): internet status, uptime, speed, load and devices for the router; volume status and fullness, drives, load and temperature for the NAS. Tap Network for the full details.
 - Home shows a card while the PC is running hot (above 85 degrees), a disk is over 90 percent full or memory is nearly used up.
 
@@ -738,6 +838,10 @@ and the intercom.
 **Copy for the doctor** and **Done**. It states the logged values only and never gives advice; an AI at home may reword
 it only if every number and time stays the same.
 
+### Family: Almanac and Classic
+
+In Almanac, the headline counts plans today and chores left; the deck says how many things are on the shopping list. Three ledgers follow: **Today** from the calendar, **Chores** and **To buy**. The lists, chores and week stay below. In Classic, the board starts straight with its cards.
+
 ### Family: My gift ideas (private)
 
 A card for gifts you plan to give someone: who it is for, the idea, a link, a price, the occasion, a date and a status (idea, bought, wrapped), with private notes per person (sizes, favourite brands) that feed the AI. It is **private to the person signed in**: saved only in your own Home Assistant account, never in the shared household data, so another account on the same home sees an empty list. It never appears on the Display or TV page, on a wall or kiosk screen, or where nobody is signed in. Ideas from an AI come only from an AI in your home, show before anything is saved, and are kept only when you tap Add; with no home AI the rest works the same.
@@ -753,6 +857,27 @@ A card for gifts you plan to give someone: who it is for, the idea, a link, a pr
 ### Family: Announce
 
 *Suggested by Claude.* Type a message (or speak it where the browser can listen), pick speakers and TVs, and tap **Send**; Home Assistant speaks it on those devices. The card has its own quiet hours and can follow the household quiet hours, and during quiet time **Send** asks for a second tap. A short log shows who sent what and where. Grown-ups only: never drawn on a wall or guest screen, so a guest cannot speak through the house.
+
+**Rooms, recording and Stop (1.56):** when speakers sit in more than one area, a chip per room picks all of that room's speakers at once. **Record** (where the browser can record, for Home Assistant admins) takes a message of up to 30 seconds; **Send recording** uploads it to the Home Assistant media folder and plays it once on the picked speakers (quiet hours ask first). Clips are removed again after about 10 minutes. A **Stop** button shows for a short while after sending.
+
+### Family: Trip mode
+
+*Suggested by Claude (ideas from WhenHub, ReplayLightsHistory and ha-vacation-mode).* Enter the day you leave and the day you are back once, with an optional name. From 3 days before until the day after, Home shows a **Trip** banner with suggestions that change nothing until you tap **Apply**:
+
+- **Thermostat setback:** each thermostat's target moves 4 °C (7 °F) toward saving energy, never below 13 °C (55 °F). Undo puts it back, and on the day you return a **Put the heat back** row restores the old targets.
+- **Lights like past evenings:** the last 14 evenings of each light's history are read; lights that were on in at least 3 of them get their usual on and off times, moved by a few minutes each day. Any open dashboard screen (a wall tablet is ideal) switches them, and skips a light someone touched since. It stops by itself after the trip.
+- **Household mode Away** while you are away.
+
+The trip dates and the setback are saved for the grown-ups in Home Assistant; the lights plan is saved for the household so a wall screen can run it. The card is never drawn on a wall or guest screen. For the packing list and the at-home checklist, see the Trip prep card.
+
+### Family: Bedtime sounds
+
+*Suggested by Claude (idea from amniotic).* Pick a speaker, **Rain**, **Fan** or **Music**, and 15, 30 or 60 minutes, then **Start**. The sound plays, the volume fades over the last minute, then the speaker pauses and its volume goes back (the same sleep timer as Now playing). **Stop** ends it early. What plays: a link you saved for that sound under **Settings** (a stream address or a Home Assistant media id), or with a Music Assistant speaker, a search for that kind of sound. The choices are saved for the household in Home Assistant.
+
+### Family: Morning briefing aloud
+
+*Suggested by Claude (idea from daily-briefing).* Off until a grown-up turns it on. Once a day, on the weekdays you pick, the **Today at a glance** sentence from Home is read on the speaker you pick: either **when the first person is up** (the first indoor motion sensor, or the ones you pick, that sees someone after the earliest time) or **at a set time**. It can wait for the household quiet hours to end. With several screens open only one reads it. **Read it now** tries it at once. A shared screen reads the simple summary, never the AI summary made from a grown-up's calendar.
+
 
 ### Family: Deadlines from email
 
@@ -786,6 +911,10 @@ QR code** (drawn on the device; the password is never sent anywhere) and copy bu
 the same information. Also: **weather now and the next 6 hours**, the live radar, and a **Watching TV** card with the
 TV remote steps and YouTube TV buttons for each TV (no passwords on the page).
 
+### Guest: Almanac and Classic
+
+In Almanac, the top says what the page holds: the Wi-Fi, contacts, how-to notes and pet notes, as a short ledger. The Wi-Fi password is never part of it. In Classic, the welcome note card comes first.
+
 ### Guest: Wi-Fi vouchers
 
 *Suggested by Claude (idea from glenndehaan/unifi-voucher-site).* A grown-ups card on the Guest page. **Make a voucher** names who it is for and how long (a day, 3 days, a week, a month), gives it a short code, shows a QR to join the Guest Wi-Fi and opens a print view. It does not talk to the router, so when a voucher ends the card reminds you to change the Wi-Fi password if that guest should be off the network. With UniFi in Home Assistant it also counts the guest devices connected now.
@@ -809,6 +938,10 @@ overdue, and a "Maintenance due" pop-up on Home. Car due dates show here too.
 
 **QR and NFC labels:** every job has a QR button that shows a scannable label, a link to copy, a printable page of labels (or Print labels for all jobs) and, on Android Chrome, Write NFC tag. Scanning the label or tapping the tag opens that job with a Mark done button, so you can complete it standing at the appliance.
 
+### Maintenance: Almanac and Classic
+
+In Almanac, the headline says how many jobs are overdue, or how many are due in the next two weeks. **Coming due** lists the jobs soonest first, with late ones marked. The Add job and Common jobs buttons stay as a slim bar under the top. In Classic, the buttons sit in the page head and the jobs are cards.
+
 ## Pets
 
 ![Pets page](images/pets.jpg)
@@ -829,6 +962,10 @@ faults and history.
 - This is the pets' favourite page: they play here often (chases, naps on cards), and only rarely elsewhere.
 - **A calm page:** the page appears once its pet characters are ready, and its cards then update in place, so nothing flickers or jumps.
 
+### Pets: Almanac and Classic
+
+In Almanac, the headline says whether all the pet gear is happy or how many things need seeing to. The deck counts the devices watched, and **To see to** lists each problem with Now or Soon. In Classic, each litter box, feeder and fountain has its own card from the start.
+
 ## Hobbies
 
 Each person picks their own hobbies (saved with their login); each hobby's cards are **shared**, so anyone who picks the
@@ -840,6 +977,12 @@ soon (book club tonight, plants to water, game night, a show this week). The ban
 card with the be-there-by time.
 
 **Plants are thirsty:** after 3 hot (85° or more), dry days in a row with no rain measured today, a Right now line (Hobbies page and Home) names the plants that need water first, from your saved plant list and the weather at your location. It clears when rain is measured or when you tap Done (saved for that day).
+
+**Watering planner:** for people with the Gardening hobby, a card on the Hobbies page plans watering zones. Each zone has a valve or switch Home Assistant already has (you pick it), run minutes, a start time and days. The card shows each zone's next run and last run, and with **Skip after rain** on it skips a run after rain or when rain is forecast at your location (it says which run is skipped and why). **Run now** waters for the zone's minutes and **Stop** ends it; an open screen closes the valve when the time is up. For the schedule itself, **Schedule it in Home Assistant** drafts an automation for each zone to check and paste into Home Assistant; nothing is created for you. Zones are saved for the household. With no sprinkler valve or watering switch in Home Assistant the card shows one calm line.
+
+### Hobbies: Almanac and Classic
+
+In Almanac, Hobbies has no newspaper top yet. It takes the Almanac paint: flat paper, square ruled cards and small-caps labels. Everything works the same. In Classic, it uses the usual glass cards.
 
 ### Hobbies: owners and spending
 
@@ -919,13 +1062,23 @@ and settings such as Menu pages, alerts and appearance.
 - **Earbuds battery**: left, right and case battery levels (up to three sensors, usually from the phone's companion app) plus an optional Bluetooth connected sensor, with a low-battery card on Home and System at a level you choose (default 20%). Every sensor is picked in the card's settings or auto-detected by name and device class, so any earbuds work.
 - **Home settings**: the household basics in one place (house name and Wi-Fi from Guest, pickup days from the Family
   Board, this device's zip, Home Assistant's location, time zone, units and people), each linking to where it's edited.
-- **Banner windows**: say which window, porch light or lamp in the house picture is which room or light (Highlight shows
-  it).
+- **House settings**: a link to the [House settings](#house-settings) page, where **Banner windows** now lives.
 - **Low batteries** with each device's room, **Hidden cards** with Show again, the **Device setup** checklist (ticks per
   device), the **User manual** link (kept for every user), and Interface scale on phones.
 - **Saved data**: every saved app setting with its size, entries, last save, who saved it and its version, with
   **Undo** (the last 20 versions are kept, and a dated copy is exported every night). See
   [How it all connects](how-it-connects.md).
+- **Saved data history** (admins): pick a saved setting to see its last copies, **What changed** since each one (items
+  added, gone or changed, and changed fields), **Restore** a whole copy (tap twice; today's copy goes into the history, so
+  it can be restored back) or **Put back** one gone item.
+- **Housekeeping** (admins): **Check saved settings** finds saved Nashboard settings that point at entities Home Assistant
+  no longer has (renamed or removed), and lists entities Home Assistant itself has lost (orphaned, or unavailable for over a
+  day). Safe fixes only change Nashboard's settings: **Forget** or **Clear** the dead entry, or **Use** the renamed entity
+  when exactly one look-alike exists, each with Undo. Nashboard never deletes Home Assistant entities.
+
+### System: Almanac and Classic
+
+In Almanac, the headline says whether all systems are normal or how many things need a look. The deck gives the last backup and log errors. **To see to** lists updates, low batteries, repairs, failing integrations and backup problems. In Classic, the same items are cards. Both update in place.
 
 ### System: TV helpers
 
@@ -967,8 +1120,28 @@ Your own settings in one place, in the menu and from a button on the System page
 - **Where my new things go** (You): where your new events, tasks and private reminders are saved. While a change has not reached Google yet, **Waiting to reach Google** lists it; it is kept and sent by itself when the connection is back, so nothing is lost. **Recent changes** lists what was added, ticked, edited or removed, each with **Undo**. The Tasks card on Calendar saves this way first; other cards follow.
 - **Lite mode** (This screen): for old tablets, phones and Kindles. It turns off animations, blur, shadows and the holiday and weather effects, refreshes less often, and keeps every card working. It is saved on that screen only, and a screen that looks slow is offered it once.
 - **The house and the app**: a link to System (updates, backups, hidden cards, saved data, device setup).
+- **House settings** (Household): a link to the [House settings](#house-settings) page.
 
 Everything is described on [Settings and personalisation](settings.md).
+
+### Settings: Almanac and Classic
+
+In Almanac, the top says who is signed in and shows **At a glance**: the look in use and whether quiet hours are on. Every setting is below. In Classic, the page starts straight with the settings rows.
+
+## House settings
+
+Everything about the house on the Home banner in one page, in the System group of the menu. Tap the house on the banner
+and choose **House settings** in the bubble, or open it from Settings (Household) or the System page. Nothing here is a
+second copy: each row opens the same editor or control as before.
+
+- **The house picture**: a preview of the banner house with a one-line summary. **Import or change the house** opens
+  the Your house editor (from a photo, or by hand). **Mailbox**, **Driveway** and **Live connections** open the same
+  editor straight at that part. Saved for everyone.
+- **Decorations**: **Lights and decorations on the house** (path lights, string lights, holiday decorations) and
+  **Weather on the banner** (rain, snow, falling leaves) open the editor at that part; **Holiday look on this screen**
+  (On, Calm or Off) is the same setting as in the Display size sheet and only changes this screen.
+- **Banner windows**: say which window, porch light or lamp in the house picture is which room or light (Highlight
+  shows it). Saved for everyone.
 
 ## About
 
@@ -981,6 +1154,7 @@ phone scroll with a soft fade.
 
 Experiments: a **Browser** for quick look-ups (just the bar: back and reload, a bookmarks dropdown and the address with
 voice; tools behind a ⋯ menu; reopens your last page on each device; in Full window it works like a real browser).
+In the Almanac look it opens with a short newspaper top: the site that is open (or "Look something up") and how many bookmarks are saved.
 
 Pages and features that are not built yet are not shown at all (no "coming soon" pages or notes): the planned 3D printer
 page stays hidden until it works, and an old link to it opens Home. A connected 3D printer already shows on the Hardware page.

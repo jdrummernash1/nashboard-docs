@@ -12,7 +12,10 @@
     - {author: "RobertD502", repo: "home-assistant-petkit", use: "Idea for the missed-meal line on the Meals today card on Pets", url: "https://github.com/RobertD502/home-assistant-petkit"}
     - {author: "jmdevita", repo: "parcel-ha", use: "Idea for taking Parcel app sensors as a Packages source", url: "https://github.com/jmdevita/parcel-ha"}
     - {author: "ha-parcel-integrations", repo: "ha-parcel-aggregator", use: "Idea for merging parcel aggregator sensors into Packages without duplicates", url: "https://github.com/ha-parcel-integrations/ha-parcel-aggregator"}
-    - {author: "ITSpecialist111", repo: "ai_automation_suggester", use: "Idea for the Automation ideas card on System (suggestions for review only)", url: "https://github.com/ITSpecialist111/ai_automation_suggester"}
+    - {author: "ITSpecialist111", repo: "ai_automation_suggester", use: "Idea for the Automation ideas card on System (suggestions for review only); idea for the New device welcome row on Home", url: "https://github.com/ITSpecialist111/ai_automation_suggester"}
+    - {author: "bertel2020", repo: "HA-Housekeeper", use: "Idea for the Housekeeping card on System and the Why didn't that run? reading on Automations", url: "https://github.com/bertel2020/HA-Housekeeper"}
+    - {author: "saihgupr", repo: "HomeAssistantVersionControl", use: "Idea for the Saved data history card on System (diff and restore)", url: "https://github.com/saihgupr/HomeAssistantVersionControl"}
+    - {author: "goruck", repo: "home-generative-agent", use: "Idea for the Why didn't that run? reading on Automations", url: "https://github.com/goruck/home-generative-agent"}
     - {author: "ccpk1", repo: "ChoreOps", use: "Chore turns and a first-come pool idea; streaks and badges on the Kids star chart; reward store with grown-up approval, chore ideas", url: "https://github.com/ccpk1/ChoreOps"}
     - {author: "JVarhol", repo: "HA-Family-Hub", use: "Chore turns and a first-come pool idea; weather icon and high/low on each calendar day; inspired the per-person column view on Calendar; reward store and family board ideas", url: "https://github.com/JVarhol/HA-Family-Hub"}
     - {author: "jamesmcginnis", repo: "crow-media-player", use: "Idea for the weekly listening recap on Now Playing; idea for the Now playing sleep timer", url: "https://github.com/jamesmcginnis/crow-media-player"}

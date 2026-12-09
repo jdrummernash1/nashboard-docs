@@ -8,7 +8,7 @@ title: Notifications
 
 Every notification Nashboard can send, in plain words. **Phone** means a push notification from Home Assistant to the phones that have the Home Assistant app; **Screen** means a pop-up, banner or chime on a Nashboard screen. Most can be switched off in **Settings → Alerts**, and the ones that go to phones only go to people who are set up to get them.
 
-This list is generated from the real automations and the Alerts sheet, and a check fails the build when a new notification is not described here, so it stays complete. Currently **45** notifications.
+This list is generated from the real automations and the Alerts sheet, and a check fails the build when a new notification is not described here, so it stays complete. Currently **47** notifications.
 
 ## Doors, cameras and packages
 
@@ -74,6 +74,8 @@ This list is generated from the real automations and the Alerts sheet, and a che
 | Notification | Where | When it appears |
 |---|---|---|
 | Storage tag scanned | Phone | Someone taps a storage NFC tag; the notification opens that place. |
+| Recipe saved from a share | Phone | A recipe link shared from a phone is added to Recipes, with a note that it arrived. |
+| Recipe tag scanned | Phone | Scanning a recipe NFC tag opens that recipe on the dashboard. |
 | Intercom message | Phone | Someone records an intercom message in the app; silent during quiet hours. |
 
 ## Nashboard on screen

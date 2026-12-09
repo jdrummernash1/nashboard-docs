@@ -17,8 +17,8 @@ Home is the page most screens sit on. It has a banner at the top and a grid of c
 
 ### Start with a photo of your own house
 
-The banner house is meant to be **your** house, and the quickest way there is a picture. In **Settings → Household →
-Your house**, tap **Import / change house** and take or pick a photo of the front of your house. The look is made for
+The banner house is meant to be **your** house, and the quickest way there is a picture. Open **House settings** (tap the house on the
+banner, then House settings; or Settings → Household), tap **Import or change the house** and take or pick a photo of the front of your house. The look is made for
 you: the roof, wall colours, windows, garage, mailbox, driveway and fence are read from the photo and drawn in the
 banner's own style. One short review step (mailbox first) lets you correct anything it got wrong, and nothing is saved
 until you press Save.
@@ -27,7 +27,7 @@ until you press Save.
 - **Without one,** the photo is read on the screen itself (it never leaves the device): colours, roof shape, how many
   windows and whether there is a garage. Anything it is not sure about is said out loud and left for you.
 - **Then make it live.** After the import, link each window, the porch light and the lamp post to the room or light
-  it stands for (**Banner windows** on the System page, with Highlight to see which is which), and choose the extras:
+  it stands for (**Banner windows** on the House settings page, with Highlight to see which is which), and choose the extras:
   solar panels that shimmer while producing, a garage door that shows open, a mailbox that glows while mail waits, and
   holiday decorations. Each effect only appears when Home Assistant has what it needs.
 - **Change it any time:** import a new photo after a repaint or a new roof; your window links and extras stay.
@@ -72,6 +72,7 @@ connection status. Its buttons sit tight, and text that does not fit scrolls ins
 | **Gas prices** | Cheapest nearby premium and diesel; collapsible |
 | **Right now** | The cards that matter this minute, in priority order. The Claude card (admins who maintain the app) appears only while Claude is working and says what |
 | **Ask AI** | Everyone can type a question or request. It is answered in the card by the first AI available, in this order: an AI in your home (Home Assistant), Ollama, a cloud AI (only when an admin allowed cloud AI), then Claude (also only with cloud AI allowed). A drop-down lists only the AI available now and remembers your pick; with none picked it chooses for you. Claude on claude.ai (a new browser tab) is listed only when an admin allowed cloud AI; with no AI available the card says so calmly |
+| **Ask AI remembers** | Type "Remember that the upstairs lamp is the reading lamp" in Ask AI and it keeps that fact for you (or "Forget ..." to drop one). Your facts are listed in Settings, You, where each can be edited or forgotten. They are saved to your own account and added to your questions only when an AI in your home answers |
 | **Claude admin** | Admins only: Claude's status and controls, split from Ask AI |
 | **Eat this first** | Leftovers from the Pantry & Fridge leftovers tracker, oldest first |
 | **Gig night** | A gig coming up: start time, the be-there-by (setup) time and the plan |
@@ -123,7 +124,7 @@ doesn't flicker; if the situation clears sooner the card says so ("Closed now", 
 leaves. Several have a one-tap action button.
 
 <!-- homecards:start -->
-The app has 141 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
+The app has 145 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
 
 | Home card | Shows when | What you can do |
 |---|---|---|
@@ -226,6 +227,7 @@ The app has 141 automatic Home cards. This table is written from the app's own l
 | Weekend plans | Friday after 5 PM until Sunday night. | Tap Add to put a plan on the family calendar. |
 | Security alerts | When an important alert from the last 24 hours has not been marked seen. | Read-only here; mark alerts seen on the Activity page under the Security chip. |
 | Smoker | On Home while the pit is hot, or once the probe reaches its goal until dismissed (dismissing hides it for 6 hours). | Tap Dismiss on the done message. |
+| Reminder that stays | From 10 minutes before it is due until someone taps Done or the to-do is completed (at most 36 hours). | Tap Done once it is done; Undo brings it back. |
 | Steam Deck battery | Only when the battery is under 20 percent and not charging. | Read-only. |
 | Sticky notes due | Only while a reminder is due or overdue, or a countdown is in its last day. | Tap Done on a reminder. |
 | Storm prep | Only while one of those warnings is active; a task disappears once it is done (window closed, phone charged) and the card ends with the warning. | Read it and go do the tasks. |
@@ -241,6 +243,9 @@ The app has 141 automatic Home cards. This table is written from the app's own l
 | Claude is working | For admins with the alert switch on, while any item is active. | Read-only. |
 | Workout summary | On Home for 2 hours after a workout or interval timer finishes. | Read only. |
 | Shopping run | On the weekly shopping day, or when the list reaches the set size. | Tap Start shopping to open the list grouped by store section. |
+| Trip | On Home for grown-ups from 3 days before the trip until the day after it ends; gone when trip mode ends. | Tap Apply on a suggestion (with Undo), Restore to put the thermostats back, or open Trip mode. |
+| New in Home Assistant | On Home for admins, until you accept or hide it. | Accept sets the room and name in Home Assistant (Undo puts them back), Not now hides it, Open shows the device in Home Assistant. |
+| Baby log | On Home only when a baby tracker integration is set up; absent otherwise. | Read only: log feeds, naps and diapers in the tracker's own app. |
 | Package on the porch | While the package sensor is on, or a logged outside package is gone from view. It hides when the front door opens after the package landed. | Open the camera from the button. |
 | Closings and delays today | Only when a feed lists a matching closing or delay today. | Tap Details to open the source page. |
 | Camera sees something | On Home when a watched state equals its alert value for the minutes you set. | Tap Open camera to see the camera. |
@@ -273,7 +278,7 @@ The app has 141 automatic Home cards. This table is written from the app's own l
 
 The **Markets** card adds a compact futures row while the stock market is closed: S&P 500, Dow and Nasdaq index futures (shown as S&P fut, Dow fut and Nasdaq fut) with their change and percent, from the same free Yahoo Finance quotes as the index cards. A failed refresh keeps the last good numbers, and once they are more than 20 minutes old the row says "as of" with the time.
 
-Every one of these also lives on its own page's **Right now** card (see [Every feature](features.md#home-automatic-cards) for which page owns which). Add `?popdemo=1` to the dashboard address to preview every pop-up card with sample text.
+Every one of these also lives on its own page's **Right now** card (see [Every feature](features.md#home-automatic-cards) for which page owns which). When a Right now card sits in a narrow column, each row puts its buttons on a line under the text, so the text is never squeezed to one word per line (every look). Add `?popdemo=1` to the dashboard address to preview every pop-up card with sample text.
 
 ## Layout behaviour
 

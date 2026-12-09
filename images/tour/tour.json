@@ -1,0 +1,121 @@
+{
+ "made": "2026-12-09",
+ "look": "almanac",
+ "size": "1280x800",
+ "scheme": "light",
+ "demo": true,
+ "frames": [
+  {
+   "file": "frames/01-home-a.jpg",
+   "page": "home",
+   "title": "Home",
+   "caption": "Six lights are on, seventeen things need you, and rain arrives around 12:53 am.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/01-home-b.jpg",
+   "page": "home",
+   "title": "Home",
+   "caption": "Six lights are on, seventeen things need you, and rain arrives around 12:53 am.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/02-rooms-a.jpg",
+   "page": "rooms",
+   "title": "Rooms",
+   "caption": "Six lights are on in four rooms, and it is 71° inside.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/02-rooms-b.jpg",
+   "page": "rooms",
+   "title": "Rooms",
+   "caption": "Six lights are on in four rooms, and it is 71° inside.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/03-weather-a.jpg",
+   "page": "weather",
+   "title": "Weather",
+   "caption": "Partly cloudy and 64°, with rain likely around 12:53 am.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/03-weather-b.jpg",
+   "page": "weather",
+   "title": "Weather",
+   "caption": "Partly cloudy and 64°, with rain likely around 12:53 am.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/04-calendar-a.jpg",
+   "page": "calendar",
+   "title": "Calendar",
+   "caption": "Two things are on this week.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/04-calendar-b.jpg",
+   "page": "calendar",
+   "title": "Calendar",
+   "caption": "Two things are on this week.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/05-family-a.jpg",
+   "page": "family",
+   "title": "Family Board",
+   "caption": "Three plans today, three chores left.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/05-family-b.jpg",
+   "page": "family",
+   "title": "Family Board",
+   "caption": "Three plans today, three chores left.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/06-packages-a.jpg",
+   "page": "packages",
+   "title": "Packages",
+   "caption": "Three parcels are on the way.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/06-packages-b.jpg",
+   "page": "packages",
+   "title": "Packages",
+   "caption": "Three parcels are on the way.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/07-shopping-a.jpg",
+   "page": "shopping",
+   "title": "Shopping",
+   "caption": "Four things are on the list.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/07-shopping-b.jpg",
+   "page": "shopping",
+   "title": "Shopping",
+   "caption": "Four things are on the list.",
+   "kind": "more"
+  },
+  {
+   "file": "frames/08-maint-a.jpg",
+   "page": "maint",
+   "title": "Maintenance",
+   "caption": "One job is overdue.",
+   "kind": "top"
+  },
+  {
+   "file": "frames/08-maint-b.jpg",
+   "page": "maint",
+   "title": "Maintenance",
+   "caption": "One job is overdue.",
+   "kind": "more"
+  }
+ ]
+}

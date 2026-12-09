@@ -14,9 +14,9 @@ The scale button in the top bar opens **This screen**.
 
 | Section | What is in it |
 |---|---|
-| **You** | Who you are signed in as, with a link to your Home Assistant profile (name, language, password). **Menu pages**: which pages are in your menu and in what order, saved to your account. **Where my new things go**: where your new events, tasks and private reminders are saved, with a **Waiting to reach Google** list for changes not sent yet and **Recent changes** with Undo. |
+| **You** | Who you are signed in as, with a link to your Home Assistant profile (name, language, password). **Menu pages**: which pages are in your menu and in what order, saved to your account. **Where my new things go**: where your new events, tasks and private reminders are saved, with a **Waiting to reach Google** list for changes not sent yet and **Recent changes** with Undo. **My backups** (only once there is one): old copies of your own workout, health and import entries, moved out of the household backups into your account, each with **Put back**. |
 | **This screen** | Only this device. **Look and size**: theme (dark, light, or follow the device), the **Interface scale** sheet (size, the Look, accent colour, background picture, left- or right-handed layout, holiday decorations). **Location use**: what used this device's location, or a zip code instead. **Screen options**: start page, kid lock, kitchen tablet, picture frame and wake on approach. **Smart layout**: on by default; a switch for this device only turns it off; see [Smart layout](pages.md#home-smart-layout). Casting to a TV stays in the Cast button. **Wall screen user** (admins): mark a non-administrator login as a wall screen; see [Wall screen user](pages.md#home-wall-screen-user). |
-| **Household** | **Your house** (the banner house), the **Kids** list, **Calendars and lists** (admins: who sees each calendar and to-do list), and shortcuts to Home settings, the Family Board and the Guest page. |
+| **Household** | A link to **House settings** (the banner house: its look, mailbox, driveway, decorations and windows; tap the house on the Home banner to get there too), the **Kids** list, **Calendars and lists** (admins: who sees each calendar and to-do list), and shortcuts to Home settings, the Family Board and the Guest page. |
 | **Alerts** | **Household quiet hours**, the Alerts and notifications sheet (chimes, plane and Space Station alerts, phone alerts) with switches for Swipe between pages, Page intros, the New build sound, the Connection lost alert and the location pin, **Card change notices**, and (admins) Demo page alerts. |
 | **House and app** | A link to the System page (updates, backups, saved data, device setup) and the **Maintainer tools** switch. |
 
@@ -87,6 +87,7 @@ Other settings that live elsewhere:
 - **Hand**: left- or right-handed phone layout (Interface scale → Hand).
 - **User manual link**: kept for every user, remembered on each screen.
 - **Hobbies** you picked on the Hobbies page.
+- **Ask AI remembers**: short facts you asked Ask AI to keep (Settings, You). Add, edit or forget each one; they are used only when an AI in your home answers.
 - **Page intros**: a switch in Settings, Alerts (or the Hide button on the line itself) hides the short intro under each page title.
 - **Collapsed cards**: tap a card's top bar to collapse or expand it; what you collapsed is remembered for you on
   every screen.
