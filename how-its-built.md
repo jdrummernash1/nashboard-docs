@@ -164,7 +164,8 @@ cards are always listed in their own section on the System page (each with Show 
 
 The whole app uses **one font family**, inherited from the page. Only three things differ: the Nashboard logo (rounded),
 and codes, passwords and the flight board (monospace). Sizes come from a **six-step type scale**, so there are no one-off
-font sizes.
+font sizes. The Almanac look has its own type, kept to three faces: a typewriter face for text, one serif for big
+headlines and a blackletter for the nameplate.
 
 ### Colour tokens
 
@@ -292,6 +293,7 @@ fixed.
 | **Load** (loadcheck) | Loads the app without a browser and fails on a load-time crash. | Every build |
 | **Calm pages** (calmcheck) | The Home banner is full width from its first frame, cards appear already placed, and no card moves during a minute of live data updates unless a person did something. | After every UI change |
 | **Phone System page** (sysphonecheck) | The System page on a phone with live updates: no card rebuilt, blanked or moved, taps answer, typing is kept. | After every UI change |
+| **Flashing cards** (flashcheck) | Every page with live updates arriving: fails if a card is rebuilt, goes blank for a frame, or moves without a person action. | After every UI change |
 | **Camera flash** (camflashcheck) | Refreshes camera pictures 30 times and fails if any frame shows a camera tile with no picture. | Any camera change |
 | **Updates** (updatecheck) | A newer version reaches an idle screen by itself, never while someone is typing or touching it. | Every build |
 | **Start-up** (startcheck) | How long a phone takes to read the script and show the first card, cold and warm, on a slowed CPU. | Speed builds |
@@ -304,7 +306,7 @@ and an iPhone size.
 
 ## How the build works
 
-The app is **written as about 500 numbered pieces** (JavaScript, CSS and a few HTML parts) and **served as one small generated page and one script** that run inside Home Assistant through a small dashboard card. Editing one huge file is error-prone, and impossible for several workers at once, so the source is split: head, styles, body, then the script by feature, then the closing part. A build script joins them in file-name order, checks that the joined script parses, and writes the page and its script (the script's file name carries a code made from its contents, so a screen never runs an old cached copy). Nobody edits the generated page by hand.
+The app is **written as about 500 numbered pieces** (JavaScript, CSS and a few HTML parts) and **served as one small generated page and one script** that run inside Home Assistant through a small dashboard card. Editing one huge file is error-prone, and impossible for several workers at once, so the source is split: head, styles, body, then the script by feature, then the closing part. A build script joins them in file-name order, checks that the joined script parses, and writes the page and its script (the script's file name carries a code made from its contents, so a screen never runs an old cached copy). The script is also shrunk on the way out: comments and indentation are dropped but every line break stays, so an error still points to the right line of the right piece (about a sixth smaller, and a fifth smaller once zipped). Zipped copies are written beside the page and the script for the server to send. Nobody edits the generated page by hand.
 
 <div class="hb" role="img" aria-label="Diagram: numbered source pieces are joined by a build script, checked, backed up, deployed to Home Assistant, and the backlog and wishlist are published with list guards">
 <div class="hb-row">

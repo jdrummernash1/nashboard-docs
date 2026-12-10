@@ -7,19 +7,31 @@ title: Themes
 Nashboard can be changed in three independent ways. Mix them freely. The Look and the accent colour follow you to every
 device you sign in on; the Mode is remembered on each device.
 
-1. **Look**: the overall style (Classic, Paper, Glass or Bold, or Auto, which changes with the season).
+1. **Look**: the overall style (Almanac, Classic, Paper, Glass or Bold, or Auto, which changes with the season).
 2. **Mode**: Auto, Dark or Light.
 3. **Accent colour**: seven colours that tint buttons, highlights and the active menu item.
 
-Layout never changes with any of these. Card widths, the grid, the single font and the text size scale stay the same;
-only colours, borders, shadows and surfaces change.
+Almanac is its own newspaper-style interface, with its own page tops and type. The other looks share one layout: card
+widths, the grid, the single font and the text size scale stay the same; only colours, borders, shadows and surfaces
+change. Mode and accent colour never change the layout.
 
 ## Looks
 
-Pick a look in **Settings, Interface scale**, in the Look row. Tap one of the five buttons; it applies at once.
+Pick a look in **Settings, Interface scale**, in the Look row. Tap one of the six buttons; it applies at once.
 
-### Classic (default)
-- **Feel**: the original Nashboard. Warm charcoal in dark mode, a warm off-white in light mode, soft rounded cards with a
+### Almanac (default)
+- **Feel**: a newspaper. A masthead with the date and a section bar; each page opens with a headline written from live
+  data and a short ruled list. Cards are newspaper sections: a rule on top, a small capitals title, rows on ruled lines,
+  square corners, paper and ink colours.
+- **Type**: three faces, one job each. A typewriter face (Courier New) for text, numbers and buttons; one bold serif for
+  big headlines; a blackletter for the "Nashboard." nameplate only.
+- **Spacing**: set tight, with little empty space. On tall, narrow screens what needs attention and today come first, and
+  short lists sit side by side.
+- **Version at a tap**: tap the red full stop after "Nashboard" to see the version and the lines of code.
+- **Suits**: everything. It is drawn for phones, wall screens and desktops.
+
+### Classic
+- **Feel**: the original Nashboard card look. Warm charcoal in dark mode, a warm off-white in light mode, soft rounded cards with a
   gentle lift.
 - **Suits**: everything. A good all-round choice on phones, tablets and desktops.
 
@@ -104,7 +116,8 @@ On holidays the Home banner dresses the house, and a few things drift past (fall
 
 ## Quick guide
 
-- Phone, everyday: Classic or Paper, Auto.
+- Everyday, any screen: Almanac, Auto.
+- Prefer cards: Classic or Paper, Auto.
 - Evening on the sofa: Glass, Dark.
 - Wall screen or TV: Bold, Dark (or Light in a sunny room).
 - Bright daytime reading: Paper, Light.

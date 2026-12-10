@@ -62,9 +62,12 @@ Other settings that live elsewhere:
 - **Page summaries** (System page): one switch for the "At a glance" sentence on Weather, Commute, Packages, Family
   Board, Pantry & Fridge and Security.
 - **AI privacy** (System page, admins): local AI only, unless an admin allows cloud AI. Every AI feature follows it.
+- **Smooth drawing** (This screen): cards far off screen are skipped until you scroll near them, which keeps phones smooth. If a screen's browser shows cards blinking out while the page is still, it turns this off by itself and remembers it; scrolling up and down a long page never counts as blinking (1.57). The switch turns it back on.
 - **Background picture** (This screen, Interface scale, next to Look): an optional soft picture behind every page, off by default.
   Public-domain art by theme, or whatever the picture frame shows. It changes slowly and is dimmed so text stays readable.
-- **Looks** (Interface scale): Classic, Glass and the other looks, plus seven accent colours. See [Themes](themes.md).
+- **Looks** (Interface scale): Almanac (the default), Classic, Paper, Glass and Bold, or Auto (changes with the season), plus seven accent colours. See [Themes](themes.md).
+- **Who shows the art** (This screen, Screen options): on a wall tablet, shows whether Android, Fully Kiosk or this app is
+  showing art, and lets an admin keep Fully Kiosk's screensaver off so only this app does it.
 - **Guest mode** (Guest page, admins): one switch turns every house screen into a simple guest view (the Guest page
   first, a short menu, no settings or editing) until you turn it off or a date you choose. A grown-up PIN lifts it on
   one screen.
@@ -89,6 +92,8 @@ Other settings that live elsewhere:
 - **Hobbies** you picked on the Hobbies page.
 - **Ask AI remembers**: short facts you asked Ask AI to keep (Settings, You). Add, edit or forget each one; they are used only when an AI in your home answers.
 - **Page intros**: a switch in Settings, Alerts (or the Hide button on the line itself) hides the short intro under each page title.
+- **Card order and widths**: cards you moved or resized on a page, with Reset order in the card menu to go back to the
+  default. A wall screen keeps the shared order.
 - **Collapsed cards**: tap a card's top bar to collapse or expand it; what you collapsed is remembered for you on
   every screen.
 - **Pages you switched on** from More to set up, and whether Labs pages show.
@@ -120,7 +125,6 @@ Only Home Assistant admins can change the shared Guest information and pickup sc
 - Light or dark theme
 - Interface scale (re-packs cards, columns and text; the toolbar stays)
 - Whether this screen also shows the full-screen card notice ("On this screen too")
-- Card drag order, with Reset order in the card menu to go back to the default
 - Planes map style, radius, flight paths and centring
 - The phone compass on or off
 - Cards swiped away for the day

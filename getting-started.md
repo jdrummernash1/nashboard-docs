@@ -67,7 +67,11 @@ never loses anything.
 
 - **A wall tablet**: open the dashboard in a kiosk browser and tap **Full window**. Kitchen tablet mode returns to Home
   when idle and dims at night. With a presence or motion sensor, **Wake on approach** (Settings → This screen)
-  brightens the screen when someone walks up.
+  brightens the screen when someone walks up. **Who shows the art** (same place) lists the three things that can show
+  art on a wall tablet (Android's own screen saver, Fully Kiosk's screensaver and this app's frames), with one button
+  that turns Fully Kiosk's screensaver off and keeps it off, steps for turning off Android's screen saver by hand, and
+  which way the tablet's light sensor reaches the app (Fully Kiosk's JavaScript interface every 3 seconds, or the
+  companion app every few minutes).
 - **A TV**: the cast button in the top bar shows a rotating Display view; each TV can have its own setup. A display can
   also be a picture frame when the room is empty.
 - **A kid's tablet**: set the start page to Kids and turn on the kid lock (Settings → This screen) with a 4-digit

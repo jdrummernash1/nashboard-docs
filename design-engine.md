@@ -56,7 +56,8 @@ app treats its data, and which automatic checks enforce them.
 ## Typography and colour tokens
 
 - **One font family everywhere.** Text inherits the body font. Only the logo (rounded) and codes, passwords and the flight board
-  (monospace) differ. Sizes come from a six-step scale, never ad-hoc values.
+  (monospace) differ. Sizes come from a six-step scale, never ad-hoc values. The Almanac look has its own type: three faces,
+  one job each (a typewriter face for text, one serif for big headlines, a blackletter for the nameplate).
 - **Colours come from tokens.** Text that carries meaning (accent, warning, error, success, info) uses dedicated text tokens, never a
   bright accent colour straight on text. Text on an accent background (selected chips, primary buttons) uses a fixed dark ink.
 - **League and team names** go through one helper so raw tracker labels never appear.

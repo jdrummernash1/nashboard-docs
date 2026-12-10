@@ -50,7 +50,9 @@ Drawing the house by hand is still possible in the same card, but a photo is the
 - **Tap the banner** for a bubble that explains what drives it: the sky (holiday, weather effect, sunrise and sunset) and
   the house (lights on, packages delivered today, holiday decorations), with links.
 - **Tidbit chip**: one fun fact per page load, rotating through topics (lines of code in the dashboard, planes
-  overhead, Space Station passes, packages this year, devices reporting, daylight and more).
+  overhead, Space Station passes, packages this year, devices reporting, daylight and more). Tap it for the next fact.
+- **Pet characters and holiday decorations**: the pets react when someone is at the door, and holidays decorate the
+  house. See [Every feature](features.md#the-home-banner) for the complete list.
 
 The top bar shows the greeting, the time and date, the version (with the open-backlog count for admins) and the
 connection status. Its buttons sit tight, and text that does not fit scrolls instead of being cut off.
@@ -89,9 +91,9 @@ your screens), swipe left to turn it off for good (Customize menu → Hidden car
 from a private page stays off shared screens (TV, wall, kiosk and guest mode). See
 [Things every page has](pages.md#things-every-page-has).
 
-- **Collapsed cards show a one-line summary** in the header (weather, air, UV, commute, cameras, calendar, packages, trash night, the Litter-Robot and more).
+- **Collapsed cards show a one-line summary** in the header (weather, air, UV, commute, cameras, calendar, packages, trash night, the litter box and more).
 - **Cards stay locked in place**: collapsing or expanding one never makes the others jump columns.
-- **Move** in the card menu lets you drag a card to a new spot. The order is shared, so every screen shows the same layout.
+- **Move** in the card menu lets you drag a card to a new spot. Your order is saved with your sign-in, so it follows you to every screen and other people keep their own.
 - **How it works** in the card menu opens a short plain explanation of that card.
 - **Page intro line**: a friendly one-line description under the page title; hide it with its Hide button or in Settings.
 - **Rain radar** (and every radar) has a Full window button.
@@ -115,16 +117,12 @@ from a private page stays off shared screens (TV, wall, kiosk and guest mode). S
 
 ## Pop-up cards
 
-The banner also has the **tidbit chip** (tap it for the next fun fact, including the app's estimated market value), the
-**pet characters** (they react when someone is at the door) and **holiday decorations**. See [Every feature](features.md)
-for the complete list.
-
 Pop-up cards appear at the top when something needs attention. Each stays **at least 3 minutes** so the screen
 doesn't flicker; if the situation clears sooner the card says so ("Closed now", "Lights are off now") and then
 leaves. Several have a one-tap action button.
 
 <!-- homecards:start -->
-The app has 145 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
+The app has 159 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
 
 | Home card | Shows when | What you can do |
 |---|---|---|
@@ -243,9 +241,23 @@ The app has 145 automatic Home cards. This table is written from the app's own l
 | Claude is working | For admins with the alert switch on, while any item is active. | Read-only. |
 | Workout summary | On Home for 2 hours after a workout or interval timer finishes. | Read only. |
 | Shopping run | On the weekly shopping day, or when the list reaches the set size. | Tap Start shopping to open the list grouped by store section. |
+| Integration not answering | On the System page's Right now, and on Home, for admins only. Integrations that are one device that is often switched off (phones, TVs, cast speakers, Bluetooth tags) and helper integrations are left out. Nothing shows in the first 15 minutes after a restart. | Reload asks Home Assistant to reload that one integration; the line then waits 5 minutes for it to come back. |
+| Waiting to reach Google | On Home only while something has waited a day or more; it goes away once it is sent, kept locally or discarded. | Try now, Keep locally (new items move to a local list or calendar of the same kind; ticks, changes and removals keep waiting) or Discard (asks first). |
+| Window open in the rain | On Home only while it is wet outside and a window is open; the Rain coming card covers rain that is still on its way. | Close a motorised window (tap twice). |
+| Stuffy room | On Home only while a room is that stuffy. | Read only. |
+| Outdoor lights on in daylight | On Home only in daylight (the sun 10 degrees or more above the horizon) while such a light is on; holiday lights are left out. | Turn off switches those lights off. |
+| Cooler outside | On Home from 7 AM to 10 PM, only when it is dry, not humid (under 75%), not below 55 °F (13 °C) outside, the air is clean and no window is open yet. | Read only. |
+| Nobody home | On Home only while nobody is home and such a device is not in its saving mode yet. Grown-ups only: never on a wall screen user or guest screen. | Use away (or eco) switches the thermostat's preset; Vacation mode switches the water heater. |
+| Filter due | On Home only while a filter is that close; it goes away once the device is reset after a new filter. | Read only. |
 | Trip | On Home for grown-ups from 3 days before the trip until the day after it ends; gone when trip mode ends. | Tap Apply on a suggestion (with Undo), Restore to put the thermostats back, or open Trip mode. |
 | New in Home Assistant | On Home for admins, until you accept or hide it. | Accept sets the room and name in Home Assistant (Undo puts them back), Not now hides it, Open shows the device in Home Assistant. |
 | Baby log | On Home only when a baby tracker integration is set up; absent otherwise. | Read only: log feeds, naps and diapers in the tracker's own app. |
+| Heating with a door open | On Home only while both are true; it goes away when the door is closed or the thermostat stops. | Read only. |
+| Lights on in an empty room | On Home from 5 AM to 11 PM (the Lights still on card covers the night), only in rooms that have such a sensor; never for outdoor areas. | Turn off switches that room's lights. |
+| Rooms out of balance | On Home only while the gap is that large and at least three rooms have a reading. | Read only. |
+| Humidity heads-up | On Home only while a room is outside that range. | Read only. |
+| Weekend outlook | On Home from Thursday 3 PM to Saturday 10 AM, once the forecast reaches the weekend. | Tap Forecast to open the Weather page. |
+| Softener salt low | Only while the salt is at 25 percent or less. | Read only. |
 | Package on the porch | While the package sensor is on, or a logged outside package is gone from view. It hides when the front door opens after the package landed. | Open the camera from the button. |
 | Closings and delays today | Only when a feed lists a matching closing or delay today. | Tap Details to open the source page. |
 | Camera sees something | On Home when a watched state equals its alert value for the minutes you set. | Tap Open camera to see the camera. |

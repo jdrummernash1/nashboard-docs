@@ -393,7 +393,7 @@ Each of these is optional. A card that uses one says what to add when it is miss
 |---|---|---|
 | **Camera detection** (Frigate or any detector that makes person, package and state sensors) | Camera alerts, Person at the door, Package on the porch, Camera states, the Mail truck card, the Security log | The detector's Home Assistant integration |
 | **AI Task or a conversation agent** in Home Assistant (a local model such as Ollama first) | Today at a glance, page summaries, document and photo import, vision checks, the bedtime story, automation suggestions | Optional; only a local model is used unless an admin allows cloud AI |
-| **Open Charge Map** | Nearby chargers on the EV charging card | Nothing (public data) |
+| **Open Charge Map** | Nearby chargers on the EV charging card | Nothing (public data); an optional free key stays in your own account |
 | **Art Institute of Chicago open data** | Public-domain art for the background picture and the picture frame | Nothing (no key) |
 | **Open Library** | Looking up a book by title, ISBN or barcode for the bedtime library and the Bookshelf, and cover art | Nothing (no key) |
 | **Google Books** | Book details and cover art for the Bookshelf when Open Library has no match | Nothing (no key) |

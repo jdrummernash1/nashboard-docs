@@ -18,7 +18,7 @@ A working Home Assistant and an admin sign-in. Nashboard is three files inside H
 or account of its own. See [Set it up](setup.md).
 
 **Can I download it now?**
-Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.56<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
+Not yet. Nashboard is out as a preview (now at version <!-- ver -->1.60<!-- /ver -->): these pages show what it does and what installing takes. Downloads will be announced in the [Change log](changelog.md).
 
 **Does it cost anything?**
 There is no charge and no subscription. If it is useful to you, you can
@@ -66,6 +66,10 @@ can have its own setup. A display can also be a picture frame when the room is e
 **Can I make everything bigger or smaller?**
 Interface scale (Settings → This screen → Look and size) shrinks or grows everything on the page (cards, text, icons and buttons) to the size you choose, per device, and the cards re-pack:
 smaller means more cards fit side by side. The top bar, menus and sheets keep their size, and nothing is cut off.
+
+**Can I change how it looks?**
+Yes. Almanac, the newspaper look, is the default. The same sheet has a Look row with Classic (the card look), Paper, Glass
+and Bold, plus dark or light and seven accent colours. See [Themes](themes.md).
 
 ## Cards
 

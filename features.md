@@ -35,12 +35,11 @@ Most of the app is plain rules. These are the places where an AI makes a call fo
 
 - **Summaries:** Today at a glance on Home, and the At a glance sentence on six pages ([Weather](pages.md#weather), [Commute](pages.md#commute), [Packages](pages.md#packages), [Family Board](pages.md#family-board), [Pantry & Fridge](pages.md#pantry--fridge) and [Security](pages.md#security)), choose what to say. Without an AI a plain sentence from the same facts is used.
 - **Ask AI** on Home answers a question you type.
-- **Camera event filters:** on the Cameras page, today's Frigate events can be filtered by camera, zone and kind (person, car, package, animal), with a timeline of the day; tap an event to play its clip or see its snapshot. Your filter choice is remembered. Needs the Frigate integration; without it the card is absent.
-- **Camera vision checks** decide whether a snapshot shows something that needs doing (long grass, snow, a windshield to scrape, cats fed). See [Cameras: vision alarms](pages.md#cameras-vision-alarms).
+- **Camera vision checks** decide whether a snapshot shows something that needs doing (long grass, snow, a windshield to scrape, cats fed). See [Cameras: vision alerts](pages.md#cameras-vision-alerts).
 - **Import a document** reads a flyer, calendar or schedule and proposes events and items. **Family inbox** decides what kind of thing each email is.
 - **Photos:** Tools from a photo (toolbox and drawers) and the House picture photo reader propose what they see; you review before anything is saved.
 - **Estimates and stories:** the Insurance list value estimate and bedtime stories.
-- **New in 1.25:** Slow internet explained (a rule line an at-home AI may reword), Deadlines from email (items the Family inbox's AI found) and the Ollama warm-up. Storm prep, Water running at night, Litter box pattern note, Repeat dinner, Needs attention and Household mode are plain rules, not AI.
+- **Smaller helpers:** Slow internet explained (a rule line an at-home AI may reword), Deadlines from email (items the Family inbox's AI found) and the Ollama warm-up. Storm prep, Water running at night, Litter box pattern note, Repeat dinner, Needs attention and Household mode are plain rules, not AI.
 - **Suggestions:** Suggested for your home (Ask the AI) and the Businesses card picking which needs to show.
 
 Always true of these: a local AI is used unless an admin turns on cloud AI; whatever the AI proposes waits for your review or has Undo; nothing is applied to Home Assistant by itself; and a failed answer never replaces what is shown. **Card order, priorities and the Right now card are plain rules, not AI.**
@@ -64,7 +63,7 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Privacy:** local AI only unless an admin allows cloud AI, guests do not see the family's commute, and the app's maintainer tools are out of the family's view. | ✓ | ✓ |  |
 | **Workout** never takes a pet scale for your weight: health values are only picked from your own phone app. | ✓ | ✓ |  |
 | **Demo mode** stays quiet unless you tap something, and the phone tab bar is solid. | ✓ |  |  |
-| **Banner and top bar:** the banner clock is bigger with the info chip stacked under it, and top-bar text tightens its spacing before it starts to scroll. The About page facts (card counts, checks, models) are written at build time, and the Design Studio status comes from one live model. |  |  |  |
+| **Banner and top bar:** the banner clock is bigger with the tidbit chip stacked under it, and top-bar text tightens its spacing before it starts to scroll. The About page facts (card counts, checks, models) are written at build time, and the Design Studio status comes from one live model. |  |  |  |
 | **Cameras (1.11):** sound tries WebRTC first and falls back to HLS; the camera-model wizard picks frames from past footage (any camera in the HA media browser) or from a snapshot collector; each camera chooses which kinds of detection reach phones. | ✓ |  |  |
 | **House picture (1.11):** more choices in Your house (lawn tone, front walk, flower beds, hedge, yard tree type and side, chimney, solar panels, house number plaque), and the photo reader now fills them in for you to review. | ✓ | ✓ |  |
 | **Map (1.11):** markers that would overlap are spread apart, and an untrained garage camera model shows a neutral "Camera model not trained yet" pill. | ✓ | ✓ |  |
@@ -80,7 +79,7 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Announce by room or recording (1.56):** pick whole rooms, record a short message instead of typing, and Stop after sending ([Family](pages.md#family-announce)). |  | ✓ | idea from fabioscarparo/ha-nnounce |
 | **Morning briefing aloud (1.56):** the Today at a glance sentence read once on a chosen speaker when the first person is up or at a set time, on chosen weekdays; off until turned on ([Family](pages.md#family-morning-briefing-aloud)). |  | ✓ | idea from paretoimproved/daily-briefing |
 
-## New in 1.35 to <!-- ver -->1.56<!-- /ver -->
+## New in 1.35 to <!-- ver -->1.60<!-- /ver -->
 
 Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
 
@@ -115,7 +114,7 @@ Newest first, same columns as the [change log](changelog.md). Most of this stret
 | --- | :---: | :---: | --- |
 | **Now playing covers all media (1.39):** every media player gets a tab on Now playing, with its artwork or a TV or pause icon, and phones show a Playing bar ([Now Playing](pages.md#now-playing)). | ✓ |  |  |
 | **Medicine card shows changes at once (1.39):** a new medicine or a logged dose appears right away, even with Edit open ([Medicine & fever](#medicine--fever)). | ✓ |  |  |
-| **Undo on every delete (1.39):** about 15 kinds of deletes happen at once with an Undo toast instead of a confirm box; full lists refuse new items with a message instead of dropping the oldest ([Whole app](pages.md#home)). |  | ✓ |  |
+| **Undo on every delete (1.39):** about 15 kinds of deletes happen at once with an Undo toast instead of a confirm box; full lists refuse new items with a message instead of dropping the oldest ([More on every page](pages.md#more-on-every-page)). |  | ✓ |  |
 | **Lighter live data (1.39):** the page asks Home Assistant for compact live changes, about 85% smaller, and one bad update or failed load never stops later ones ([App architecture](app-architecture.md)). |  | ✓ |  |
 
 **1.38**
@@ -159,10 +158,11 @@ Newest first. Same columns as the [change log](changelog.md): the **Human** colu
 | Feature | Human | Claude | Other GitHub |
 | --- | :---: | :---: | --- |
 | **All lights bar (1.34):** at the top of each floor and each room on Rooms, and on each room's own page: All on, All off and a brightness slider when a light can dim, each with Undo ([Rooms](pages.md#rooms-all-lights-bar)). | ✓ |  |  |
-| **Sticky note button (1.34):** back at the top right of the Home banner, under the info chip ([Sticky notes](pages.md#home-sticky-notes)). | ✓ |  |  |
+| **Sticky note button (1.34):** back at the top right of the Home banner, under the tidbit chip ([Sticky notes](pages.md#home-sticky-notes)). | ✓ |  |  |
 | **Medicine card (1.34):** the Medicine & fever card is more compact, and the copy for the doctor holds the dose log history only: doses, symptoms and temperatures. | ✓ |  |  |
 | **About (1.34):** the page opens with the Nashboard card, then Roll credits, then the rest. The card shows how many design ideas people asked for, how many came from Claude and how many credited projects, plus a line on the moonshot way of working ([About](pages.md#about)). | ✓ |  |  |
-| **Fold a group (1.34):** Each section chip under a page header has a fold button that tucks that group's cards away; saved per person ([Smart layout](pages.md#home-smart-layout)). |  | ✓ |  |
+| **Fold a group (1.34):** Each section chip under a page header has a fold button that tucks that group's cards away; saved per person. Tapping the chip of a folded group opens it again and goes to it (1.57) ([Smart layout](pages.md#home-smart-layout)). |  | ✓ |  |
+| **Google sync, the rest Home Assistant allows (1.58):** every place that adds, ticks, edits or removes a task, or adds an event, on a Google calendar or list now goes through the same waiting list (Shopping, Pantry, Maintenance, chores and more). After a day of waiting, one Right now line offers Try now, Keep locally or Discard. A change made while Home Assistant cannot be reached at all is kept on your own signed-in device until it can be saved (never on a wall screen). What Home Assistant cannot do, so the app cannot either: edit a Google Calendar event in place (an edit is a new event plus removing the old one, so guests, video links and Google reminders are not kept), invite guests, share a Google Tasks list or move a task between lists in one step, sync Google Keep without the unofficial add-on, or hear about changes in Google before Home Assistant polls it. ([Settings](pages.md#settings)) | ✓ |  |  |
 | **Waiting to reach Google and Undo (1.34):** adding or ticking a task is saved at once and, when Google or Home Assistant cannot be reached, waits in a list and is sent by itself later. Settings > You shows what is waiting and a Recent changes list with Undo. The Tasks card uses it first ([Settings](pages.md#settings)). | ✓ |  |  |
 | **Calm pages (1.34):** The Pets page no longer flickers or jumps, the Planes air services card stays below Right now, the camera alerts card shows the last phone alert, and Wellbeing sharing asks before anything shows on a wall screen ([Wellbeing](pages.md#wellbeing)). |  | ✓ |  |
 
@@ -227,7 +227,7 @@ Newest first. Same columns as the [change log](changelog.md): the **Human** colu
 
 | Feature | Human | Claude | Other GitHub |
 | --- | :---: | :---: | --- |
-| **Rain in the next 60 minutes (1.28):** A thin 60-cell ribbon on Weather shows dry, light, moderate or heavy rain minute by minute for the next hour, with a line like "Dry for 42 min, then light rain" and a colour legend. Home shows a small copy only while rain is expected within the hour. Uses free 15-minute rain data from Open-Meteo for your location; if it is not reachable the card says so. Idea from juju35's Rain Card ([Weather](pages.md#weather)). |  | ✓ | [juju35/Rain Card](https://github.com/juju35/Rain Card) |
+| **Rain in the next 60 minutes (1.28):** A thin 60-cell ribbon on Weather shows dry, light, moderate or heavy rain minute by minute for the next hour, with a line like "Dry for 42 min, then light rain" and a colour legend. Home shows a small copy only while rain is expected within the hour. Uses free 15-minute rain data from Open-Meteo for your location; if it is not reachable the card says so. Idea from juju35's Rain Card ([Weather](pages.md#weather)). |  | ✓ | [juju35 (Rain Card)](https://github.com/juju35) |
 | **Event directions (1.28):** An event's place is a link on the Calendar agenda and the event sheet. Tap it to open directions in Google Maps, Apple Maps (iPhone and iPad only) or Waze. Tick **Always use my choice** and later taps open that app straight away; a **Change** button on the notice brings the choice back. Only the address goes into the link, and your pick is saved to your own Home Assistant account ([Calendar](pages.md#calendar)). |  | ✓ |  |
 | **Bookshelf (1.28):** one family library on the Kids page with covers, per-person shelves and e-book provider links ([Kids](pages.md#kids)). | ✓ |  |  |
 | **Swipe left to turn a card off (1.28):** on Home, swiping a card left turns it off for good and swiping right hides it for today, both with Undo. | ✓ |  |  |
@@ -366,7 +366,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 | **Now Playing and look:** a YouTube playlists card with YouTube and YouTube TV launch buttons (also on the cast pop-up), and an optional dimmed Background picture behind the pages (public-domain art or the Picture frame source). See [All pages](pages.md#now-playing-youtube-playlists-and-launch-buttons). |  |  |  |
 | **Setup:** a Setup checklist card on the System page that detects which integrations and devices are still missing. See [All pages](pages.md#system-setup-checklist). |  |  | [hacs/integration](https://github.com/hacs/integration) |
 | **Automations:** AI suggestions for new automations and rules, never applied automatically. |  |  |  |
-| **Vision alarms:** camera snapshots read by a local AI by default (cloud only if allowed per check): grass getting long, scrape the windshield, it snowed and cats fed. See [All pages](pages.md#cameras-vision-alarms). |  |  |  |
+| **Vision alerts:** camera snapshots read by a local AI by default (cloud only if allowed per check): grass getting long, scrape the windshield, it snowed and cats fed. See [All pages](pages.md#cameras-vision-alerts). |  |  |  |
 | **Top bar and summaries:** a Refresh button in the top bar, and a one-sentence At a glance summary card on Weather, Commute, Packages, Family Board, Pantry & Fridge and Security. |  |  |  |
 | **Planes:** a glass photo card for the overhead plane, an AIR map layer for special-use airspace and active flight restrictions, and an Air restrictions near home card on Home. |  |  |  |
 | **Energy:** solar, generator and grid cards (with a Power outage card on Home). |  |  |  |
@@ -376,7 +376,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 | **Family Board:** the page heading is back, and the schedule can no longer be saved before it loads. |  |  |  |
 | **Shopping and packages:** a Kroger-family store card and a Shop import card. |  |  |  |
 | **Devices:** an Earbuds battery card (System) and an Internet provider card (Network). |  |  |  |
-| **Wall and TV displays:** wake on approach, a Nest Hub kitchen view, and large-type TV cards. |  |  |  |
+| **Wall and TV displays:** wake on approach, a Nest Hub kitchen view, and large-type TV cards. Someone seen by wake on approach (motion, presence or a sudden change on a light sensor) also brings the dashboard back from the art, whether the art is the Privacy frame (asking for the PIN when the screen uses one), the picture frame, one slide in the rotation, or Fully Kiosk's own screensaver. In Fully Kiosk with its JavaScript interface on, the tablet's light sensor is read directly every 3 seconds. |  |  |  |
 
 ---
 
@@ -386,7 +386,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 | --- | :---: | :---: | --- |
 | **Interface scale:** one control for size. Cards, columns and text re-pack to the size you pick instead of zooming the page. A small scale control also floats in Full window. |  |  |  |
 | **Cards and layout:** cards restack when one is hidden or dismissed (no gaps), keep their column when one collapses or expands, and collapsed cards show a one-line summary in the header (weather, air, UV, commute, cameras, calendar, packages, next event and more). A Reset order entry in the card menu puts cards back in the default order. Right now fills the full width first. |  |  |  |
-| **Page intros and How this works:** a friendly line under every page title says what the page is for (a switch in Settings hides it), and every card menu has a How this works sheet. |  |  |  |
+| **Page intros and How it works:** a friendly line under every page title says what the page is for (a switch in Settings hides it), and every card menu has a How it works sheet. |  |  |  |
 | **Smarter Home order:** urgent and recently changed cards float to the top with a small reason chip. |  |  |  |
 | **Leftovers tracker:** on Pantry & Fridge, with an Eat this first card on Home. |  |  |  |
 | **Barcode scanning:** a scan button on the shopping, pantry and storage add forms (camera, photo or typed code, looked up in Open Food Facts). |  |  |  |
@@ -403,12 +403,16 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 
 | Feature | Human | Claude | Other GitHub |
 | --- | :---: | :---: | --- |
-| **Looks:** Almanac (the default since Dec 2026: a newspaper-style interface with a masthead, section bar, a front page written from your home, a newspaper page top with a headline from live data on every page, and its own layouts for Rooms, Weather, Calendar and Packages), with Classic, Paper, Glass and Bold still selectable. |  |  |  |
+| **Looks:** Almanac (the default since Dec 2026: a newspaper-style interface with a masthead, section bar, a front page written from your home, a newspaper page top with a headline from live data on every page, and its own layouts for Rooms, Weather, Calendar and Packages), with Classic, Paper, Glass and Bold still selectable. See [Themes](themes.md). |  |  |  |
+| **Almanac type and spacing (1.58, 1.59):** three faces only (a typewriter face, Courier New, for text; one bold serif for big headlines; a blackletter for the nameplate), set tight like a newspaper, with what needs attention first on tall, narrow screens. Older cards are set as newspaper sections (a rule on top, a small capitals title, rows on ruled lines), and no block sits empty beside a long column. | ✓ |  |  |
+| **No flashing cards (1.58):** on every page, live changes update a card where it sits; a card is never rebuilt, blanked for a moment or moved unless a person did something. A check watches every page for it. | ✓ |  |  |
+| **Who shows the art (1.58):** on a wall tablet, Settings → This screen lists the three things that can show art (Android's screen saver, Fully Kiosk's screensaver, this app's frames). One button lets only Nashboard do it, so walking up always brings the dashboard back ([Getting started](getting-started.md)). | ✓ |  |  |
+| **Version at a tap (Almanac):** tap or click the red full stop after "Nashboard" in the masthead to see the version this screen runs and the lines of code. | ✓ | | |
 | **Storage NFC tags:** stick a tag on a storage box or garage drawer to open it. A tag link ending in add opens the box with Add item ready. Shared storage places, and Pantry & Fridge has its own fridge icon. |  |  |  |
 | **Packages from email:** once a mailbox is connected, a shipping email from a carrier or shop adds the package, moves it along (shipped, out for delivery, delivered) and clears it a day after delivery. Gifts stay hidden so surprises stay secret. A package that is out for delivery or due today also shows as an automatic **Arriving today** card on Home, and a phone alert goes out only for that moment. Until email is connected, Packages shows one calm line explaining how to turn it on; packages already added are never touched. |  |  |  |
 | **Pantry:** sell-by and use-by dates, and missing ingredients for dinner. |  |  |  |
 | **Kids page:** pickup time, and a bedtime story. |  |  |  |
-| **Collapsed cards are remembered per person**; pet and Pi cards collapse the same way; page icons show an Updated dot. |  |  |  |
+| **Collapsed cards are remembered per person**; pet and host computer cards collapse the same way; page icons show an Updated dot. |  |  |  |
 | **Claude and agents:** the Home Claude card shows cost totals and an Ask Claude box, gets an accent outline and moves to the top while Claude is working. An Agents card shows status lights and job bars, and the top bar reads "N agents, building" during deploys. Claude status (idle, waiting) shows in the top bar. |  |  |  |
 | **Right now links:** tapping a row scrolls to the matching card and outlines it. |  |  |  |
 | **About:** a "Provided by Home Assistant" card with the Core, OS and Supervisor versions; lines of code and pieces are counted at build time. |  |  |  |
@@ -418,7 +422,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 | **Quiet hours per room:** a room's chimes and tones stay muted on that room's screen (a kid's room defaults to 8 PM to 8 AM). |  |  |  |
 | **Week ahead:** duplicates, daily chores and trash entries are hidden with a "+N routine items hidden" note. |  |  |  |
 | **Notes box:** grows as you type, newest first, with photo thumbnails, an Edit button and no limit. |  |  |  |
-| **Hobbies:** "How this works" on every hobby card. |  |  |  |
+| **Hobbies:** "How it works" on every hobby card. |  |  |  |
 | **Cars:** the next three typical service milestones per car from its mileage, feeding Car due soon within 500 miles. |  |  |  |
 | **Cameras:** Frigate camera entities are left out of camera lists, and a camera without a snapshot yet no longer shows Offline. |  |  | [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) |
 | **Crypto and Finance:** crypto updates around the clock. |  |  |  |
@@ -434,7 +438,7 @@ Same columns as the [change log](changelog.md). A feature with no record of who 
 | **Featured posts:** add a post (link, text, picture) to the Family Board; Home shows it until the date you pick, then it moves to an archive. |  |  |  |
 | **Start page and kid lock:** each screen can open on its own page and go back to it when idle. A kid's tablet can be locked to the Kids page, with a PIN to leave (stored only as a salted hash). |  |  |  |
 | **Family favorites:** posters, Play on the TV (opens the right streaming app), and a From your favorites row on Now Playing; titles blocked for kids never show on kid screens. |  |  |  |
-| **Intercom transcripts:** messages are written out (Home Assistant speech-to-text, or the browser) on the cards and in phone notifications. |  |  |  |
+| **Intercom plays out loud:** a recorded message plays out loud on every dashboard screen within a few seconds (a tap anywhere on a screen unlocks sound; in Fully Kiosk its own player is used). An admin can tick extra speakers to play it on too. Messages are no longer written out or sent to phones as text. |  |  |  |
 | **Pet photos:** match a photo to set a pet's coat colour and pattern, now including a second colour and calico; keep a small picture on the card. |  |  |  |
 | **Invite someone:** admins can create an account and person after a preview, then copy a designed welcome email (or a plain one) to send themselves. |  |  |  |
 | **Hobbies:** import a band set list (pasted text or a playlist link) and get quiet Home suggestions from your hobbies (dry spell for the garden, a good running window, practice coming up). |  |  |  |
@@ -548,6 +552,12 @@ just for you, or (admins) turned off for everyone. The "Lives on" column is the 
 | **Claude** | Claude Code usage near the limit, or a free reset waiting; while Claude is working it gets an accent outline and moves to the top | Plan limits, credits, what Claude is doing, next run, Ask AI (Autopilot for admins) | Home |
 | **New free AI options** | The weekly AI market watchdog finds a new free model or service | Read it; Add to Jot it down | Design Studio |
 | **Steam Deck battery** | The Deck's battery is under 20% and not charging | See the level | Hobbies |
+| **Window open in the rain** (1.58) | It is raining or snowing now and a window sensor or motorised window is open | See which windows; Close a motorised window (tap twice) | Home |
+| **Stuffy room** (1.58) | A room's CO2 sensor reads 1000 ppm or more | See the reading and one tip (open a window, run the ventilation) | Home |
+| **Outdoor lights on in daylight** (1.58) | The sun is well up and a porch, garden or other outdoor light has been on 30 minutes | Turn off | Home |
+| **Cooler outside** (1.58) | The air conditioning runs while it is at least 4 °F cooler, dry and clean outside (7 AM to 10 PM) | See both temperatures; open windows instead | Home |
+| **Nobody home** (1.58) | Everyone is out and a thermostat still heats or cools (after 3 hours) or the water heater stays on (after 20 hours); grown-ups only | Use away or eco; Vacation mode | Home |
+| **Filter due** (1.58) | A purifier, thermostat, fridge or vacuum filter sensor says replace, 10% or less, or 7 days or less | See which filter; Maintenance | Home |
 
 On the Display / TV view, Google Tasks due today or overdue show as a **Tasks** card.
 
@@ -566,7 +576,7 @@ the feeder, internet services and more. Every new feature adds a fact when it ha
 
 - **An illustrated version of the house** that changes with the time of day and the weather; windows light up when
   that room's lights are on; the porch light and lamp post follow the front-yard lights.
-- **Banner windows map** (System page): choose which Home Assistant room or light each window, the porch light and the
+- **Banner windows map** ([House settings](pages.md#house-settings) page): choose which Home Assistant room or light each window, the porch light and the
   lamp in the house picture stand for, with a Highlight button to see which is which. The lights and decorations
   follow it.
 - **The mailbox** stands on the outside edge of the driveway (or where you choose in Your house) and its door swings open with envelopes when mail is expected today (USPS Informed Delivery emails).
@@ -574,7 +584,7 @@ the feeder, internet services and more. Every new feature adds a fact when it ha
 - **Clock** card at the top right of the banner on wide screens (1100 px and up), opposite the weather card: time, weekday and date in the device's time zone (the same as the top bar). Phones and tablets show the time in the top bar instead.
 - **Weather** sits in the banner on wide screens, and as a compact card on phones (current conditions, the next few
   hours, rain, wind, sunrise) that opens to the full forecast with a tap and opens by itself when rain is likely.
-- **Info chips** for lights on, the garage, indoor temperature and humidity, mail and packages, low batteries, open
+- **Status chips** for lights on, the garage, indoor temperature and humidity, mail and packages, low batteries, open
   doors and windows, updates and pet problems. Tap one to act on it.
 - **Pets live on the app, not in the house picture**: the pet characters sit on card headers instead (the dog on the
   Dog timeout card, a cat on the medicine and litter cards), walk along card edges, nap, peek and chase each other
@@ -613,7 +623,7 @@ opened it gets an **UPDATED** dot.
   sounds, bedtime and wake-up tracks, favourites), **presets** that save the sound, volume and light under a name and
   recall them in one tap, a bedtime routine, the nursery speaker, and a **sleep log** of the last 7 nights (bedtime, wake
   time, length, average) worked out from when the sound machine played: nothing to tap.
-- **Cameras**: a camera wall with layouts, grouping, live view, Full window and full screen.
+- **Cameras**: a camera wall with layouts, grouping, live view, Full window and full screen. **Camera event filters:** today's Frigate events can be filtered by camera, zone and kind (person, car, package, animal), with a timeline of the day; tap an event to play its clip or see its snapshot. Your filter choice is remembered. Needs the Frigate integration; without it the card is absent.
 - **Calendar**: day, week and a rolling 4-week month (up to 5 events a day, past days dimmed) across every calendar in
   shared colours; add and edit events; a **Tasks** card for Google Tasks (tick off, add, due dates, overdue in the warning colour).
   **Import** reads a photo, screenshot, pasted text or link (a flyer, a school lunch menu, a daycare schedule) with the AI set up in Home Assistant and offers the events to add.
@@ -700,7 +710,7 @@ opened it gets an **UPDATED** dot.
 - **Automations**: everything the house does on its own, as friendly cards with on/off, last ran, description and Run
   now, plus **Make your own** templates (see [Automations](automations.md)).
 - **System**: Home Assistant health, updates, backups, low batteries, **Home settings** (the household basics in one
-  place, each linking to where it's edited), **Hidden cards** (Show again), **Banner windows**, the **Device setup**
+  place, each linking to where it's edited), **Hidden cards** (Show again), a link to **House settings** (where Banner windows lives), the **Device setup**
   checklist, the **User manual** link (kept for every user, remembered on each screen), **Saved data** (every saved app
   setting with its size, entries, last save, who saved it and the version, plus Undo), and Interface scale on phones.
 - **About**: version and build, what's new, every feature, data-source credits, the user manual and **Run the tour
@@ -713,7 +723,7 @@ opened it gets an **UPDATED** dot.
 
 ### Kitchen tablet
 
-A wall display in the kitchen runs the normal **Home** page. Turn it on per device with **Cast → This device → Kitchen
+A wall display in the kitchen runs the normal **Home** page. Turn it on per device with **Settings → This screen → Kitchen
 tablet** (or open the dashboard with `?display=kitchen`; `?display=off` turns it off). After 2 minutes without a touch it
 goes back to Home and closes anything left open, and it keeps the screen awake. At night (9 PM to 6:30 AM) it dims to a
 very low level after a minute without a touch (a tap wakes it), with no animations or chimes.
@@ -928,7 +938,7 @@ Android TV remote, a weather integration, IQVIA pollen, the router (SNMP, device
 GasBuddy, Hatch, Litter-Robot, cameras and doorbells, a garage door, the companion apps (phones, watch, car, NFC tags),
 mobile notifications, Frigate (camera detection), and Ollama and Google Gemini in Home Assistant (the AI behind document import).
 
-AI helper tools: a worker script sends jobs to a local Ollama model (the only place personal data may go) or, when a job has no personal data, to free cloud models (Groq, Gemini, OpenRouter free) within their free limits.
+AI helper tools (used to build the app, not by the app in your home): a worker script sends build jobs to a local Ollama model or to free cloud models (Groq, Gemini, OpenRouter free) within their free limits. Passwords, keys and the Home Assistant database are never sent.
 
 Free services: Open-Meteo (weather and air quality), the National Weather Service (alerts, radar), adsb.lol and other
 ADS-B feeds (planes and 7700s), OpenSky (highest and fastest plane), Planespotters and Wikipedia (aircraft photos),
@@ -950,5 +960,4 @@ Not built yet:
 - Package tracking through the postal service's own developer feed.
 - Medicine dose by weight and a "sick day" Home card.
 - More pet reactions.
-- A 3D printer page in Labs (hidden until it works; a connected 3D printer already shows on the Hardware page).
 - A database add-on behind the saved-data layer.

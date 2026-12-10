@@ -112,7 +112,8 @@ This is the core idea: **the screen shows what matters right now and gets out of
 ## 4. Type
 
 - **One font family everywhere.** Every element inherits the body font; nothing sets a new family. The only exceptions:
-  the logo, and monospace for codes, passwords and anything tabular like a flight board.
+  the logo, and monospace for codes, passwords and anything tabular like a flight board. A look may bring its own type if
+  it stays small: the Almanac look uses three faces, one job each (text, big headlines, the nameplate).
 - **One size scale.** Use a small set of size tokens (for example `--fs1` to `--fs6`) and nothing in between.
 - **Title bar:** one line on wide screens and TVs. On phones, two lines: the page title (it may wrap, never cut off), then
   the time and connection status, with the logo reduced to a small badge.

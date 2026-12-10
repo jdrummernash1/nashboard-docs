@@ -6,7 +6,7 @@ title: Change log
 
 Everything shipped, newest first. Each build is a small batch of improvements. See [Every feature](features.md) for the full list.
 
-Updated Dec 9 2026.
+Updated Dec 10 2026.
 
 <p class="src-key"><b>Where each change came from</b>, in the Source column: <span class="src src-h">Human</span> asked for by the family · <span class="src src-c">Claude</span> suggested by Claude, or a fix Claude found in its own checks and reviews · <span class="src src-f">Free AI</span> found by a free AI helper · <span class="src src-g">GitHub</span> an open source project that inspired it (linked). Early builds with no record of who asked show no badge.</p>
 
