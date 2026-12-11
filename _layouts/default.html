@@ -46,6 +46,7 @@
   <header class="nb-bar">
     <a class="nb-brand" href="{{ '/' | relative_url }}" aria-label="Nashboard docs home"><span class="nb-logo" aria-hidden="true">N</span><span class="nb-name">Nashboard</span><span class="nb-tag">Docs</span></a>
     <nav class="nb-nav" aria-label="Main">{{ navlinks }}</nav>
+    <div class="nb-navwrap"><button class="nb-navmore" type="button" aria-expanded="false" aria-controls="nb-navdrop" hidden><svg class="nb-ic" aria-hidden="true"><use href="#i-more"/></svg><span>More</span></button><div class="nb-navdrop" id="nb-navdrop" hidden></div></div>
     <a class="nb-coffee" href="https://buymeacoffee.com/jdrummernash1" target="_blank" rel="noopener"><svg class="nb-ic" aria-hidden="true"><use href="#i-coffee"/></svg><span>Buy me a coffee</span></a>
     <button class="nb-listenbtn" type="button" aria-expanded="false" aria-controls="nb-listen" title="Listen to the docs"><svg class="nb-ic" aria-hidden="true"><use href="#i-listen"/></svg><span>Listen</span></button>
     <label class="nb-look" title="Show the screenshots in another look"><span>Look</span><select aria-label="Screenshots in this look"><option value="almanac">Almanac</option><option value="classic">Classic</option><option value="paper">Paper</option><option value="glass">Glass</option><option value="bold">Bold</option></select></label>
@@ -77,13 +78,21 @@
   (function(){var d=document,r=d.documentElement,b=d.querySelector('.nb-theme');
   function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':!matchMedia('(prefers-color-scheme: light)').matches}
   b.addEventListener('click',function(){var n=dark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('nb-theme',n)}catch(e){}});
-  var a=d.querySelector('.nb-nav a.on');if(a&&a.scrollIntoView)try{a.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}
+  // Top bar: links that do not fit move into a More menu (the current page always stays in the bar), so none is ever cut off.
+  var nv=d.querySelector('.nb-nav'),nm=d.querySelector('.nb-navmore'),nd=d.getElementById('nb-navdrop');
+  function drop(o){nd.hidden=!o;nm.setAttribute('aria-expanded',o?'true':'false')}
+  function fit(){if(!nv||!nm)return;var ls=[].slice.call(nv.querySelectorAll('a'));ls.forEach(function(l){l.classList.remove('nb-off')});nm.hidden=true;nd.innerHTML='';
+    if(!nv.offsetWidth)return;var off=[];
+    if(nv.scrollWidth>nv.clientWidth+1){nm.hidden=false;for(var i=ls.length-1;i>=0&&nv.scrollWidth>nv.clientWidth+1;i--){if(ls[i].classList.contains('on'))continue;ls[i].classList.add('nb-off');off.unshift(ls[i])}}
+    off.forEach(function(l){nd.appendChild(l.cloneNode(true))});if(!off.length){nm.hidden=true;drop(false)}}
+  if(nm){nm.addEventListener('click',function(e){e.stopPropagation();drop(nd.hidden)});d.addEventListener('click',function(e){if(!nd.hidden&&!nd.contains(e.target))drop(false)});
+    var ft=0;addEventListener('resize',function(){cancelAnimationFrame(ft);ft=requestAnimationFrame(fit)});fit();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(fit)}
   // More sheet (phones)
   var mb=d.querySelector('.nb-morebtn'),sh=d.getElementById('nb-sheet');
   function sheet(o){sh.hidden=!o;mb.setAttribute('aria-expanded',o?'true':'false')}
   mb.addEventListener('click',function(){sheet(sh.hidden)});
   sh.addEventListener('click',function(e){if(e.target===sh)sheet(false)});
-  d.addEventListener('keydown',function(e){if(e.key==='Escape')sheet(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'){sheet(false);if(nd)drop(false)}});
   // Every section is a card, like the app: the content between two h2 headings becomes one glass card.
   // (Without scripts the page is one plain card and reads the same.)
   var m=d.getElementById('content');if(!m)return;

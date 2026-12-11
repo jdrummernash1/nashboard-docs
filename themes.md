@@ -23,7 +23,7 @@ Pick a look in **Settings, Interface scale**, in the Look row. Tap one of the si
 - **Feel**: a newspaper. A masthead with the date and a section bar; each page opens with a headline written from live
   data and a short ruled list. Cards are newspaper sections: a rule on top, a small capitals title, rows on ruled lines,
   square corners, paper and ink colours.
-- **Type**: three faces, one job each. A typewriter face (Courier New) for text, numbers and buttons; one bold serif for
+- **Type**: three faces, one job each. A bold typewriter face (Courier New Bold) for text, numbers and buttons; one bold serif for
   big headlines; a blackletter for the "Nashboard." nameplate only.
 - **Spacing**: set tight, with little empty space. On tall, narrow screens what needs attention and today come first, and
   short lists sit side by side.

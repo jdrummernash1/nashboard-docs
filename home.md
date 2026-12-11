@@ -122,7 +122,7 @@ doesn't flicker; if the situation clears sooner the card says so ("Closed now", 
 leaves. Several have a one-tap action button.
 
 <!-- homecards:start -->
-The app has 159 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
+The app has 164 automatic Home cards. This table is written from the app's own list and its How it works texts, so it always matches the app.
 
 | Home card | Shows when | What you can do |
 |---|---|---|
@@ -249,11 +249,16 @@ The app has 159 automatic Home cards. This table is written from the app's own l
 | Cooler outside | On Home from 7 AM to 10 PM, only when it is dry, not humid (under 75%), not below 55 °F (13 °C) outside, the air is clean and no window is open yet. | Read only. |
 | Nobody home | On Home only while nobody is home and such a device is not in its saving mode yet. Grown-ups only: never on a wall screen user or guest screen. | Use away (or eco) switches the thermostat's preset; Vacation mode switches the water heater. |
 | Filter due | On Home only while a filter is that close; it goes away once the device is reset after a new filter. | Read only. |
+| Warm up before you’re home | On Home only while both are true, on grown-ups' screens; it goes away when the person is home or the thermostat is back to normal. | One tap sets the thermostat (home mode, or heat to 68 °F / 20 °C, or cool to 75 °F / 24 °C). |
+| Air conditioner running long | On Home only while today's cooling runs long; it needs at least two similar days to compare with. | Read only. |
+| Damp room trend | On Home and the Rooms page only while a room stays damp; it goes away when the room dries out. | Run the fan or Turn on dehumidifier when that room has one, or open a window when it is drier outside. |
+| Silent sensor | On the System page's Right now and as a copy on Home while at least one sensor is silent; only for grown-up admins, never on a wall screen. | Read it, then check the sensor's battery or connection. |
+| Phone almost dead | On the Family page's Right now and as a copy on Home while it is true; only for a person who shares their place (Where is everyone) or for yourself. Never on a wall screen, the Display or TV page, a kiosk or a guest-mode screen. | Read it and send them a message to charge. |
 | Trip | On Home for grown-ups from 3 days before the trip until the day after it ends; gone when trip mode ends. | Tap Apply on a suggestion (with Undo), Restore to put the thermostats back, or open Trip mode. |
 | New in Home Assistant | On Home for admins, until you accept or hide it. | Accept sets the room and name in Home Assistant (Undo puts them back), Not now hides it, Open shows the device in Home Assistant. |
 | Baby log | On Home only when a baby tracker integration is set up; absent otherwise. | Read only: log feeds, naps and diapers in the tracker's own app. |
-| Heating with a door open | On Home only while both are true; it goes away when the door is closed or the thermostat stops. | Read only. |
-| Lights on in an empty room | On Home from 5 AM to 11 PM (the Lights still on card covers the night), only in rooms that have such a sensor; never for outdoor areas. | Turn off switches that room's lights. |
+| Heating or cooling with a window open | On Home only while both are true; it goes away when the door is closed or the thermostat stops. | Close the door or pause the thermostat. |
+| Lights on in an empty room | On Home from 5 AM to 11 PM (the Lights still on card covers the night), only in rooms that have such a sensor; never for outdoor areas. | Turn off switches that room's lights; All off switches off every light listed. |
 | Rooms out of balance | On Home only while the gap is that large and at least three rooms have a reading. | Read only. |
 | Humidity heads-up | On Home only while a room is outside that range. | Read only. |
 | Weekend outlook | On Home from Thursday 3 PM to Saturday 10 AM, once the forecast reaches the weekend. | Tap Forecast to open the Weather page. |

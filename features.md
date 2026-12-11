@@ -79,7 +79,7 @@ Always true of these: a local AI is used unless an admin turns on cloud AI; what
 | **Announce by room or recording (1.56):** pick whole rooms, record a short message instead of typing, and Stop after sending ([Family](pages.md#family-announce)). |  | ✓ | idea from fabioscarparo/ha-nnounce |
 | **Morning briefing aloud (1.56):** the Today at a glance sentence read once on a chosen speaker when the first person is up or at a set time, on chosen weekdays; off until turned on ([Family](pages.md#family-morning-briefing-aloud)). |  | ✓ | idea from paretoimproved/daily-briefing |
 
-## New in 1.35 to <!-- ver -->1.60<!-- /ver -->
+## New in 1.35 to <!-- ver -->1.63<!-- /ver -->
 
 Newest first, same columns as the [change log](changelog.md). Most of this stretch was about speed and calm: pages that open fast and stay still while live data streams in, on phones as much as on wall screens.
 
@@ -558,6 +558,13 @@ just for you, or (admins) turned off for everyone. The "Lives on" column is the 
 | **Cooler outside** (1.58) | The air conditioning runs while it is at least 4 °F cooler, dry and clean outside (7 AM to 10 PM) | See both temperatures; open windows instead | Home |
 | **Nobody home** (1.58) | Everyone is out and a thermostat still heats or cools (after 3 hours) or the water heater stays on (after 20 hours); grown-ups only | Use away or eco; Vacation mode | Home |
 | **Filter due** (1.58) | A purifier, thermostat, fridge or vacuum filter sensor says replace, 10% or less, or 7 days or less | See which filter; Maintenance | Home |
+| **Heating or cooling with a window open** (1.57, improved 1.62) | The heat or air conditioning runs while a door or window has been open 5 minutes | See which and for how long; Turn off a room's own unit when it is in the same room (tap twice) | Home |
+| **Warm up before you're home** (1.62) | Someone on the way home arrives within 15 minutes and a thermostat is in away or eco, off in a cold or hot house, or set far back; grown-ups only | One tap sets the thermostat; nothing changes by itself | Home |
+| **Air conditioner running long** (1.62) | Cooling has run 40% (and an hour) longer today than on recent days about as warm outside | See both run times and a plain reason | Home |
+| **Damp room trend** (1.62) | A room's humidity has stayed at 65% or more for a day | Run the fan or Turn on dehumidifier in that room | Home, Rooms |
+| **Lights on in an empty room** (1.57, 1.62) | A room's lights are on and its motion or presence sensors saw nobody for 30 minutes by day or an hour after dark (5 AM to 11 PM) | Turn off; All off when two or more rooms are empty (never switched off by itself) | Home |
+| **Silent sensor** (1.62) | A temperature, humidity, light or air sensor has not changed for 24 hours, or a sensor is stuck on unknown for 24 hours; grown-up admins only | See which sensors and since when | System |
+| **Phone almost dead** (1.62) | A person's phone is under 15% and not charging while they are away from home; only for people who share their place, never on wall, TV or guest screens | See the level and where they are | Family Board |
 
 On the Display / TV view, Google Tasks due today or overdue show as a **Tasks** card.
 
