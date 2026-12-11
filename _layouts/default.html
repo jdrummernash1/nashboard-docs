@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
   <meta name="description" content="{{ site.description }}">
   <script>try{var t=localStorage.getItem('nb-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   {% comment %} The same line icons the app's menu uses, drawn once and reused by the top bar, the phone tab bar and the More sheet. {% endcomment %}
