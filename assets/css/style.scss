@@ -291,9 +291,9 @@ html body .srct .wn-b{display:inline-block;min-width:2.6em;font-weight:700}
    Jarrett: "Can you restyle the whole docs site to almanac?" Same paper and ink colours as the app's Almanac look (478-dsn-looks2-almanac.js),
    the same three self-hosted fonts (assets/fonts, SIL Open Font License, see nashboard_fonts_OFL.txt), a blackletter nameplate, square
    corners, ruled lines instead of shadows and glass. Contrast: ink on paper 15:1, muted 7:1, accent text 6:1 (light); dark mirrors it. */
-@font-face{font-family:"Libre Franklin";src:url("fonts/nashboard_font_franklin.woff2") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Source Serif 4";src:url("fonts/nashboard_font_serif.woff2") format("woff2");font-weight:200 900;font-display:swap}
-@font-face{font-family:"Manufacturing Consent";src:url("fonts/nashboard_font_consent.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url("../fonts/nashboard_font_franklin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/nashboard_font_serif.woff2") format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Manufacturing Consent";src:url("../fonts/nashboard_font_consent.woff2") format("woff2");font-display:swap}
 :root{--alm-black:"Manufacturing Consent","Old English Text MT",serif;--alm-sans:"Courier New",Courier,"Nimbus Mono PS",monospace;--alm-serif:"Courier New",Courier,"Nimbus Mono PS",monospace;
   --bg:#14120f;--bg2:#1f1c17;--card:rgba(236,228,212,.045);--card2:rgba(236,228,212,.085);--line:rgba(236,228,212,.24);--tx:#ece4d4;--mut:#b3a996;--acc:#e89b72;--acc-tx:#eaa27c;--lk:#eaa27c;--ok:#8fcab0;--navbg:#14120f;--glass:transparent;--shadow:none;--r:0;color-scheme:dark}
 @media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f5f0e6;--bg2:#fbf8f1;--card:rgba(30,26,21,.035);--card2:rgba(30,26,21,.07);--line:rgba(30,26,21,.24);--tx:#1e1a15;--mut:#575046;--acc:#a2471f;--acc-tx:#9a431d;--lk:#9a431d;--ok:#2a6b4f;--navbg:#f5f0e6;color-scheme:light}}
@@ -308,6 +308,9 @@ html body .main-content img{border-radius:2px!important;outline:1px solid var(--
 .nb-bar{background:var(--navbg);border-bottom:3px double var(--tx)}
 .nb-logo{display:none!important}
 html body .nb-brand .nb-name{display:inline!important;font-family:var(--alm-black);font-weight:400;font-size:2rem;line-height:1;letter-spacing:0;color:var(--tx)}
+/* Dec 10 (Jarrett: "match the app"): the nameplate as in the app, blackletter "Nashboard" with the accent full stop (alm-word). The font
+   links point at ../fonts/ (assets/fonts); they pointed at assets/css/fonts, so the blackletter and serif faces never loaded. */
+html body .nb-brand .nb-name i{font-style:normal;color:var(--acc-tx)}
 .nb-tag{font-family:var(--alm-sans)}
 html body .nb-nav a,html body .nb-navmore{font-family:var(--alm-sans);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);background:none!important}
 html body .nb-nav a:hover{color:var(--tx);text-decoration:underline;text-underline-offset:6px}
