@@ -10,7 +10,7 @@
 /* Light mode: say so, so form controls and scrollbars match. */
 :root{color-scheme:light dark}
 
-/* Dark mode: follows the device setting. Images, artwork and the stats banner (.nbs, styled on its own) are left alone.
+/* Dark mode: follows the device setting. Images and artwork are left alone.
    Contrast on the page background #0f1218: text 13:1, muted 8:1, links 8:1, headings 9:1. */
 @media (prefers-color-scheme: dark){
   html,body{background:#0f1218;color:#d6dbe1}
@@ -202,9 +202,9 @@ html body .site-footer a.bmc:hover{filter:brightness(1.08);color:#1d1406}
   html body .nb-sheet-in a.on .nb-ic{color:var(--acc-tx)}
 }
 
-/* the stats banner keeps its own white type on the night picture, in both themes */
-html body .main-content .nbs-t b,html body .main-content .nbs-t span{color:#fff}
-html body .main-content .nbs .nbs-u,html body .main-content .nbs .nbs-u a{color:#fff}
+/* the stats banner (Almanac look since Dec 10): ink and muted type on the paper, in both themes */
+html body .main-content .nbs-t b{color:var(--tx)}html body .main-content .nbs-t span{color:var(--mut)}
+html body .main-content .nbs .nbs-u{color:var(--mut)}html body .main-content .nbs .nbs-u a{color:var(--lk)}
 /* pictures that already carry their own window frame (snip-*.jpg) are shown as they are */
 html body .main-content p > img[src*="snip-"]{display:block;margin:1rem auto;box-shadow:var(--shadow)}
 
