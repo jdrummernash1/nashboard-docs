@@ -301,6 +301,8 @@ html body .srct .wn-b{display:inline-block;min-width:2.6em;font-weight:700}
 html body{background:var(--bg);font-family:var(--alm-serif);font-size:18px;line-height:1.6}
 /* Courier New bold across the board (Jarrett, Dec 10), like the app's Almanac look; the nameplate keeps its blackletter */
 html body,html body *:not(.nb-name){font-weight:700}
+/* Dec 10: heavier Courier, as in the app (479-alm-zz-zbold163.js): a hairline outline in the text colour; serif headings and the nameplate without it */
+html body,html body *{-webkit-text-stroke:.028em currentColor}html body .nb-name,html body .nb-name *,html body .main-content h1,html body .main-content h2,html body .main-content .nb-hero h1,html body .nbs-h b,html body .nbs-t b{-webkit-text-stroke:0}
 html body .nb-nav a,html body .nb-navmore{letter-spacing:.02em}
 html body *,html body *::before,html body *::after{border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:none!important}
 html body .main-content img{border-radius:2px!important;outline:1px solid var(--line);outline-offset:-1px}

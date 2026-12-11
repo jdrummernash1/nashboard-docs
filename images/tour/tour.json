@@ -1,5 +1,5 @@
 {
- "made": "2026-12-09",
+ "made": "2026-12-11",
  "look": "almanac",
  "size": "1280x800",
  "scheme": "light",
@@ -9,14 +9,14 @@
    "file": "frames/01-home-a.jpg",
    "page": "home",
    "title": "Home",
-   "caption": "Six lights are on, seventeen things need you, and rain arrives around 12:53 am.",
+   "caption": "Six lights are on, ten things need you, and rain arrives around 9:54 pm.",
    "kind": "top"
   },
   {
    "file": "frames/01-home-b.jpg",
    "page": "home",
    "title": "Home",
-   "caption": "Six lights are on, seventeen things need you, and rain arrives around 12:53 am.",
+   "caption": "Six lights are on, ten things need you, and rain arrives around 9:54 pm.",
    "kind": "more"
   },
   {
@@ -37,28 +37,28 @@
    "file": "frames/03-weather-a.jpg",
    "page": "weather",
    "title": "Weather",
-   "caption": "Partly cloudy and 64°, with rain likely around 12:53 am.",
+   "caption": "Partly cloudy and 64°, with rain likely around 9:54 pm.",
    "kind": "top"
   },
   {
    "file": "frames/03-weather-b.jpg",
    "page": "weather",
    "title": "Weather",
-   "caption": "Partly cloudy and 64°, with rain likely around 12:53 am.",
+   "caption": "Partly cloudy and 64°, with rain likely around 9:54 pm.",
    "kind": "more"
   },
   {
    "file": "frames/04-calendar-a.jpg",
    "page": "calendar",
    "title": "Calendar",
-   "caption": "Two things are on this week.",
+   "caption": "Three things are on this week.",
    "kind": "top"
   },
   {
    "file": "frames/04-calendar-b.jpg",
    "page": "calendar",
    "title": "Calendar",
-   "caption": "Two things are on this week.",
+   "caption": "Three things are on this week.",
    "kind": "more"
   },
   {
